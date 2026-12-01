@@ -12,6 +12,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Diâmetro externo: 6\" (15.2 cm). Espessura do anel com elástico: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tecido principal",
@@ -35,6 +36,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cortar e preparar o tecido",
               "content": "Corte uma tira de tecido medindo 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -44,6 +48,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Costurar as pontas curtas",
               "content": "Coloque o tecido direito com direito e costure as duas pontas curtas para formar um anel de tecido.",
               "tip": {
@@ -53,6 +60,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Costurar o tubo",
               "content": "Dobre o anel ao meio no sentido do comprimento para formar quatro camadas de tecido. Costure as duas camadas externas, mantendo as duas camadas internas dobradas para dentro e sem costurar. Enquanto costura, vá puxando o tecido interno pelo tubo para expor a próxima parte a ser costurada. Continue costurando ao redor do anel, deixando uma abertura de 2 polegadas para desvirar. Desvire o tecido pela abertura.",
               "tip": {
@@ -62,6 +72,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Inserir o elástico",
               "content": "Passe o elástico pela abertura de uma ponta à outra. Amarre bem as pontas do elástico e esconda o nó dentro do tubo de tecido. Feche a abertura com pesponto para finalizar a xuxinha.",
               "tip": {
@@ -98,6 +111,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tecido principal",
@@ -121,6 +135,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cortar e preparar o tecido",
               "content": "Prepare 2 peças de tecido. Trace um molde quadrado de 3.9\" x 3.9\" (9.9 x 9.9 cm) e acrescente 0.4 polegada de margem de costura. Corte o tecido pela linha de corte externa.",
               "tip": {
@@ -130,6 +147,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Costurar ao redor das bordas",
               "content": "Costure sobre a linha de costura marcada, deixando uma abertura de 2 polegadas para desvirar.",
               "tip": {
@@ -157,6 +178,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Criar o detalhe central",
               "content": "Desenhe um quadrado de 2\" x 2\" (5.1 x 5.1 cm) no centro e costure sobre as linhas marcadas.",
               "tip": {
@@ -166,6 +190,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Fechar a abertura à mão",
               "content": "Use o ponto invisível (ponto escada) para fechar a abertura com capricho.",
               "tip": {
@@ -434,6 +461,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tecido principal",
@@ -457,6 +485,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cortar e preparar o tecido",
               "content": "Prepare o molde do travesseiro de pescoço. Trace o molde no tecido e acrescente 0.4\" (1 cm) de margem de costura em todo o contorno. Corte o tecido pela linha de corte externa para obter duas peças do corpo do travesseiro.",
               "tip": {
@@ -466,6 +497,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Costurar o corpo do travesseiro",
               "content": "Coloque as duas peças do corpo do travesseiro direito com direito. Costure toda a borda, deixando uma abertura de 2\" (5.1 cm) para desvirar o travesseiro.",
               "tip": {
@@ -484,6 +518,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Desvirar",
               "content": "Desvire o travesseiro pela abertura.",
               "tip": {
@@ -502,6 +539,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Fechar a abertura",
               "content": "Use o ponto invisível (ponto escada) para fechar a abertura. Arremate bem a linha para finalizar o travesseiro de pescoço.",
               "tip": {
@@ -546,6 +586,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Tecido principal",
@@ -569,6 +610,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Cortar e preparar o tecido",
               "content": "Prepare o molde da ecobag. Coloque o molde sobre o tecido, contorne-o e acrescente 0.4\" (1 cm) de margem de costura. Corte pela linha de corte externa. Corte 2 peças da bolsa externa e 2 peças de forro.",
               "tip": {
@@ -578,6 +624,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Costurar a bolsa externa",
               "content": "Coloque as duas peças da bolsa externa direito com direito. Costure as laterais e o fundo, deixando sem costura a boca da bolsa e as aberturas das alças.",
               "tip": {
@@ -587,6 +636,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Costurar o forro",
               "content": "Costure o forro da mesma forma que a bolsa externa. Deixe uma abertura de 2\" (5.1 cm) na costura do fundo do forro para desvirar depois.",
               "tip": {
@@ -596,6 +648,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Unir a bolsa externa e o forro",
               "content": "Deixe a bolsa externa do lado direito e o forro do avesso. Coloque a bolsa externa dentro do forro. Costure ao redor da borda superior da bolsa, deixando sem costura as aberturas das alças. Faça piques nas curvas ao redor da boca da bolsa e depois desvire a bolsa pela abertura do forro.",
               "tip": {
@@ -605,6 +660,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Pespontar a boca da bolsa",
               "content": "Faça um pesponto rente à borda superior ao redor da boca da bolsa.",
               "tip": {
@@ -614,6 +672,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Costurar as alças de ombro",
               "content": "Coloque as duas pontas de cada alça direito com direito. Dobre as duas bordas compridas para dentro em direção ao centro e depois costure ao longo da borda comprida para fixar as alças.",
               "tip": {
@@ -623,6 +684,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Fechar a abertura para desvirar",
               "content": "Dobre as bordas cruas da abertura do forro para dentro e costure em ponto reto para fechar a abertura. A ecobag está pronta.",
               "tip": {

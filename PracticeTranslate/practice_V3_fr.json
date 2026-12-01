@@ -108,6 +108,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Diamètre extérieur : 6\" (15.2 cm). Épaisseur de l'anneau élastique : 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -131,6 +132,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Coupez une bande de tissu de 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -140,6 +144,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Coudre les petits côtés ensemble",
               "content": "Placez le tissu endroit contre endroit et cousez les deux petits côtés ensemble pour former une boucle de tissu.",
               "tip": {
@@ -149,6 +156,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Coudre le tube",
               "content": "Pliez la boucle en deux dans la longueur pour obtenir quatre épaisseurs de tissu. Cousez les deux épaisseurs extérieures en gardant les deux épaisseurs intérieures rentrées et non cousues. Au fur et à mesure, tirez le tissu intérieur à travers le tube pour dégager la section suivante à coudre. Continuez tout autour de la boucle en laissant une ouverture de 2 inch pour retourner. Retournez le tissu sur l'endroit par l'ouverture.",
               "tip": {
@@ -158,6 +168,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Insérer l'élastique",
               "content": "Passez l'élastique par l'ouverture d'une extrémité à l'autre. Nouez solidement les extrémités de l'élastique et rentrez le nœud dans le tube de tissu. Fermez l'ouverture par une surpiqûre pour terminer le chouchou.",
               "tip": {
@@ -194,6 +207,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -217,6 +231,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Préparez 2 pièces de tissu. Tracez un carré de 3.9\" x 3.9\" (9.9 x 9.9 cm) et ajoutez une marge de couture de 0.4 inch. Coupez le tissu le long de la ligne de coupe extérieure.",
               "tip": {
@@ -226,6 +243,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Coudre tout autour",
               "content": "Cousez le long de la ligne de couture tracée en laissant une ouverture de 2 inch pour retourner.",
               "tip": {
@@ -253,6 +274,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Créer le détail central",
               "content": "Tracez un carré de 2\" x 2\" (5.1 x 5.1 cm) au centre et cousez le long des lignes tracées.",
               "tip": {
@@ -262,6 +286,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Fermer l'ouverture à la main",
               "content": "Fermez proprement l'ouverture au point échelle (point invisible).",
               "tip": {
@@ -306,6 +333,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Environ 3.5\" x 3.9\" (8.9 x 9.9 cm) (personnalisable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -329,6 +357,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Coupez quatre pièces de tissu de 7.87 inches x 3.54 inches (20 x 9 cm).",
               "tip": {
@@ -338,6 +369,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "Poser la fermeture éclair",
               "content": "Placez un côté de la fermeture éclair entre deux épaisseurs de tissu, endroit contre endroit, aligné dans la longueur. Cousez le long du bord de la fermeture pour assembler les épaisseurs. Répétez avec l'autre côté de la fermeture et les deux pièces restantes. Une fois cousues, les deux parties de tissu doivent être symétriques de chaque côté de la fermeture.",
               "tip": {
@@ -356,6 +390,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "Coudre le corps de la trousse",
               "content": "Ouvrez les pièces de tissu et placez-les endroit contre endroit. Ouvrez partiellement la fermeture éclair avant de coudre. Cousez tout autour des bords extérieurs de la trousse en laissant une ouverture d'environ 1.97 inches (5 cm) pour retourner.",
               "tip": {
@@ -365,6 +402,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Retourner sur l'endroit",
               "content": "Retournez la trousse sur l'endroit par l'ouverture. Mettez soigneusement en forme les coins et les bords en vous assurant que les coins sont bien sortis.",
               "tip": {
@@ -418,6 +458,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -441,6 +482,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Préparez le patron du tote bag. Posez le patron sur le tissu, tracez le contour et ajoutez une marge de couture de 0.4\" (1 cm). Coupez le long de la ligne de coupe extérieure. Coupez 2 pièces de sac extérieur et 2 pièces de doublure.",
               "tip": {
@@ -450,6 +496,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Coudre le sac extérieur",
               "content": "Placez les deux pièces du sac extérieur endroit contre endroit. Cousez les côtés et le fond, en laissant l'ouverture du sac et les ouvertures des anses non cousues.",
               "tip": {
@@ -459,6 +508,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Coudre la doublure",
               "content": "Cousez la doublure de la même façon que le sac extérieur. Laissez une ouverture de 2\" (5.1 cm) dans la couture du fond de la doublure pour retourner plus tard.",
               "tip": {
@@ -468,6 +520,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Assembler le sac extérieur et la doublure",
               "content": "Mettez le sac extérieur sur l'endroit et la doublure sur l'envers. Glissez le sac extérieur dans la doublure. Cousez tout autour du bord supérieur du sac en laissant les ouvertures des anses non cousues. Crantez les arrondis autour de l'ouverture du haut, puis retournez le sac sur l'endroit par l'ouverture de la doublure.",
               "tip": {
@@ -477,6 +532,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Surpiquer l'ouverture du sac",
               "content": "Surpiquez près du bord supérieur, tout autour de l'ouverture du sac.",
               "tip": {
@@ -486,6 +544,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Coudre les anses",
               "content": "Placez les deux extrémités de chaque anse endroit contre endroit. Rabattez les deux bords longs vers le centre, puis cousez le long du bord long pour fixer les anses.",
               "tip": {
@@ -495,6 +556,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Fermer l'ouverture pour retourner",
               "content": "Rentrez les bords non finis de l'ouverture de la doublure et piquez au point droit pour la fermer. Le tote bag est terminé.",
               "tip": {
@@ -543,6 +607,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -566,6 +631,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Préparez le patron du coussin de cou. Tracez le patron sur le tissu et ajoutez une marge de couture de 0.4\" (1 cm) tout autour. Coupez le tissu le long de la ligne de coupe extérieure pour obtenir deux pièces de corps de coussin.",
               "tip": {
@@ -575,6 +643,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Coudre le corps du coussin",
               "content": "Placez les deux pièces du corps du coussin endroit contre endroit. Cousez tout autour en laissant une ouverture de 2\" (5.1 cm) pour retourner le coussin sur l'endroit.",
               "tip": {
@@ -593,6 +664,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Retourner sur l'endroit",
               "content": "Retournez le coussin sur l'endroit par l'ouverture.",
               "tip": {
@@ -611,6 +685,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Fermer l'ouverture",
               "content": "Fermez l'ouverture au point échelle. Arrêtez solidement le fil pour terminer le coussin de cou.",
               "tip": {
@@ -20825,6 +20902,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Environ 3.5\" x 3.9\" (8.9 x 9.9 cm) (personnalisable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -20848,6 +20926,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Coupez quatre pièces de tissu de 7.87 inches x 3.54 inches (20 x 9 cm).",
               "tip": {
@@ -20857,6 +20938,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "Poser la fermeture éclair",
               "content": "Placez un côté de la fermeture éclair entre deux épaisseurs de tissu, endroit contre endroit, aligné dans la longueur. Cousez le long du bord de la fermeture pour assembler les épaisseurs. Répétez avec l'autre côté de la fermeture et les deux pièces restantes. Une fois cousues, les deux parties de tissu doivent être symétriques de chaque côté de la fermeture.",
               "tip": {
@@ -20875,6 +20959,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "Coudre le corps de la trousse",
               "content": "Ouvrez les pièces de tissu et placez-les endroit contre endroit. Ouvrez partiellement la fermeture éclair avant de coudre. Cousez tout autour des bords extérieurs de la trousse en laissant une ouverture d'environ 1.97 inches (5 cm) pour retourner.",
               "tip": {
@@ -20884,6 +20971,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Retourner sur l'endroit",
               "content": "Retournez la trousse sur l'endroit par l'ouverture. Mettez soigneusement en forme les coins et les bords en vous assurant que les coins sont bien sortis.",
               "tip": {
@@ -20937,6 +21027,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -20960,6 +21051,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Préparez le patron du tote bag. Posez le patron sur le tissu, tracez le contour et ajoutez une marge de couture de 0.4\" (1 cm). Coupez le long de la ligne de coupe extérieure. Coupez 2 pièces de sac extérieur et 2 pièces de doublure.",
               "tip": {
@@ -20969,6 +21065,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Coudre le sac extérieur",
               "content": "Placez les deux pièces du sac extérieur endroit contre endroit. Cousez les côtés et le fond, en laissant l'ouverture du sac et les ouvertures des anses non cousues.",
               "tip": {
@@ -20978,6 +21077,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Coudre la doublure",
               "content": "Cousez la doublure de la même façon que le sac extérieur. Laissez une ouverture de 2\" (5.1 cm) dans la couture du fond de la doublure pour retourner plus tard.",
               "tip": {
@@ -20987,6 +21089,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Assembler le sac extérieur et la doublure",
               "content": "Mettez le sac extérieur sur l'endroit et la doublure sur l'envers. Glissez le sac extérieur dans la doublure. Cousez tout autour du bord supérieur du sac en laissant les ouvertures des anses non cousues. Crantez les arrondis autour de l'ouverture du haut, puis retournez le sac sur l'endroit par l'ouverture de la doublure.",
               "tip": {
@@ -20996,6 +21101,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Surpiquer l'ouverture du sac",
               "content": "Surpiquez près du bord supérieur, tout autour de l'ouverture du sac.",
               "tip": {
@@ -21005,6 +21113,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Coudre les anses",
               "content": "Placez les deux extrémités de chaque anse endroit contre endroit. Rabattez les deux bords longs vers le centre, puis cousez le long du bord long pour fixer les anses.",
               "tip": {
@@ -21014,6 +21125,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Fermer l'ouverture pour retourner",
               "content": "Rentrez les bords non finis de l'ouverture de la doublure et piquez au point droit pour la fermer. Le tote bag est terminé.",
               "tip": {
@@ -41370,6 +41484,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -41393,6 +41508,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Préparez le patron du coussin de cou. Tracez le patron sur le tissu et ajoutez une marge de couture de 0.4\" (1 cm) tout autour. Coupez le tissu le long de la ligne de coupe extérieure pour obtenir deux pièces de corps de coussin.",
               "tip": {
@@ -41402,6 +41520,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Coudre le corps du coussin",
               "content": "Placez les deux pièces du corps du coussin endroit contre endroit. Cousez tout autour en laissant une ouverture de 2\" (5.1 cm) pour retourner le coussin sur l'endroit.",
               "tip": {
@@ -41420,6 +41541,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Retourner sur l'endroit",
               "content": "Retournez le coussin sur l'endroit par l'ouverture.",
               "tip": {
@@ -41438,6 +41562,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Fermer l'ouverture",
               "content": "Fermez l'ouverture au point échelle. Arrêtez solidement le fil pour terminer le coussin de cou.",
               "tip": {
@@ -57847,6 +57974,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Diamètre extérieur : 6\" (15.2 cm). Épaisseur de l'anneau élastique : 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -57870,6 +57998,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Coupez une bande de tissu de 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -57879,6 +58010,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Coudre les petits côtés ensemble",
               "content": "Placez le tissu endroit contre endroit et cousez les deux petits côtés ensemble pour former une boucle de tissu.",
               "tip": {
@@ -57888,6 +58022,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Coudre le tube",
               "content": "Pliez la boucle en deux dans la longueur pour obtenir quatre épaisseurs de tissu. Cousez les deux épaisseurs extérieures en gardant les deux épaisseurs intérieures rentrées et non cousues. Au fur et à mesure, tirez le tissu intérieur à travers le tube pour dégager la section suivante à coudre. Continuez tout autour de la boucle en laissant une ouverture de 2 inch pour retourner. Retournez le tissu sur l'endroit par l'ouverture.",
               "tip": {
@@ -57897,6 +58034,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Insérer l'élastique",
               "content": "Passez l'élastique par l'ouverture d'une extrémité à l'autre. Nouez solidement les extrémités de l'élastique et rentrez le nœud dans le tube de tissu. Fermez l'ouverture par une surpiqûre pour terminer le chouchou.",
               "tip": {
@@ -57933,6 +58073,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
@@ -57956,6 +58097,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Couper et préparer le tissu",
               "content": "Préparez 2 pièces de tissu. Tracez un carré de 3.9\" x 3.9\" (9.9 x 9.9 cm) et ajoutez une marge de couture de 0.4 inch. Coupez le tissu le long de la ligne de coupe extérieure.",
               "tip": {
@@ -57965,6 +58109,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Coudre tout autour",
               "content": "Cousez le long de la ligne de couture tracée en laissant une ouverture de 2 inch pour retourner.",
               "tip": {
@@ -57992,6 +58140,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Créer le détail central",
               "content": "Tracez un carré de 2\" x 2\" (5.1 x 5.1 cm) au centre et cousez le long des lignes tracées.",
               "tip": {
@@ -58001,6 +58152,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Fermer l'ouverture à la main",
               "content": "Fermez proprement l'ouverture au point échelle (point invisible).",
               "tip": {

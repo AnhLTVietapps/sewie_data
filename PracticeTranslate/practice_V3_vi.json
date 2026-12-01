@@ -108,6 +108,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Đường kính ngoài: 6\" (15.2 cm). Độ dày vòng chun: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -131,6 +132,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Cắt một dải vải kích thước 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -140,6 +144,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "May hai đầu ngắn với nhau",
               "content": "Úp hai mặt phải vải vào nhau và may hai đầu ngắn để tạo thành một vòng vải.",
               "tip": {
@@ -149,6 +156,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "May ống vải",
               "content": "Gấp đôi vòng vải theo chiều dài để tạo bốn lớp. May hai lớp ngoài và giữ hai lớp trong gọn bên trong, không may dính. Khi may, liên tục kéo phần vải bên trong qua ống để lộ đoạn tiếp theo cần may. May tiếp quanh vòng, chừa một lỗ 2-inch để lộn. Lộn vải ra mặt phải qua lỗ chừa.",
               "tip": {
@@ -158,6 +168,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Luồn chun",
               "content": "Luồn chun từ đầu này sang đầu kia qua lỗ chừa. Buộc chắc hai đầu chun và giấu nút bên trong ống vải. May diễu đóng lỗ chừa để hoàn thành dây buộc tóc.",
               "tip": {
@@ -194,6 +207,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -217,6 +231,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Chuẩn bị 2 miếng vải. Vẽ rập hình vuông 3.9\" x 3.9\" (9.9 x 9.9 cm) và thêm đường chừa may 0.4-inch. Cắt vải theo đường cắt ngoài.",
               "tip": {
@@ -226,6 +243,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "May quanh mép",
               "content": "May theo đường may đã đánh dấu, chừa một lỗ 2-inch để lộn.",
               "tip": {
@@ -253,6 +274,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Tạo chi tiết giữa",
               "content": "Vẽ một hình vuông 2\" x 2\" (5.1 x 5.1 cm) ở giữa và may theo các đường đã đánh dấu.",
               "tip": {
@@ -262,6 +286,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Khâu tay đóng lỗ chừa",
               "content": "Khâu giấu mũi để đóng lỗ chừa thật gọn.",
               "tip": {
@@ -306,6 +333,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Khoảng 3.5\" x 3.9\" (8.9 x 9.9 cm) (có thể tùy chỉnh)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -329,6 +357,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Cắt bốn miếng vải kích thước 7.87 inch x 3.54 inch (20 x 9 cm).",
               "tip": {
@@ -338,6 +369,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "May khóa kéo",
               "content": "Đặt một bên khóa kéo giữa hai mặt phải của hai lớp vải, căn theo chiều dài. May dọc mép khóa kéo để cố định các lớp. Lặp lại với bên khóa kéo còn lại và hai miếng vải kia. Sau khi may, hai phần vải ở hai bên khóa kéo phải đối xứng.",
               "tip": {
@@ -356,6 +390,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "May thân túi",
               "content": "Mở các miếng vải và úp hai mặt phải vào nhau. Đảm bảo khóa kéo đã mở một phần trước khi may. May quanh mép ngoài của túi, chừa lỗ rộng khoảng 1.97 inch (5 cm) để lộn.",
               "tip": {
@@ -365,6 +402,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Lộn ra mặt phải",
               "content": "Lộn túi ra mặt phải qua lỗ chừa. Cẩn thận chỉnh các góc và mép, đảm bảo góc đã được lộn hết.",
               "tip": {
@@ -418,6 +458,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -441,6 +482,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Chuẩn bị rập túi tote. Đặt rập lên vải, vẽ theo và thêm đường chừa may 0.4\" (1 cm). Cắt theo đường cắt ngoài. Cắt 2 miếng thân túi ngoài và 2 miếng vải lót.",
               "tip": {
@@ -450,6 +496,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "May thân túi ngoài",
               "content": "Úp hai mặt phải của hai miếng thân túi ngoài vào nhau. May dọc hai bên và đáy, để hở miệng túi và các chỗ luồn quai.",
               "tip": {
@@ -459,6 +508,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "May vải lót",
               "content": "May vải lót giống thân túi ngoài. Chừa một lỗ 2\" (5.1 cm) ở đường may đáy vải lót để lộn sau.",
               "tip": {
@@ -468,6 +520,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Ráp thân túi ngoài và vải lót",
               "content": "Để mặt phải thân túi ngoài hướng ra ngoài và mặt trái vải lót hướng ra ngoài. Cho thân túi ngoài vào trong vải lót. May quanh mép trên túi, để hở các chỗ luồn quai. Bấm khía các đoạn cong quanh miệng túi rồi lộn túi ra mặt phải qua lỗ chừa trên vải lót.",
               "tip": {
@@ -477,6 +532,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "May diễu miệng túi",
               "content": "May diễu sát mép trên quanh miệng túi.",
               "tip": {
@@ -486,6 +544,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "May quai đeo vai",
               "content": "Úp hai mặt phải của hai đầu mỗi quai vào nhau. Gấp hai mép dài vào giữa rồi may dọc mép dài để cố định quai.",
               "tip": {
@@ -495,6 +556,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Đóng lỗ chừa để lộn",
               "content": "Gấp mép vải thô ở lỗ chừa trên vải lót vào trong rồi may mũi thẳng để đóng lỗ. Túi tote đã hoàn thành.",
               "tip": {
@@ -543,6 +607,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -566,6 +631,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Chuẩn bị rập gối kê cổ. Vẽ rập lên vải và thêm đường chừa may 0.4\" (1 cm) quanh toàn bộ hình. Cắt theo đường cắt ngoài để được hai miếng thân gối.",
               "tip": {
@@ -575,6 +643,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "May thân gối",
               "content": "Úp hai mặt phải của hai miếng thân gối vào nhau. May quanh toàn bộ mép, chừa lỗ 2\" (5.1 cm) để lộn gối ra mặt phải.",
               "tip": {
@@ -593,6 +664,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Lộn ra mặt phải",
               "content": "Lộn gối ra mặt phải qua lỗ chừa.",
               "tip": {
@@ -611,6 +685,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Đóng lỗ chừa",
               "content": "Khâu giấu mũi để đóng lỗ chừa. Thắt chỉ chắc để hoàn thành gối kê cổ.",
               "tip": {
@@ -20825,6 +20902,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Khoảng 3.5\" x 3.9\" (8.9 x 9.9 cm) (có thể tùy chỉnh)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -20848,6 +20926,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Cắt bốn miếng vải kích thước 7.87 inch x 3.54 inch (20 x 9 cm).",
               "tip": {
@@ -20857,6 +20938,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "May khóa kéo",
               "content": "Đặt một bên khóa kéo giữa hai mặt phải của hai lớp vải, căn theo chiều dài. May dọc mép khóa kéo để cố định các lớp. Lặp lại với bên khóa kéo còn lại và hai miếng vải kia. Sau khi may, hai phần vải ở hai bên khóa kéo phải đối xứng.",
               "tip": {
@@ -20875,6 +20959,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "May thân túi",
               "content": "Mở các miếng vải và úp hai mặt phải vào nhau. Đảm bảo khóa kéo đã mở một phần trước khi may. May quanh mép ngoài của túi, chừa lỗ rộng khoảng 1.97 inch (5 cm) để lộn.",
               "tip": {
@@ -20884,6 +20971,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Lộn ra mặt phải",
               "content": "Lộn túi ra mặt phải qua lỗ chừa. Cẩn thận chỉnh các góc và mép, đảm bảo góc đã được lộn hết.",
               "tip": {
@@ -20937,6 +21027,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -20960,6 +21051,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Chuẩn bị rập túi tote. Đặt rập lên vải, vẽ theo và thêm đường chừa may 0.4\" (1 cm). Cắt theo đường cắt ngoài. Cắt 2 miếng thân túi ngoài và 2 miếng vải lót.",
               "tip": {
@@ -20969,6 +21065,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "May thân túi ngoài",
               "content": "Úp hai mặt phải của hai miếng thân túi ngoài vào nhau. May dọc hai bên và đáy, để hở miệng túi và các chỗ luồn quai.",
               "tip": {
@@ -20978,6 +21077,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "May vải lót",
               "content": "May vải lót giống thân túi ngoài. Chừa một lỗ 2\" (5.1 cm) ở đường may đáy vải lót để lộn sau.",
               "tip": {
@@ -20987,6 +21089,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Ráp thân túi ngoài và vải lót",
               "content": "Để mặt phải thân túi ngoài hướng ra ngoài và mặt trái vải lót hướng ra ngoài. Cho thân túi ngoài vào trong vải lót. May quanh mép trên túi, để hở các chỗ luồn quai. Bấm khía các đoạn cong quanh miệng túi rồi lộn túi ra mặt phải qua lỗ chừa trên vải lót.",
               "tip": {
@@ -20996,6 +21101,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "May diễu miệng túi",
               "content": "May diễu sát mép trên quanh miệng túi.",
               "tip": {
@@ -21005,6 +21113,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "May quai đeo vai",
               "content": "Úp hai mặt phải của hai đầu mỗi quai vào nhau. Gấp hai mép dài vào giữa rồi may dọc mép dài để cố định quai.",
               "tip": {
@@ -21014,6 +21125,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Đóng lỗ chừa để lộn",
               "content": "Gấp mép vải thô ở lỗ chừa trên vải lót vào trong rồi may mũi thẳng để đóng lỗ. Túi tote đã hoàn thành.",
               "tip": {
@@ -41370,6 +41484,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -41393,6 +41508,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Chuẩn bị rập gối kê cổ. Vẽ rập lên vải và thêm đường chừa may 0.4\" (1 cm) quanh toàn bộ hình. Cắt theo đường cắt ngoài để được hai miếng thân gối.",
               "tip": {
@@ -41402,6 +41520,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "May thân gối",
               "content": "Úp hai mặt phải của hai miếng thân gối vào nhau. May quanh toàn bộ mép, chừa lỗ 2\" (5.1 cm) để lộn gối ra mặt phải.",
               "tip": {
@@ -41420,6 +41541,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Lộn ra mặt phải",
               "content": "Lộn gối ra mặt phải qua lỗ chừa.",
               "tip": {
@@ -41438,6 +41562,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Đóng lỗ chừa",
               "content": "Khâu giấu mũi để đóng lỗ chừa. Thắt chỉ chắc để hoàn thành gối kê cổ.",
               "tip": {
@@ -57847,6 +57974,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Đường kính ngoài: 6\" (15.2 cm). Độ dày vòng chun: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -57870,6 +57998,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Cắt một dải vải kích thước 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -57879,6 +58010,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "May hai đầu ngắn với nhau",
               "content": "Úp hai mặt phải vải vào nhau và may hai đầu ngắn để tạo thành một vòng vải.",
               "tip": {
@@ -57888,6 +58022,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "May ống vải",
               "content": "Gấp đôi vòng vải theo chiều dài để tạo bốn lớp. May hai lớp ngoài và giữ hai lớp trong gọn bên trong, không may dính. Khi may, liên tục kéo phần vải bên trong qua ống để lộ đoạn tiếp theo cần may. May tiếp quanh vòng, chừa một lỗ 2-inch để lộn. Lộn vải ra mặt phải qua lỗ chừa.",
               "tip": {
@@ -57897,6 +58034,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Luồn chun",
               "content": "Luồn chun từ đầu này sang đầu kia qua lỗ chừa. Buộc chắc hai đầu chun và giấu nút bên trong ống vải. May diễu đóng lỗ chừa để hoàn thành dây buộc tóc.",
               "tip": {
@@ -57933,6 +58073,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
@@ -57956,6 +58097,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cắt và chuẩn bị vải",
               "content": "Chuẩn bị 2 miếng vải. Vẽ rập hình vuông 3.9\" x 3.9\" (9.9 x 9.9 cm) và thêm đường chừa may 0.4-inch. Cắt vải theo đường cắt ngoài.",
               "tip": {
@@ -57965,6 +58109,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "May quanh mép",
               "content": "May theo đường may đã đánh dấu, chừa một lỗ 2-inch để lộn.",
               "tip": {
@@ -57992,6 +58140,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Tạo chi tiết giữa",
               "content": "Vẽ một hình vuông 2\" x 2\" (5.1 x 5.1 cm) ở giữa và may theo các đường đã đánh dấu.",
               "tip": {
@@ -58001,6 +58152,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Khâu tay đóng lỗ chừa",
               "content": "Khâu giấu mũi để đóng lỗ chừa thật gọn.",
               "tip": {

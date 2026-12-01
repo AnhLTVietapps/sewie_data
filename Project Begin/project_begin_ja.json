@@ -12,6 +12,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "外径: 6\" (15.2 cm)。伸縮リングの厚さ: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "表地",
@@ -35,6 +36,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "布を裁断して準備する",
               "content": "27.5\" x 6\" (69.9 x 15.2 cm)の布を1枚裁断します。",
               "tip": {
@@ -44,6 +48,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "短い辺どうしを縫い合わせる",
               "content": "布を中表に合わせて短い辺どうしを縫い、輪にします。",
               "tip": {
@@ -53,6 +60,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "筒状に縫う",
               "content": "輪を長辺方向に半分に折り、布を4枚重ねにします。内側の2枚を折り込んで縫い込まないようにしながら、外側の2枚を縫います。縫い進めながら内側の布を筒から引き出し、次に縫う部分を出します。返し口として2-inchの開きを残し、輪を一周縫います。返し口から布を表に返します。",
               "tip": {
@@ -62,6 +72,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "ゴムを通す",
               "content": "返し口からゴムを反対側の端まで通します。ゴムの両端をしっかり結び、結び目を布の筒の中に入れます。返し口にステッチをかけて閉じれば、シュシュの完成です。",
               "tip": {
@@ -98,6 +111,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "表地",
@@ -121,6 +135,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "布を裁断して準備する",
               "content": "布を2枚用意します。3.9\" x 3.9\" (9.9 x 9.9 cm)の正方形の型紙を写し、0.4-inchの縫い代を加えます。外側の裁断線に沿って布を切ります。",
               "tip": {
@@ -130,6 +147,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "周囲を縫う",
               "content": "印を付けた縫い線に沿って、表に返すための2-inchの返し口を残して縫います。",
               "tip": {
@@ -157,6 +178,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "中央の飾りを作る",
               "content": "中央に2\" x 2\" (5.1 x 5.1 cm)の正方形を描き、印を付けた線に沿って縫います。",
               "tip": {
@@ -166,6 +190,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "返し口を手縫いで閉じる",
               "content": "コの字とじ（目立たない縫い方）で返し口をきれいに閉じます。",
               "tip": {
@@ -434,6 +461,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "表地",
@@ -457,6 +485,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "布を裁断して準備する",
               "content": "ネックピローの型紙を用意します。型紙を布に写し、全周に0.4\" (1 cm)の縫い代を加えます。外側の裁断線に沿って切り、ピロー本体を2枚作ります。",
               "tip": {
@@ -466,6 +497,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "ピロー本体を縫う",
               "content": "ピロー本体2枚を中表に合わせます。表に返すための2\" (5.1 cm)の返し口を残し、周囲を縫います。",
               "tip": {
@@ -484,6 +518,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "表に返す",
               "content": "返し口からピローを表に返します。",
               "tip": {
@@ -502,6 +539,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "返し口を閉じる",
               "content": "返し口をコの字とじで閉じます。糸をしっかり結んでネックピローを完成させます。",
               "tip": {
@@ -546,6 +586,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "表地",
@@ -569,6 +610,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "布を裁断して準備する",
               "content": "トートバッグの型紙を用意します。型紙を布の上に置いて輪郭を写し、0.4\" (1 cm)の縫い代を加えます。外側の裁断線に沿って切ります。表地を2枚、裏地を2枚裁断します。",
               "tip": {
@@ -578,6 +624,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "バッグの表地を縫う",
               "content": "表地2枚を中表に合わせます。バッグの口と肩ひもを付ける部分を縫わずに残し、両脇と底を縫います。",
               "tip": {
@@ -587,6 +636,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "裏地を縫う",
               "content": "表地と同じように裏地を縫います。後で表に返すため、裏地の底の縫い目に2\" (5.1 cm)の返し口を残します。",
               "tip": {
@@ -596,6 +648,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "表地と裏地を縫い合わせる",
               "content": "バッグの表地を表に返し、裏地は裏を外側にしたままにします。表地を裏地の中に入れます。肩ひもを付ける部分を縫わずに残し、バッグの上端を一周縫います。口の周囲のカーブに切り込みを入れ、裏地の返し口からバッグを表に返します。",
               "tip": {
@@ -605,6 +660,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "バッグの口にステッチをかける",
               "content": "バッグの口の上端近くを一周ステッチします。",
               "tip": {
@@ -614,6 +672,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "肩ひもを縫う",
               "content": "各肩ひもの両端を中表に合わせます。長辺の両端を中心に向かって内側に折り、長辺に沿って縫い、肩ひもを固定します。",
               "tip": {
@@ -623,6 +684,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "返し口を閉じる",
               "content": "裏地の返し口の裁ち端を内側に折り、直線縫いで閉じます。これでトートバッグの完成です。",
               "tip": {

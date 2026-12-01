@@ -108,6 +108,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Outside diameter: 6\" (15.2 cm). Elastic ring thickness: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -131,6 +132,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare Fabric",
               "content": "Cut one fabric strip measuring 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -140,6 +144,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Sew the Short Ends Together",
               "content": "Place the fabric right sides together and sew the two short ends together to form a fabric loop.",
               "tip": {
@@ -149,6 +156,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Sew the Tube",
               "content": "Fold the loop in half lengthwise to create four fabric layers. Sew along the outer two layers while keeping the inner two layers tucked inside and unsewn. As you sew, continuously pull the inner fabric through the tube to expose the next section to be stitched. Continue sewing around the loop, leaving a 2-inch opening for turning. Turn the fabric right side out through the opening.",
               "tip": {
@@ -158,6 +168,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Insert the Elastic",
               "content": "Thread the elastic through the opening from one end to the other. Tie the elastic ends together securely and tuck the knot inside the fabric tube. Topstitch the opening closed to complete the scrunchie.",
               "tip": {
@@ -194,6 +207,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -217,6 +231,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare Fabric",
               "content": "Prepare 2 fabric pieces. Trace a 3.9\" x 3.9\" (9.9 x 9.9 cm) square pattern and add a 0.4-inch seam allowance. Cut the fabric along the outer cutting line.",
               "tip": {
@@ -226,6 +243,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Sew Around the Edges",
               "content": "Sew around the marked seam line, leaving a 2-inch opening for turning.",
               "tip": {
@@ -253,6 +274,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Create the Center Detail",
               "content": "Draw a 2\" x 2\" (5.1 x 5.1 cm) square in the center and sew along the marked lines.",
               "tip": {
@@ -262,6 +286,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Hand Stitch the Opening",
               "content": "Use a ladder stitch (invisible stitch) to close the opening neatly.",
               "tip": {
@@ -306,6 +333,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Approximately 3.5\" x 3.9\" (8.9 x 9.9 cm) (customizable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -329,6 +357,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare the Fabric",
               "content": "Cut four fabric pieces measuring 7.87 inches x 3.54 inches (20 x 9 cm).",
               "tip": {
@@ -338,6 +369,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "Attach the Zipper",
               "content": "Place one side of the zipper between the right sides of two fabric layers, aligning it lengthwise. Sew along the zipper edge to secure the layers. Repeat with the other side of the zipper and the remaining two fabric pieces. Once sewn, the two fabric sections should be symmetrical on either side of the zipper.",
               "tip": {
@@ -356,6 +390,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "Sew the Pouch Body",
               "content": "Open the fabric pieces and place the right sides together. Ensure the zipper is partially open before sewing. Stitch around the outer edges of the pouch, leaving an opening approximately 1.97 inches (5 cm) wide for turning.",
               "tip": {
@@ -365,6 +402,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Turn Right Side Out",
               "content": "Turn the pouch right side out through the opening. Carefully shape all corners and edges, making sure the corners are fully turned out.",
               "tip": {
@@ -418,6 +458,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -441,6 +482,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Cut and Prepare the Fabric",
               "content": "Prepare the tote bag pattern. Place the pattern on the fabric, trace around it, and add a 0.4\" (1 cm) seam allowance. Cut along the outer cutting line. Cut 2 outer bag pieces and 2 lining pieces.",
               "tip": {
@@ -450,6 +496,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Sew the Outer Bag",
               "content": "Place the two outer bag pieces right sides together. Sew around the sides and bottom edges, leaving the bag opening and strap openings unsewn.",
               "tip": {
@@ -459,6 +508,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Sew the Lining",
               "content": "Sew the lining in the same way as the outer bag. Leave a 2\" (5.1 cm) opening in the bottom seam of the lining for turning later.",
               "tip": {
@@ -468,6 +520,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Join the Outer Bag and Lining",
               "content": "Place the outer bag right side out and the lining wrong side out. Insert the outer bag into the lining. Sew around the top edge of the bag, leaving the strap openings unsewn. Clip the curved areas around the top opening, then turn the bag right side out through the opening in the lining.",
               "tip": {
@@ -477,6 +532,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Topstitch the Bag Opening",
               "content": "Topstitch close to the top edge around the bag opening.",
               "tip": {
@@ -486,6 +544,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Sew the Shoulder Straps",
               "content": "Place the two ends of each strap right sides together. Fold both long edges inward toward the center, then sew along the long edge to secure the straps.",
               "tip": {
@@ -495,6 +556,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Close the Turning Opening",
               "content": "Fold the raw edges of the lining opening inward and sew a straight stitch to close the opening. The tote bag is now complete.",
               "tip": {
@@ -543,6 +607,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -566,6 +631,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare the Fabric",
               "content": "Prepare the neck pillow pattern. Trace the pattern onto the fabric and add a 0.4\" (1 cm) seam allowance around the entire shape. Cut the fabric along the outer cutting line to create two pillow body pieces.",
               "tip": {
@@ -575,6 +643,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Sew the Pillow Body",
               "content": "Place the two pillow body pieces right sides together. Sew around the entire edge, leaving a 2\" (5.1 cm) opening for turning the pillow right side out.",
               "tip": {
@@ -593,6 +664,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Turn Right Side Out",
               "content": "Turn the pillow right side out through the opening.",
               "tip": {
@@ -611,6 +685,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Close the Opening",
               "content": "Use a ladder stitch to close the opening. Tie off the thread securely to complete the neck pillow.",
               "tip": {
@@ -20825,6 +20902,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Approximately 3.5\" x 3.9\" (8.9 x 9.9 cm) (customizable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -20848,6 +20926,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare the Fabric",
               "content": "Cut four fabric pieces measuring 7.87 inches x 3.54 inches (20 x 9 cm).",
               "tip": {
@@ -20857,6 +20938,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "Attach the Zipper",
               "content": "Place one side of the zipper between the right sides of two fabric layers, aligning it lengthwise. Sew along the zipper edge to secure the layers. Repeat with the other side of the zipper and the remaining two fabric pieces. Once sewn, the two fabric sections should be symmetrical on either side of the zipper.",
               "tip": {
@@ -20875,6 +20959,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "Sew the Pouch Body",
               "content": "Open the fabric pieces and place the right sides together. Ensure the zipper is partially open before sewing. Stitch around the outer edges of the pouch, leaving an opening approximately 1.97 inches (5 cm) wide for turning.",
               "tip": {
@@ -20884,6 +20971,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Turn Right Side Out",
               "content": "Turn the pouch right side out through the opening. Carefully shape all corners and edges, making sure the corners are fully turned out.",
               "tip": {
@@ -20937,6 +21027,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -20960,6 +21051,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Cut and Prepare the Fabric",
               "content": "Prepare the tote bag pattern. Place the pattern on the fabric, trace around it, and add a 0.4\" (1 cm) seam allowance. Cut along the outer cutting line. Cut 2 outer bag pieces and 2 lining pieces.",
               "tip": {
@@ -20969,6 +21065,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Sew the Outer Bag",
               "content": "Place the two outer bag pieces right sides together. Sew around the sides and bottom edges, leaving the bag opening and strap openings unsewn.",
               "tip": {
@@ -20978,6 +21077,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Sew the Lining",
               "content": "Sew the lining in the same way as the outer bag. Leave a 2\" (5.1 cm) opening in the bottom seam of the lining for turning later.",
               "tip": {
@@ -20987,6 +21089,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Join the Outer Bag and Lining",
               "content": "Place the outer bag right side out and the lining wrong side out. Insert the outer bag into the lining. Sew around the top edge of the bag, leaving the strap openings unsewn. Clip the curved areas around the top opening, then turn the bag right side out through the opening in the lining.",
               "tip": {
@@ -20996,6 +21101,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Topstitch the Bag Opening",
               "content": "Topstitch close to the top edge around the bag opening.",
               "tip": {
@@ -21005,6 +21113,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Sew the Shoulder Straps",
               "content": "Place the two ends of each strap right sides together. Fold both long edges inward toward the center, then sew along the long edge to secure the straps.",
               "tip": {
@@ -21014,6 +21125,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Close the Turning Opening",
               "content": "Fold the raw edges of the lining opening inward and sew a straight stitch to close the opening. The tote bag is now complete.",
               "tip": {
@@ -41370,6 +41484,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -41393,6 +41508,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare the Fabric",
               "content": "Prepare the neck pillow pattern. Trace the pattern onto the fabric and add a 0.4\" (1 cm) seam allowance around the entire shape. Cut the fabric along the outer cutting line to create two pillow body pieces.",
               "tip": {
@@ -41402,6 +41520,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Sew the Pillow Body",
               "content": "Place the two pillow body pieces right sides together. Sew around the entire edge, leaving a 2\" (5.1 cm) opening for turning the pillow right side out.",
               "tip": {
@@ -41420,6 +41541,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Turn Right Side Out",
               "content": "Turn the pillow right side out through the opening.",
               "tip": {
@@ -41438,6 +41562,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Close the Opening",
               "content": "Use a ladder stitch to close the opening. Tie off the thread securely to complete the neck pillow.",
               "tip": {
@@ -57847,6 +57974,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Outside diameter: 6\" (15.2 cm). Elastic ring thickness: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -57870,6 +57998,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare Fabric",
               "content": "Cut one fabric strip measuring 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -57879,6 +58010,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Sew the Short Ends Together",
               "content": "Place the fabric right sides together and sew the two short ends together to form a fabric loop.",
               "tip": {
@@ -57888,6 +58022,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Sew the Tube",
               "content": "Fold the loop in half lengthwise to create four fabric layers. Sew along the outer two layers while keeping the inner two layers tucked inside and unsewn. As you sew, continuously pull the inner fabric through the tube to expose the next section to be stitched. Continue sewing around the loop, leaving a 2-inch opening for turning. Turn the fabric right side out through the opening.",
               "tip": {
@@ -57897,6 +58034,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Insert the Elastic",
               "content": "Thread the elastic through the opening from one end to the other. Tie the elastic ends together securely and tuck the knot inside the fabric tube. Topstitch the opening closed to complete the scrunchie.",
               "tip": {
@@ -57933,6 +58073,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
@@ -57956,6 +58097,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cut and Prepare Fabric",
               "content": "Prepare 2 fabric pieces. Trace a 3.9\" x 3.9\" (9.9 x 9.9 cm) square pattern and add a 0.4-inch seam allowance. Cut the fabric along the outer cutting line.",
               "tip": {
@@ -57965,6 +58109,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Sew Around the Edges",
               "content": "Sew around the marked seam line, leaving a 2-inch opening for turning.",
               "tip": {
@@ -57992,6 +58140,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Create the Center Detail",
               "content": "Draw a 2\" x 2\" (5.1 x 5.1 cm) square in the center and sew along the marked lines.",
               "tip": {
@@ -58001,6 +58152,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Hand Stitch the Opening",
               "content": "Use a ladder stitch (invisible stitch) to close the opening neatly.",
               "tip": {

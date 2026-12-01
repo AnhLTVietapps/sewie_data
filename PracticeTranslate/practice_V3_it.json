@@ -108,6 +108,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Diametro esterno: 6\" (15.2 cm). Spessore dell'anello elastico: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -131,6 +132,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Taglia una striscia di tessuto da 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -140,6 +144,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Cuci insieme le estremità corte",
               "content": "Metti il tessuto diritto contro diritto e cuci insieme le due estremità corte per formare un anello di tessuto.",
               "tip": {
@@ -149,6 +156,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Cuci il tubo",
               "content": "Piega l'anello a metà nel senso della lunghezza per creare quattro strati di tessuto. Cuci lungo i due strati esterni tenendo i due strati interni ripiegati dentro e non cuciti. Mentre cuci, tira continuamente il tessuto interno attraverso il tubo per esporre la sezione successiva da cucire. Continua a cucire lungo l'anello, lasciando un'apertura di 2-inch per rivoltare. Rivolta il tessuto sul diritto attraverso l'apertura.",
               "tip": {
@@ -158,6 +168,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Inserisci l'elastico",
               "content": "Infila l'elastico attraverso l'apertura da un'estremità all'altra. Annoda bene le estremità dell'elastico e infila il nodo dentro il tubo di tessuto. Impuntura l'apertura per chiuderla e completare lo scrunchie.",
               "tip": {
@@ -194,6 +207,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -217,6 +231,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Prepara 2 pezzi di tessuto. Traccia un cartamodello quadrato da 3.9\" x 3.9\" (9.9 x 9.9 cm) e aggiungi un margine di cucitura di 0.4-inch. Taglia il tessuto lungo la linea di taglio esterna.",
               "tip": {
@@ -226,6 +243,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Cuci lungo i bordi",
               "content": "Cuci lungo la linea di cucitura segnata, lasciando un'apertura di 2-inch per rivoltare.",
               "tip": {
@@ -253,6 +274,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Crea il dettaglio centrale",
               "content": "Disegna un quadrato da 2\" x 2\" (5.1 x 5.1 cm) al centro e cuci lungo le linee segnate.",
               "tip": {
@@ -262,6 +286,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Cuci l'apertura a mano",
               "content": "Usa un punto scaletta (punto invisibile) per chiudere l'apertura in modo ordinato.",
               "tip": {
@@ -306,6 +333,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Circa 3.5\" x 3.9\" (8.9 x 9.9 cm) (personalizzabile)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -329,6 +357,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Taglia quattro pezzi di tessuto da 7.87 inches x 3.54 inches (20 x 9 cm).",
               "tip": {
@@ -338,6 +369,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "Attacca la cerniera",
               "content": "Metti un lato della cerniera tra i diritti di due strati di tessuto, allineandola nel senso della lunghezza. Cuci lungo il bordo della cerniera per fissare gli strati. Ripeti con l'altro lato della cerniera e gli altri due pezzi di tessuto. Una volta cucite, le due sezioni di tessuto devono essere simmetriche ai due lati della cerniera.",
               "tip": {
@@ -356,6 +390,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "Cuci il corpo del borsellino",
               "content": "Apri i pezzi di tessuto e mettili diritto contro diritto. Assicurati che la cerniera sia parzialmente aperta prima di cucire. Cuci lungo i bordi esterni del borsellino, lasciando un'apertura di circa 1.97 inches (5 cm) per rivoltare.",
               "tip": {
@@ -365,6 +402,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Rivolta sul diritto",
               "content": "Rivolta il borsellino sul diritto attraverso l'apertura. Modella con cura tutti gli angoli e i bordi, assicurandoti che gli angoli siano completamente rivoltati.",
               "tip": {
@@ -418,6 +458,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -441,6 +482,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Prepara il cartamodello della shopper. Appoggia il cartamodello sul tessuto, tracciane il contorno e aggiungi un margine di cucitura di 0.4\" (1 cm). Taglia lungo la linea di taglio esterna. Taglia 2 pezzi per la borsa esterna e 2 pezzi per la fodera.",
               "tip": {
@@ -450,6 +496,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Cuci la borsa esterna",
               "content": "Metti i due pezzi della borsa esterna diritto contro diritto. Cuci lungo i lati e il fondo, lasciando non cucite l'apertura della borsa e le aperture dei manici.",
               "tip": {
@@ -459,6 +508,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Cuci la fodera",
               "content": "Cuci la fodera allo stesso modo della borsa esterna. Lascia un'apertura di 2\" (5.1 cm) nella cucitura del fondo della fodera per rivoltare in seguito.",
               "tip": {
@@ -468,6 +520,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Unisci la borsa esterna e la fodera",
               "content": "Metti la borsa esterna sul diritto e la fodera sul rovescio. Inserisci la borsa esterna nella fodera. Cuci lungo il bordo superiore della borsa, lasciando non cucite le aperture dei manici. Fai delle tacche nelle zone curve intorno all'apertura superiore, poi rivolta la borsa sul diritto attraverso l'apertura nella fodera.",
               "tip": {
@@ -477,6 +532,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Impuntura l'apertura della borsa",
               "content": "Impuntura vicino al bordo superiore intorno all'apertura della borsa.",
               "tip": {
@@ -486,6 +544,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Cuci i manici per la spalla",
               "content": "Metti le due estremità di ogni manico diritto contro diritto. Ripiega entrambi i bordi lunghi verso l'interno, verso il centro, poi cuci lungo il bordo lungo per fissare i manici.",
               "tip": {
@@ -495,6 +556,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Chiudi l'apertura per rivoltare",
               "content": "Ripiega verso l'interno i bordi a vivo dell'apertura della fodera e cuci un punto dritto per chiudere l'apertura. La shopper è ora completa.",
               "tip": {
@@ -543,6 +607,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -566,6 +631,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Prepara il cartamodello del cuscino per il collo. Traccia il cartamodello sul tessuto e aggiungi un margine di cucitura di 0.4\" (1 cm) intorno a tutta la forma. Taglia il tessuto lungo la linea di taglio esterna per creare due pezzi per il corpo del cuscino.",
               "tip": {
@@ -575,6 +643,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Cuci il corpo del cuscino",
               "content": "Metti i due pezzi del corpo del cuscino diritto contro diritto. Cuci lungo tutto il bordo, lasciando un'apertura di 2\" (5.1 cm) per rivoltare il cuscino sul diritto.",
               "tip": {
@@ -593,6 +664,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Rivolta sul diritto",
               "content": "Rivolta il cuscino sul diritto attraverso l'apertura.",
               "tip": {
@@ -611,6 +685,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Chiudi l'apertura",
               "content": "Usa un punto scaletta per chiudere l'apertura. Annoda bene il filo per completare il cuscino per il collo.",
               "tip": {
@@ -20825,6 +20902,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "Circa 3.5\" x 3.9\" (8.9 x 9.9 cm) (personalizzabile)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -20848,6 +20926,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Taglia quattro pezzi di tessuto da 7.87 inches x 3.54 inches (20 x 9 cm).",
               "tip": {
@@ -20857,6 +20938,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "Attacca la cerniera",
               "content": "Metti un lato della cerniera tra i diritti di due strati di tessuto, allineandola nel senso della lunghezza. Cuci lungo il bordo della cerniera per fissare gli strati. Ripeti con l'altro lato della cerniera e gli altri due pezzi di tessuto. Una volta cucite, le due sezioni di tessuto devono essere simmetriche ai due lati della cerniera.",
               "tip": {
@@ -20875,6 +20959,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "Cuci il corpo del borsellino",
               "content": "Apri i pezzi di tessuto e mettili diritto contro diritto. Assicurati che la cerniera sia parzialmente aperta prima di cucire. Cuci lungo i bordi esterni del borsellino, lasciando un'apertura di circa 1.97 inches (5 cm) per rivoltare.",
               "tip": {
@@ -20884,6 +20971,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Rivolta sul diritto",
               "content": "Rivolta il borsellino sul diritto attraverso l'apertura. Modella con cura tutti gli angoli e i bordi, assicurandoti che gli angoli siano completamente rivoltati.",
               "tip": {
@@ -20937,6 +21027,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -20960,6 +21051,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Prepara il cartamodello della shopper. Appoggia il cartamodello sul tessuto, tracciane il contorno e aggiungi un margine di cucitura di 0.4\" (1 cm). Taglia lungo la linea di taglio esterna. Taglia 2 pezzi per la borsa esterna e 2 pezzi per la fodera.",
               "tip": {
@@ -20969,6 +21065,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Cuci la borsa esterna",
               "content": "Metti i due pezzi della borsa esterna diritto contro diritto. Cuci lungo i lati e il fondo, lasciando non cucite l'apertura della borsa e le aperture dei manici.",
               "tip": {
@@ -20978,6 +21077,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Cuci la fodera",
               "content": "Cuci la fodera allo stesso modo della borsa esterna. Lascia un'apertura di 2\" (5.1 cm) nella cucitura del fondo della fodera per rivoltare in seguito.",
               "tip": {
@@ -20987,6 +21089,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Unisci la borsa esterna e la fodera",
               "content": "Metti la borsa esterna sul diritto e la fodera sul rovescio. Inserisci la borsa esterna nella fodera. Cuci lungo il bordo superiore della borsa, lasciando non cucite le aperture dei manici. Fai delle tacche nelle zone curve intorno all'apertura superiore, poi rivolta la borsa sul diritto attraverso l'apertura nella fodera.",
               "tip": {
@@ -20996,6 +21101,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Impuntura l'apertura della borsa",
               "content": "Impuntura vicino al bordo superiore intorno all'apertura della borsa.",
               "tip": {
@@ -21005,6 +21113,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Cuci i manici per la spalla",
               "content": "Metti le due estremità di ogni manico diritto contro diritto. Ripiega entrambi i bordi lunghi verso l'interno, verso il centro, poi cuci lungo il bordo lungo per fissare i manici.",
               "tip": {
@@ -21014,6 +21125,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Chiudi l'apertura per rivoltare",
               "content": "Ripiega verso l'interno i bordi a vivo dell'apertura della fodera e cuci un punto dritto per chiudere l'apertura. La shopper è ora completa.",
               "tip": {
@@ -41370,6 +41484,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -41393,6 +41508,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Prepara il cartamodello del cuscino per il collo. Traccia il cartamodello sul tessuto e aggiungi un margine di cucitura di 0.4\" (1 cm) intorno a tutta la forma. Taglia il tessuto lungo la linea di taglio esterna per creare due pezzi per il corpo del cuscino.",
               "tip": {
@@ -41402,6 +41520,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Cuci il corpo del cuscino",
               "content": "Metti i due pezzi del corpo del cuscino diritto contro diritto. Cuci lungo tutto il bordo, lasciando un'apertura di 2\" (5.1 cm) per rivoltare il cuscino sul diritto.",
               "tip": {
@@ -41420,6 +41541,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Rivolta sul diritto",
               "content": "Rivolta il cuscino sul diritto attraverso l'apertura.",
               "tip": {
@@ -41438,6 +41562,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Chiudi l'apertura",
               "content": "Usa un punto scaletta per chiudere l'apertura. Annoda bene il filo per completare il cuscino per il collo.",
               "tip": {
@@ -57847,6 +57974,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Diametro esterno: 6\" (15.2 cm). Spessore dell'anello elastico: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -57870,6 +57998,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Taglia una striscia di tessuto da 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -57879,6 +58010,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Cuci insieme le estremità corte",
               "content": "Metti il tessuto diritto contro diritto e cuci insieme le due estremità corte per formare un anello di tessuto.",
               "tip": {
@@ -57888,6 +58022,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Cuci il tubo",
               "content": "Piega l'anello a metà nel senso della lunghezza per creare quattro strati di tessuto. Cuci lungo i due strati esterni tenendo i due strati interni ripiegati dentro e non cuciti. Mentre cuci, tira continuamente il tessuto interno attraverso il tubo per esporre la sezione successiva da cucire. Continua a cucire lungo l'anello, lasciando un'apertura di 2-inch per rivoltare. Rivolta il tessuto sul diritto attraverso l'apertura.",
               "tip": {
@@ -57897,6 +58034,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Inserisci l'elastico",
               "content": "Infila l'elastico attraverso l'apertura da un'estremità all'altra. Annoda bene le estremità dell'elastico e infila il nodo dentro il tubo di tessuto. Impuntura l'apertura per chiuderla e completare lo scrunchie.",
               "tip": {
@@ -57933,6 +58073,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
@@ -57956,6 +58097,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Taglio e preparazione del tessuto",
               "content": "Prepara 2 pezzi di tessuto. Traccia un cartamodello quadrato da 3.9\" x 3.9\" (9.9 x 9.9 cm) e aggiungi un margine di cucitura di 0.4-inch. Taglia il tessuto lungo la linea di taglio esterna.",
               "tip": {
@@ -57965,6 +58109,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Cuci lungo i bordi",
               "content": "Cuci lungo la linea di cucitura segnata, lasciando un'apertura di 2-inch per rivoltare.",
               "tip": {
@@ -57992,6 +58140,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Crea il dettaglio centrale",
               "content": "Disegna un quadrato da 2\" x 2\" (5.1 x 5.1 cm) al centro e cuci lungo le linee segnate.",
               "tip": {
@@ -58001,6 +58152,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Cuci l'apertura a mano",
               "content": "Usa un punto scaletta (punto invisibile) per chiudere l'apertura in modo ordinato.",
               "tip": {

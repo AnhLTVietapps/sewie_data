@@ -12,6 +12,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Außendurchmesser: 6\" (15.2 cm). Dicke des Gummirings: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Oberstoff",
@@ -35,6 +36,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Stoff zuschneiden und vorbereiten",
               "content": "Schneide einen Stoffstreifen von 27.5\" x 6\" (69.9 x 15.2 cm) zu.",
               "tip": {
@@ -44,6 +48,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Die kurzen Enden zusammennähen",
               "content": "Lege den Stoff rechts auf rechts und nähe die beiden kurzen Enden zusammen, sodass ein Stoffring entsteht.",
               "tip": {
@@ -53,6 +60,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Den Schlauch nähen",
               "content": "Falte den Ring der Länge nach zur Hälfte, sodass vier Stofflagen entstehen. Nähe die beiden äußeren Lagen zusammen, während die beiden inneren Lagen innen liegen und nicht mitgenäht werden. Ziehe beim Nähen den inneren Stoff fortlaufend durch den Schlauch, um den nächsten Abschnitt freizulegen. Nähe so weiter um den Ring herum und lass eine 2-Zoll-Wendeöffnung frei. Wende den Stoff durch die Öffnung.",
               "tip": {
@@ -62,6 +72,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Das Gummiband einziehen",
               "content": "Ziehe das Gummiband durch die Öffnung einmal ganz herum. Verknote die Enden des Gummibands sicher und schiebe den Knoten in den Stoffschlauch. Steppe die Öffnung zu, um das Scrunchie fertigzustellen.",
               "tip": {
@@ -98,6 +111,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Oberstoff",
@@ -121,6 +135,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Stoff zuschneiden und vorbereiten",
               "content": "Bereite 2 Stoffteile vor. Zeichne ein Quadrat von 3.9\" x 3.9\" (9.9 x 9.9 cm) auf und gib 0.4 Zoll Nahtzugabe hinzu. Schneide den Stoff entlang der äußeren Schnittlinie zu.",
               "tip": {
@@ -130,6 +147,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Rundherum nähen",
               "content": "Nähe entlang der markierten Nahtlinie und lass eine 2-Zoll-Wendeöffnung frei.",
               "tip": {
@@ -157,6 +178,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Das Detail in der Mitte nähen",
               "content": "Zeichne in der Mitte ein Quadrat von 2\" x 2\" (5.1 x 5.1 cm) und nähe entlang der markierten Linien.",
               "tip": {
@@ -166,6 +190,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Die Öffnung von Hand schließen",
               "content": "Schließe die Öffnung sauber mit dem Matratzenstich (unsichtbarer Stich).",
               "tip": {
@@ -434,6 +461,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Oberstoff",
@@ -457,6 +485,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Stoff zuschneiden und vorbereiten",
               "content": "Bereite das Schnittmuster für das Nackenkissen vor. Übertrage das Schnittmuster auf den Stoff und gib rundherum 0.4\" (1 cm) Nahtzugabe hinzu. Schneide den Stoff entlang der äußeren Schnittlinie zu, sodass zwei Kissenteile entstehen.",
               "tip": {
@@ -466,6 +497,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Das Kissen nähen",
               "content": "Lege die beiden Kissenteile rechts auf rechts. Nähe rundherum und lass eine Öffnung von 2\" (5.1 cm) zum Wenden des Kissens frei.",
               "tip": {
@@ -484,6 +518,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Wenden",
               "content": "Wende das Kissen durch die Öffnung.",
               "tip": {
@@ -502,6 +539,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Die Öffnung schließen",
               "content": "Schließe die Öffnung mit dem Matratzenstich. Vernähe den Faden sicher, um das Nackenkissen fertigzustellen.",
               "tip": {
@@ -546,6 +586,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Oberstoff",
@@ -569,6 +610,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Stoff zuschneiden und vorbereiten",
               "content": "Bereite das Schnittmuster für die Tragetasche vor. Lege das Schnittmuster auf den Stoff, zeichne den Umriss nach und gib 0.4\" (1 cm) Nahtzugabe hinzu. Schneide entlang der äußeren Schnittlinie zu. Schneide 2 Außenteile und 2 Futterteile zu.",
               "tip": {
@@ -578,6 +624,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Die Außentasche nähen",
               "content": "Lege die beiden Außenteile rechts auf rechts. Nähe die Seiten und die Unterkante zusammen und lass die Taschenöffnung sowie die Öffnungen für die Träger frei.",
               "tip": {
@@ -587,6 +636,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Das Futter nähen",
               "content": "Nähe das Futter genauso wie die Außentasche. Lass in der Bodennaht des Futters eine Öffnung von 2\" (5.1 cm) zum späteren Wenden frei.",
               "tip": {
@@ -596,6 +648,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Außentasche und Futter verbinden",
               "content": "Wende die Außentasche auf die rechte Stoffseite und das Futter auf die linke Stoffseite. Stecke die Außentasche in das Futter. Nähe rund um die Oberkante der Tasche und lass die Öffnungen für die Träger frei. Schneide die Rundungen an der oberen Öffnung ein und wende die Tasche dann durch die Öffnung im Futter.",
               "tip": {
@@ -605,6 +660,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Die Taschenöffnung absteppen",
               "content": "Steppe knapp an der Oberkante rund um die Taschenöffnung ab.",
               "tip": {
@@ -614,6 +672,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Die Schulterträger nähen",
               "content": "Lege die beiden Enden jedes Trägers rechts auf rechts. Falte beide Längskanten zur Mitte hin ein und nähe dann entlang der Längskante, um die Träger zu fixieren.",
               "tip": {
@@ -623,6 +684,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Die Wendeöffnung schließen",
               "content": "Schlage die offenen Schnittkanten der Futteröffnung nach innen und schließe die Öffnung mit einem Geradstich. Die Tragetasche ist jetzt fertig.",
               "tip": {

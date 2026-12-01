@@ -108,6 +108,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "바깥지름: 6\" (15.2 cm). 고무줄 링 두께: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -131,6 +132,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "27.5\" x 6\" (69.9 x 15.2 cm) 크기의 원단 띠 1장을 재단하세요.",
               "tip": {
@@ -140,6 +144,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "짧은 양 끝 박기",
               "content": "원단을 겉면끼리 마주 대고 짧은 양 끝을 박아 고리를 만드세요.",
               "tip": {
@@ -149,6 +156,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "튜브 박기",
               "content": "고리를 길이 방향으로 반 접어 원단이 네 겹이 되게 하세요. 안쪽 두 겹은 안으로 넣어 박히지 않게 하고 바깥쪽 두 겹을 따라 박으세요. 박으면서 안쪽 원단을 튜브에서 계속 끌어내 다음에 박을 부분을 드러내세요. 고리를 따라 계속 박되 뒤집을 2인치 창구멍을 남기세요. 창구멍으로 원단을 뒤집으세요.",
               "tip": {
@@ -158,6 +168,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "고무줄 끼우기",
               "content": "한쪽 끝에서 다른 쪽 끝까지 창구멍을 통해 고무줄을 끼우세요. 고무줄 양 끝을 단단히 묶고 매듭을 원단 튜브 안에 넣으세요. 창구멍을 상침으로 닫아 스크런치를 완성하세요.",
               "tip": {
@@ -194,6 +207,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -217,6 +231,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "원단 2장을 준비하세요. 3.9\" x 3.9\" (9.9 x 9.9 cm) 정사각형 패턴을 그리고 0.4인치 시접을 더하세요. 바깥 재단선을 따라 원단을 자르세요.",
               "tip": {
@@ -226,6 +243,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "가장자리 박기",
               "content": "표시한 박음선을 따라 박되 뒤집을 2인치 창구멍을 남기세요.",
               "tip": {
@@ -253,6 +274,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "가운데 장식 만들기",
               "content": "중앙에 2\" x 2\" (5.1 x 5.1 cm) 정사각형을 그리고 표시선을 따라 박으세요.",
               "tip": {
@@ -262,6 +286,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "창구멍 손바느질로 닫기",
               "content": "공그르기(보이지 않는 바느질)로 창구멍을 깔끔하게 닫으세요.",
               "tip": {
@@ -306,6 +333,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "약 3.5\" x 3.9\" (8.9 x 9.9 cm) (크기 조절 가능)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -329,6 +357,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "7.87인치 x 3.54인치 (20 x 9 cm) 크기의 원단 4장을 재단하세요.",
               "tip": {
@@ -338,6 +369,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "지퍼 달기",
               "content": "지퍼 한쪽을 원단 두 장의 겉면 사이에 길이 방향으로 맞춰 놓으세요. 지퍼 가장자리를 따라 박아 고정하세요. 지퍼 반대쪽도 남은 원단 두 장으로 같은 방법으로 박으세요. 박고 나면 지퍼 양쪽에 원단 부분이 대칭으로 놓여야 합니다.",
               "tip": {
@@ -356,6 +390,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "파우치 몸판 박기",
               "content": "원단 조각을 펼쳐 겉면끼리 마주 대세요. 박기 전에 지퍼를 일부 열어 두세요. 파우치 바깥 가장자리를 따라 박되 뒤집을 약 1.97인치 (5 cm) 너비의 창구멍을 남기세요.",
               "tip": {
@@ -365,6 +402,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "겉면으로 뒤집기",
               "content": "창구멍으로 파우치를 뒤집으세요. 모든 모서리와 가장자리를 조심스럽게 다듬고 모서리를 완전히 밀어내세요.",
               "tip": {
@@ -418,6 +458,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "겉감",
@@ -441,6 +482,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "토트백 패턴을 준비하세요. 패턴을 원단 위에 놓고 둘레를 그린 다음 0.4\" (1 cm) 시접을 더하세요. 바깥 재단선을 따라 자르세요. 가방 겉감 2장과 안감 2장을 재단하세요.",
               "tip": {
@@ -450,6 +496,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "겉가방 박기",
               "content": "겉가방 조각 2장을 겉면끼리 마주 대세요. 양옆과 바닥을 따라 박고 가방 입구와 끈을 달 부분은 박지 마세요.",
               "tip": {
@@ -459,6 +508,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "안감 박기",
               "content": "겉가방과 같은 방법으로 안감을 박으세요. 나중에 뒤집을 수 있도록 안감 바닥 솔기에 2\" (5.1 cm) 창구멍을 남기세요.",
               "tip": {
@@ -468,6 +520,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "겉가방과 안감 잇기",
               "content": "겉가방은 겉면이 밖을 향하게, 안감은 안면이 밖을 향하게 두세요. 겉가방을 안감 안에 넣으세요. 끈을 달 부분은 남겨 두고 가방 윗가장자리를 따라 박으세요. 입구 주위의 곡선에 가위집을 넣은 뒤 안감의 창구멍으로 가방을 뒤집으세요.",
               "tip": {
@@ -477,6 +532,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "가방 입구 상침하기",
               "content": "가방 입구의 윗가장자리 가까이를 상침하세요.",
               "tip": {
@@ -486,6 +544,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "어깨끈 박기",
               "content": "각 끈의 양 끝을 겉면끼리 마주 대세요. 긴 양쪽 가장자리를 가운데로 접은 다음 긴 가장자리를 따라 박아 끈을 고정하세요.",
               "tip": {
@@ -495,6 +556,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "뒤집은 창구멍 닫기",
               "content": "안감 창구멍의 재단면을 안으로 접고 직선 박기로 닫으세요. 토트백이 완성되었습니다.",
               "tip": {
@@ -543,6 +607,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -566,6 +631,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "목베개 패턴을 준비하세요. 패턴을 원단에 옮기고 전체 둘레에 0.4\" (1 cm) 시접을 더하세요. 바깥 재단선을 따라 원단을 잘라 베개 몸판 2장을 만드세요.",
               "tip": {
@@ -575,6 +643,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "베개 몸판 박기",
               "content": "베개 몸판 2장을 겉면끼리 마주 대세요. 베개를 뒤집을 2\" (5.1 cm) 창구멍을 남기고 전체 가장자리를 따라 박으세요.",
               "tip": {
@@ -593,6 +664,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "겉면으로 뒤집기",
               "content": "창구멍으로 베개를 뒤집으세요.",
               "tip": {
@@ -611,6 +685,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "창구멍 닫기",
               "content": "공그르기로 창구멍을 닫으세요. 실을 단단히 매듭지어 목베개를 완성하세요.",
               "tip": {
@@ -20825,6 +20902,7 @@
           "level": "Beginner",
           "time": "0.5 hours",
           "finishedSize": "약 3.5\" x 3.9\" (8.9 x 9.9 cm) (크기 조절 가능)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -20848,6 +20926,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "7.87인치 x 3.54인치 (20 x 9 cm) 크기의 원단 4장을 재단하세요.",
               "tip": {
@@ -20857,6 +20938,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
               "title": "지퍼 달기",
               "content": "지퍼 한쪽을 원단 두 장의 겉면 사이에 길이 방향으로 맞춰 놓으세요. 지퍼 가장자리를 따라 박아 고정하세요. 지퍼 반대쪽도 남은 원단 두 장으로 같은 방법으로 박으세요. 박고 나면 지퍼 양쪽에 원단 부분이 대칭으로 놓여야 합니다.",
               "tip": {
@@ -20875,6 +20959,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
               "title": "파우치 몸판 박기",
               "content": "원단 조각을 펼쳐 겉면끼리 마주 대세요. 박기 전에 지퍼를 일부 열어 두세요. 파우치 바깥 가장자리를 따라 박되 뒤집을 약 1.97인치 (5 cm) 너비의 창구멍을 남기세요.",
               "tip": {
@@ -20884,6 +20971,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
               "title": "겉면으로 뒤집기",
               "content": "창구멍으로 파우치를 뒤집으세요. 모든 모서리와 가장자리를 조심스럽게 다듬고 모서리를 완전히 밀어내세요.",
               "tip": {
@@ -20937,6 +21027,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "겉감",
@@ -20960,6 +21051,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "토트백 패턴을 준비하세요. 패턴을 원단 위에 놓고 둘레를 그린 다음 0.4\" (1 cm) 시접을 더하세요. 바깥 재단선을 따라 자르세요. 가방 겉감 2장과 안감 2장을 재단하세요.",
               "tip": {
@@ -20969,6 +21065,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "겉가방 박기",
               "content": "겉가방 조각 2장을 겉면끼리 마주 대세요. 양옆과 바닥을 따라 박고 가방 입구와 끈을 달 부분은 박지 마세요.",
               "tip": {
@@ -20978,6 +21077,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "안감 박기",
               "content": "겉가방과 같은 방법으로 안감을 박으세요. 나중에 뒤집을 수 있도록 안감 바닥 솔기에 2\" (5.1 cm) 창구멍을 남기세요.",
               "tip": {
@@ -20987,6 +21089,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "겉가방과 안감 잇기",
               "content": "겉가방은 겉면이 밖을 향하게, 안감은 안면이 밖을 향하게 두세요. 겉가방을 안감 안에 넣으세요. 끈을 달 부분은 남겨 두고 가방 윗가장자리를 따라 박으세요. 입구 주위의 곡선에 가위집을 넣은 뒤 안감의 창구멍으로 가방을 뒤집으세요.",
               "tip": {
@@ -20996,6 +21101,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "가방 입구 상침하기",
               "content": "가방 입구의 윗가장자리 가까이를 상침하세요.",
               "tip": {
@@ -21005,6 +21113,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "어깨끈 박기",
               "content": "각 끈의 양 끝을 겉면끼리 마주 대세요. 긴 양쪽 가장자리를 가운데로 접은 다음 긴 가장자리를 따라 박아 끈을 고정하세요.",
               "tip": {
@@ -21014,6 +21125,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "뒤집은 창구멍 닫기",
               "content": "안감 창구멍의 재단면을 안으로 접고 직선 박기로 닫으세요. 토트백이 완성되었습니다.",
               "tip": {
@@ -41370,6 +41484,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -41393,6 +41508,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "목베개 패턴을 준비하세요. 패턴을 원단에 옮기고 전체 둘레에 0.4\" (1 cm) 시접을 더하세요. 바깥 재단선을 따라 원단을 잘라 베개 몸판 2장을 만드세요.",
               "tip": {
@@ -41402,6 +41520,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "베개 몸판 박기",
               "content": "베개 몸판 2장을 겉면끼리 마주 대세요. 베개를 뒤집을 2\" (5.1 cm) 창구멍을 남기고 전체 가장자리를 따라 박으세요.",
               "tip": {
@@ -41420,6 +41541,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "겉면으로 뒤집기",
               "content": "창구멍으로 베개를 뒤집으세요.",
               "tip": {
@@ -41438,6 +41562,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "창구멍 닫기",
               "content": "공그르기로 창구멍을 닫으세요. 실을 단단히 매듭지어 목베개를 완성하세요.",
               "tip": {
@@ -57847,6 +57974,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "바깥지름: 6\" (15.2 cm). 고무줄 링 두께: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -57870,6 +57998,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "27.5\" x 6\" (69.9 x 15.2 cm) 크기의 원단 띠 1장을 재단하세요.",
               "tip": {
@@ -57879,6 +58010,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "짧은 양 끝 박기",
               "content": "원단을 겉면끼리 마주 대고 짧은 양 끝을 박아 고리를 만드세요.",
               "tip": {
@@ -57888,6 +58022,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "튜브 박기",
               "content": "고리를 길이 방향으로 반 접어 원단이 네 겹이 되게 하세요. 안쪽 두 겹은 안으로 넣어 박히지 않게 하고 바깥쪽 두 겹을 따라 박으세요. 박으면서 안쪽 원단을 튜브에서 계속 끌어내 다음에 박을 부분을 드러내세요. 고리를 따라 계속 박되 뒤집을 2인치 창구멍을 남기세요. 창구멍으로 원단을 뒤집으세요.",
               "tip": {
@@ -57897,6 +58034,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "고무줄 끼우기",
               "content": "한쪽 끝에서 다른 쪽 끝까지 창구멍을 통해 고무줄을 끼우세요. 고무줄 양 끝을 단단히 묶고 매듭을 원단 튜브 안에 넣으세요. 창구멍을 상침으로 닫아 스크런치를 완성하세요.",
               "tip": {
@@ -57933,6 +58073,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "겉감",
@@ -57956,6 +58097,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "원단 재단 및 준비",
               "content": "원단 2장을 준비하세요. 3.9\" x 3.9\" (9.9 x 9.9 cm) 정사각형 패턴을 그리고 0.4인치 시접을 더하세요. 바깥 재단선을 따라 원단을 자르세요.",
               "tip": {
@@ -57965,6 +58109,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "가장자리 박기",
               "content": "표시한 박음선을 따라 박되 뒤집을 2인치 창구멍을 남기세요.",
               "tip": {
@@ -57992,6 +58140,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "가운데 장식 만들기",
               "content": "중앙에 2\" x 2\" (5.1 x 5.1 cm) 정사각형을 그리고 표시선을 따라 박으세요.",
               "tip": {
@@ -58001,6 +58152,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "창구멍 손바느질로 닫기",
               "content": "공그르기(보이지 않는 바느질)로 창구멍을 깔끔하게 닫으세요.",
               "tip": {

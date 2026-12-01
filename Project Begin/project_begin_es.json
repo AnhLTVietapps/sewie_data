@@ -12,6 +12,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "Diámetro exterior: 6\" (15.2 cm). Grosor del aro elástico: 2.75\" (7 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tela principal",
@@ -35,6 +36,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cortar y preparar la tela",
               "content": "Corta una tira de tela de 27.5\" x 6\" (69.9 x 15.2 cm).",
               "tip": {
@@ -44,6 +48,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%202_%20Sew%20the%20Short%20Edge.png"
+              ],
               "title": "Coser los extremos cortos",
               "content": "Coloca la tela derecho con derecho y cose los dos extremos cortos para formar un aro de tela.",
               "tip": {
@@ -53,6 +60,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%203_%20Sew%20the%20Long%20Edge.png"
+              ],
               "title": "Coser el tubo",
               "content": "Dobla el aro por la mitad a lo largo para formar cuatro capas de tela. Cose las dos capas exteriores mientras mantienes las dos capas interiores metidas dentro y sin coser. Mientras coses, tira continuamente de la tela interior a través del tubo para dejar a la vista la siguiente sección que vas a coser. Sigue cosiendo alrededor del aro y deja una abertura de 2 pulgadas para dar la vuelta. Da la vuelta al derecho a la tela a través de la abertura.",
               "tip": {
@@ -62,6 +72,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Scrunchie/Step%204_%20Insert%20the%20Elastic.png"
+              ],
               "title": "Insertar el elástico",
               "content": "Pasa el elástico por la abertura de un extremo al otro. Ata firmemente los extremos del elástico y mete el nudo dentro del tubo de tela. Cierra la abertura con un pespunte para terminar el coletero.",
               "tip": {
@@ -98,6 +111,7 @@
           "level": "Beginner",
           "time": "15 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tela principal",
@@ -121,6 +135,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cortar y preparar la tela",
               "content": "Prepara 2 piezas de tela. Traza un patrón cuadrado de 3.9\" x 3.9\" (9.9 x 9.9 cm) y añade un margen de costura de 0.4 pulgadas. Corta la tela por la línea de corte exterior.",
               "tip": {
@@ -130,6 +147,10 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%202_%20Sew%20the%20main%20piece(2).png"
+              ],
               "title": "Coser alrededor de los bordes",
               "content": "Cose por la línea de costura marcada y deja una abertura de 2 pulgadas para dar la vuelta.",
               "tip": {
@@ -157,6 +178,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%203_%20Sew%20the%20inner%20square.png"
+              ],
               "title": "Crear el detalle central",
               "content": "Dibuja un cuadrado de 2\" x 2\" (5.1 x 5.1 cm) en el centro y cose sobre las líneas marcadas.",
               "tip": {
@@ -166,6 +190,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Cerrar la abertura a mano",
               "content": "Usa una puntada invisible (puntada escalera) para cerrar la abertura de forma limpia.",
               "tip": {
@@ -434,6 +461,7 @@
           "level": "Beginner",
           "time": "30 min",
           "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tela principal",
@@ -457,6 +485,9 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
               "title": "Cortar y preparar la tela",
               "content": "Prepara el patrón de la almohada de cuello. Traza el patrón sobre la tela y añade un margen de costura de 0.4\" (1 cm) alrededor de toda la forma. Corta la tela por la línea de corte exterior para obtener dos piezas del cuerpo de la almohada.",
               "tip": {
@@ -466,6 +497,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
               "title": "Coser el cuerpo de la almohada",
               "content": "Coloca las dos piezas del cuerpo de la almohada derecho con derecho. Cose alrededor de todo el borde y deja una abertura de 2\" (5.1 cm) para dar la vuelta al derecho a la almohada.",
               "tip": {
@@ -484,6 +518,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
               "title": "Dar la vuelta al derecho",
               "content": "Da la vuelta al derecho a la almohada a través de la abertura.",
               "tip": {
@@ -502,6 +539,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
               "title": "Cerrar la abertura",
               "content": "Cierra la abertura con puntada invisible (puntada escalera). Remata bien el hilo para terminar la almohada de cuello.",
               "tip": {
@@ -546,6 +586,7 @@
           "level": "Beginner",
           "time": "1 hour",
           "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
           "techPack": [
             {
               "title": "Tela principal",
@@ -569,6 +610,11 @@
           "steps": [
             {
               "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(1).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(2).png",
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%201_%20Cut%20-%20Prepare(3).png"
+              ],
               "title": "Cortar y preparar la tela",
               "content": "Prepara el patrón del bolso tote. Coloca el patrón sobre la tela, traza el contorno y añade un margen de costura de 0.4\" (1 cm). Corta por la línea de corte exterior. Corta 2 piezas del bolso exterior y 2 piezas del forro.",
               "tip": {
@@ -578,6 +624,9 @@
             },
             {
               "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%203_%20Sew%20around%20the%20edges.jpg"
+              ],
               "title": "Coser el bolso exterior",
               "content": "Coloca las dos piezas del bolso exterior derecho con derecho. Cose los laterales y el borde inferior, dejando sin coser la boca del bolso y las aberturas de las asas.",
               "tip": {
@@ -587,6 +636,9 @@
             },
             {
               "number": 3,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%204_%20Sew%20the%20lining.jpg"
+              ],
               "title": "Coser el forro",
               "content": "Cose el forro del mismo modo que el bolso exterior. Deja una abertura de 2\" (5.1 cm) en la costura inferior del forro para dar la vuelta más tarde.",
               "tip": {
@@ -596,6 +648,9 @@
             },
             {
               "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%205_%20Join%20the%20bag%20and%20lining.png"
+              ],
               "title": "Unir el bolso exterior y el forro",
               "content": "Coloca el bolso exterior con el derecho hacia fuera y el forro con el revés hacia fuera. Mete el bolso exterior dentro del forro. Cose alrededor del borde superior del bolso, dejando sin coser las aberturas de las asas. Haz piquetes en las zonas curvas alrededor de la boca y luego da la vuelta al derecho al bolso a través de la abertura del forro.",
               "tip": {
@@ -605,6 +660,9 @@
             },
             {
               "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%209_%20Edge%20stitching.png"
+              ],
               "title": "Pespuntear la boca del bolso",
               "content": "Haz un pespunte cerca del borde superior alrededor de la boca del bolso.",
               "tip": {
@@ -614,6 +672,9 @@
             },
             {
               "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%208_%20Sewing%20the%20Strap.png"
+              ],
               "title": "Coser las asas",
               "content": "Coloca los dos extremos de cada asa derecho con derecho. Dobla ambos bordes largos hacia el centro y luego cose a lo largo del borde largo para fijar las asas.",
               "tip": {
@@ -623,6 +684,9 @@
             },
             {
               "number": 7,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Floral%20Tote%20Bag/Step%206%20%2B%207_%20Sew%20the%20bottom%20lining%20gap%20closed_.jpg"
+              ],
               "title": "Cerrar la abertura para dar la vuelta",
               "content": "Dobla hacia dentro los bordes sin acabar de la abertura del forro y cose con puntada recta para cerrarla. El bolso tote ya está terminado.",
               "tip": {
