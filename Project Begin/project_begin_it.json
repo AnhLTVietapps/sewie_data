@@ -1,0 +1,668 @@
+{
+  "categories": [
+    {
+      "name": "Beginner",
+      "items": [
+        {
+          "id": "everyday-floral-scrunchie",
+          "name": "Everyday Floral Scrunchie",
+          "isLocked": false,
+          "index": 1,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "Diametro esterno: 6\" (15.2 cm). Spessore dell'anello elastico: 2.75\" (7 cm)",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Cotone leggero, raso, lino o tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Cotone leggero, raso, lino o tessuto di recupero\nUna striscia di tessuto da 27.5\" x 6\" (69.9 x 15.2 cm)\nElastico\nFilo"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Cucitura a punto dritto, Rivoltamento del tubo, Inserimento dell'elastico, Impuntura"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Everyday%20Floral%20Scrunchie.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Everyday%20Floral%20Scrunchie.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Taglia una striscia di tessuto da 27.5\" x 6\" (69.9 x 15.2 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa una taglierina rotante e un righello per mantenere dritti i bordi della striscia e assicurarti che lo scrunchie finito abbia una forma uniforme."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Cuci insieme le estremità corte",
+              "content": "Metti il tessuto diritto contro diritto e cuci insieme le due estremità corte per formare un anello di tessuto.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Assicurati che il tessuto non sia attorcigliato prima di cucire insieme le estremità, altrimenti lo scrunchie finito avrà una forma irregolare."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Cuci il tubo",
+              "content": "Piega l'anello a metà nel senso della lunghezza per creare quattro strati di tessuto. Cuci lungo i due strati esterni tenendo i due strati interni ripiegati dentro e non cuciti. Mentre cuci, tira continuamente il tessuto interno attraverso il tubo per esporre la sezione successiva da cucire. Continua a cucire lungo l'anello, lasciando un'apertura di 2-inch per rivoltare. Rivolta il tessuto sul diritto attraverso l'apertura.",
+              "tip": {
+                "type": "warning",
+                "text": "Fai attenzione a non prendere accidentalmente gli strati interni di tessuto nella cucitura, altrimenti il tubo non si rivoltarà correttamente."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Inserisci l'elastico",
+              "content": "Infila l'elastico attraverso l'apertura da un'estremità all'altra. Annoda bene le estremità dell'elastico e infila il nodo dentro il tubo di tessuto. Impuntura l'apertura per chiuderla e completare lo scrunchie.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Tieni ben salde entrambe le estremità dell'elastico mentre lo infili, per evitare che un'estremità scivoli di nuovo dentro il tubo di tessuto."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:06:00"
+            },
+            {
+              "title": "Passo 2: Cuci",
+              "time": "00:18:00"
+            },
+            {
+              "title": "Passo 3: Inserisci l'elastico",
+              "time": "03:25:00"
+            },
+            {
+              "title": "Passo 4: Cuci",
+              "time": "04:03:00"
+            }
+          ]
+        },
+        {
+          "id": "cozy-puffed-coaster",
+          "name": "Cozy Puffed Coaster",
+          "isLocked": "half",
+          "index": 2,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Cotone, cotone da quilting, lino o ritagli di tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Cotone, cotone da quilting, lino o ritagli di tessuto di recupero\nImbottitura in fibra di poliestere o gommapiuma\nAgo per cucire a mano\nFilo"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Cucitura a punto dritto, Rivoltamento, Imbottitura, Punto scaletta"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Cozy%20Puffed%20Coaster.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Cozy%20Puffed%20Coaster.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Cozy%20Puffed%20Coaster%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Prepara 2 pezzi di tessuto. Traccia un cartamodello quadrato da 3.9\" x 3.9\" (9.9 x 9.9 cm) e aggiungi un margine di cucitura di 0.4-inch. Taglia il tessuto lungo la linea di taglio esterna.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa un righello da quilting e un pennarello per tessuto per mantenere tutti i lati perfettamente squadrati e ottenere un sottobicchiere finito più professionale."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Cuci lungo i bordi",
+              "content": "Cuci lungo la linea di cucitura segnata, lasciando un'apertura di 2-inch per rivoltare.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "I principianti spesso dimenticano di lasciare un'apertura per rivoltare o la fanno troppo piccola, rendendo difficile rivoltare il sottobicchiere sul diritto."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Rivolta sul diritto",
+              "content": "Rivolta il sottobicchiere sul diritto attraverso l'apertura.",
+              "tip": {
+                "type": "warning",
+                "text": "Non tirare gli angoli con troppa forza, perché potresti allargare l'apertura o deformare la forma del sottobicchiere."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Aggiungi l'imbottitura",
+              "content": "Usa solo una piccola quantità di imbottitura di poliestere per evitare che il sottobicchiere diventi irregolare o voluminoso. Inserisci l'imbottitura attraverso l'apertura.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Imbottire troppo è un errore comune e può far traballare il sottobicchiere invece di farlo appoggiare piatto sul tavolo."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Crea il dettaglio centrale",
+              "content": "Disegna un quadrato da 2\" x 2\" (5.1 x 5.1 cm) al centro e cuci lungo le linee segnate.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Segna il quadrato dal centro verso l'esterno per assicurarti che il dettaglio cucito resti perfettamente allineato."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Cuci l'apertura a mano",
+              "content": "Usa un punto scaletta (punto invisibile) per chiudere l'apertura in modo ordinato.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Abbina il colore del filo al tessuto, così il punto scaletta diventa praticamente invisibile dopo la chiusura."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:14:00"
+            },
+            {
+              "title": "Passo 2: Cuci",
+              "time": "00:55:00"
+            },
+            {
+              "title": "Passo 3: Rivolta sul diritto",
+              "time": "02:34:00"
+            },
+            {
+              "title": "Passo 4: Imbottisci",
+              "time": "02:58:00"
+            },
+            {
+              "title": "Passo 5: Il dettaglio centrale",
+              "time": "03:18:00"
+            },
+            {
+              "title": "Passo 6: Cuci a mano",
+              "time": "04:33:00"
+            }
+          ]
+        },
+        {
+          "id": "fabric-cat-bookmark",
+          "name": "Fabric Cat Bookmark",
+          "isLocked": "full",
+          "index": 53,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Cotone a trama, cotone per quilting, feltro o tessuto riciclato"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Cotone a trama, cotone per quilting, feltro o tessuto riciclato\nUn pezzo di tessuto rettangolare da 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTessuto bianco per la testa dell'animale\nFilo\nPennarello per tessuto o penna lavabile per tessuto\nPennarello indelebile per tessuto per i dettagli del viso\nSpilli o mollette per cucito"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Tracciatura di modelli, Punto dritto, Rivoltatura, Taglio di curve, Impuntura, Assemblaggio di appliqué, Marcatura di tessuto"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Prepara un pezzo di tessuto da 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepara un modello del tuo animale preferito e traccialo su un pezzo piegato di tessuto bianco. Aggiungi un margine di cucitura di 0.4-inch intorno al modello e taglia lungo la linea di taglio esterna.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantieni il tessuto piegato in modo uniforme mentre tracci e tagli in modo che entrambi i lati della testa dell'animale rimangano perfettamente simmetrici."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Cuci la testa dell'animale",
+              "content": "Metti i pezzi della testa dell'animale diritto contro diritto e cuci lungo la linea di cucitura segnata. Lascia una piccola apertura in fondo alla zona del collo per rivoltare.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Non fare l'apertura per rivoltare troppo piccola, altrimenti sarà difficile rivoltare ordinatamente le orecchie e le sezioni curve."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Rifila e fai le tacche nelle curve",
+              "content": "Rifila i margini di cucitura e fai tacche nelle zone curve e negli angoli.",
+              "tip": {
+                "type": "warning",
+                "text": "Fai tacche vicino alla cucitura senza tagliare i punti, specialmente intorno alle orecchie e ai tratti curvi del viso."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Rivolta la testa dell'animale sul diritto",
+              "content": "Rivolta la testa dell'animale sul diritto attraverso l'apertura lasciata al collo.",
+              "tip": {
+                "type": "warning",
+                "text": "Usate un attrezzo smussato, non forbici o oggetti appuntiti, per non danneggiare il tessuto."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Assembla il segnalibro",
+              "content": "Piega il pezzo di tessuto rettangolare a metà nel senso della lunghezza con il diritto contro diritto. Inserisci la testa dell'animale tra i due strati di tessuto lungo un lato corto, assicurandoti che la testa sia rivolta verso l'interno e sia centrata. Cuci intorno ai tre lati aperti rimanenti, lasciando un'apertura per rivoltare.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Controlla che la testa dell'animale sia centrata prima di cucire, altrimenti il segnalibro finito potrebbe sembrare storto."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Rivolta sul diritto",
+              "content": "Rivolta il segnalibro sul diritto attraverso l'apertura. Modella con cura tutti gli angoli e raddrizza i bordi.",
+              "tip": {
+                "type": "warning",
+                "text": "Tira delicatamente durante la rivoltatura per evitare tensioni sulla cucitura dove è attaccata la testa dell'animale."
+              }
+            },
+            {
+              "number": 7,
+              "title": "Esegui l'impuntura del segnalibro",
+              "content": "Esegui un'impuntura intorno all'intero bordo esterno del segnalibro, chiudendo contemporaneamente l'apertura per rivoltare.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantieni l'impuntura a una distanza uniforme dal bordo per dare al segnalibro una finitura curata e professionale."
+              }
+            },
+            {
+              "number": 8,
+              "title": "Aggiungere i dettagli del viso",
+              "content": "Usa un pennarello indelebile per tessuto per disegnare i tratti del viso dell'animale e i dettagli decorativi. Lascia asciugare completamente l'inchiostro per finire il progetto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Disegna leggermente i tratti del viso prima con un pennarello lavabile per garantire una posizione equilibrata prima di disegnare in modo permanente."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:22:00"
+            },
+            {
+              "title": "Passo 2: Cuci la testa del gatto",
+              "time": "01:48:00"
+            },
+            {
+              "title": "Passo 3: Rifila e fai le tacche",
+              "time": "04:02:00"
+            },
+            {
+              "title": "Passo 4: Rivolta sul diritto",
+              "time": "04:26:00"
+            },
+            {
+              "title": "Passo 5: Cuci il corpo e la testa",
+              "time": "04:35:00"
+            },
+            {
+              "title": "Passo 6: Rivoltare sul diritto",
+              "time": "06:30:00"
+            },
+            {
+              "title": "Passo 7: Impuntura il segnalibro",
+              "time": "07:08:00"
+            },
+            {
+              "title": "Passo 8: Disegna il viso del gatto",
+              "time": "10:18:00"
+            }
+          ]
+        },
+        {
+          "id": "drawstring-pouch",
+          "name": "Drawstring Pouch",
+          "isLocked": "full",
+          "index": 60,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "Circa 6.5\" x 5\" (16.5 x 12.7 cm)",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Cotone, cotone da quilting, lino, tela leggera o tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Cotone, cotone da quilting, lino, tela leggera o tessuto di recupero\nDue pezzi di tessuto da 7.9\" x 6.3\" (20.1 x 16 cm)\nCordoncino per la chiusura\nFilo"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Cucitura diritta, cuciture francesi, impuntura, realizzazione della coulisse, inserimento del cordoncino"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Taglia due pezzi di tessuto da 7.9\" x 6.3\" (20.1 x 16 cm). Traccia una linea guida a 1.5 pollici (3.8 cm) sotto il bordo superiore. Segna 3/8 di pollice (1 cm) da entrambi i bordi laterali nella zona dell'apertura superiore. Piega i bordi laterali e superiori sul rovescio e fissali con le mollette.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Stira i bordi piegati prima di cucire per ottenere coulisse regolari e cuciture laterali più pulite."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Realizza le coulisse",
+              "content": "Cuci lungo i bordi ripiegati per fissare le pieghe laterali e le coulisse superiori.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Non chiudere con la cucitura le aperture laterali delle coulisse, altrimenti non potrai infilarvi il cordoncino."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Cuci il sacchetto con cuciture francesi",
+              "content": "Metti i due pezzi di tessuto rovescio contro rovescio e fissali con le mollette. Cuci i due lati e il fondo. Rifila i margini di cucitura. Rivolta il sacchetto sul rovescio e cuci di nuovo i lati e il fondo, racchiudendo i bordi a vivo nella cucitura.",
+              "tip": {
+                "type": "warning",
+                "text": "Rifila con cura il margine della prima cucitura prima di eseguire la seconda, altrimenti i bordi a vivo potrebbero restare visibili all'interno del sacchetto."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Inserire i cordoncini",
+              "content": "Rivolta il sacchetto sul diritto. Taglia due cordoncini più lunghi di qualche pollice rispetto all'apertura. Infila il primo attraverso entrambe le coulisse in una direzione e il secondo dalla direzione opposta. Annoda saldamente le estremità di ciascun cordoncino per creare la chiusura e completare il progetto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Fissa una spilla da balia all'estremità di ciascun cordoncino per infilarlo nella coulisse più facilmente e in fretta."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:12:00"
+            },
+            {
+              "title": "Passo 2: Cuci le coulisse",
+              "time": "01:56:00"
+            },
+            {
+              "title": "Passo 3: Unisci i pezzi",
+              "time": "02:46:00"
+            },
+            {
+              "title": "Passo 4: Inserisci i cordoncini",
+              "time": "06:13:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Tessuto o tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Tessuto o tessuto di recupero\nLarghezza 59\" (149.9 cm): 18\" (45.7 cm)\nLarghezza 45\" (114.3 cm): 18\" (45.7 cm)\nCorpo del cuscino per il collo: 2 pezzi (secondo il cartamodello)\nTutti i pezzi includono un margine di cucitura di 0.4\" (1 cm).\nImbottitura in fibra di poliestere\nFilo da cucito abbinato\nSpilli o mollette per cucito\nPennarello per tessuto o gesso da sarto\nForbici o taglierina rotante\nStrumento per rivoltare o bacchetta\nAgo per cucire a mano\nFerro da stiro e asse da stiro"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Taglio del cartamodello, Segnatura del margine di cucitura, Cucitura di curve, Taglio delle tacche nelle curve, Rivoltamento, Imbottitura, Punto scaletta, Stiratura"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Comfort%20Neck%20Pillow%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Prepara il cartamodello del cuscino per il collo. Traccia il cartamodello sul tessuto e aggiungi un margine di cucitura di 0.4\" (1 cm) intorno a tutta la forma. Taglia il tessuto lungo la linea di taglio esterna per creare due pezzi per il corpo del cuscino.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Trasferisci eventuali segni di centro o di allineamento dal cartamodello prima di tagliare, per facilitare l'abbinamento dei bordi curvi durante la cucitura."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Cuci il corpo del cuscino",
+              "content": "Metti i due pezzi del corpo del cuscino diritto contro diritto. Cuci lungo tutto il bordo, lasciando un'apertura di 2\" (5.1 cm) per rivoltare il cuscino sul diritto.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Ricordati di lasciare non cucita l'apertura per rivoltare e di fare il punto indietro a entrambe le estremità, così la cucitura resta salda durante il rivoltamento."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Rifila e fai le tacche nelle curve",
+              "content": "Elimina il margine di cucitura in eccesso e fai le tacche nei bordi curvi dove serve.",
+              "tip": {
+                "type": "warning",
+                "text": "Fai le tacche vicino alle cuciture curve senza tagliare i punti, altrimenti la cucitura potrebbe aprirsi quando il cuscino viene rivoltato."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Rivolta sul diritto",
+              "content": "Rivolta il cuscino sul diritto attraverso l'apertura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa uno strumento smussato per rivoltare per spingere fuori delicatamente le sezioni curve senza danneggiare il tessuto."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Imbottisci il cuscino",
+              "content": "Riempi il cuscino con imbottitura in fibra di poliestere attraverso l'apertura. Distribuisci l'imbottitura in modo uniforme in tutto il cuscino finché non raggiunge la consistenza desiderata.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Aggiungi l'imbottitura in fibra gradualmente, invece che tutta in una volta, per evitare grumi e ottenere una forma uniforme e confortevole."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Chiudi l'apertura",
+              "content": "Usa un punto scaletta per chiudere l'apertura. Annoda bene il filo per completare il cuscino per il collo.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantieni i punti scaletta piccoli e ben distanziati, così l'apertura diventa quasi invisibile dopo aver tirato il filo."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Passo 2: Cuci il cuscino",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Passo 3: Rifila - Fai le tacche",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Passo 4: Rivolta sul diritto",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Passo 5: Imbottisci",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Passo 6: Punto scaletta",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "floral-tote-bag",
+          "name": "Floral Tote Bag",
+          "isLocked": "half",
+          "index": 4,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "1 hour",
+          "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Tessuto o tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Tessuto o tessuto di recupero\nLarghezza 59\" (149.9 cm): 27\" (68.6 cm)\nLarghezza 45\" (114.3 cm): 27\" (68.6 cm)\nBorsa esterna: 2 pezzi (secondo il cartamodello)\nFodera: 2 pezzi (secondo il cartamodello)\nManici per la spalla: 2 pezzi (secondo il cartamodello)\nTutti i pezzi includono un margine di cucitura di 0.4\" (1 cm), salvo diversa indicazione.\nFilo da cucito abbinato\nSpilli o mollette per cucito\nPennarello per tessuto o gesso da sarto\nMetro da sarta\nForbici o taglierina rotante\nFerro da stiro e asse da stiro"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Taglio del cartamodello, Segnatura del margine di cucitura, Cucitura a punto dritto, Costruzione della borsa, Costruzione della fodera, Cucitura di curve, Taglio delle tacche nelle curve, Rivoltamento, Impuntura, Costruzione dei manici, Stiratura"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Floral_Tote_Bag.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Floral%20Tote%20Bag.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Floral%20Tote%20Bag%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Prepara il cartamodello della shopper. Appoggia il cartamodello sul tessuto, tracciane il contorno e aggiungi un margine di cucitura di 0.4\" (1 cm). Taglia lungo la linea di taglio esterna. Taglia 2 pezzi per la borsa esterna e 2 pezzi per la fodera.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Trasferisci tutti i segni di riferimento e di allineamento prima di tagliare, per facilitare l'assemblaggio della borsa esterna e della fodera."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Cuci la borsa esterna",
+              "content": "Metti i due pezzi della borsa esterna diritto contro diritto. Cuci lungo i lati e il fondo, lasciando non cucite l'apertura della borsa e le aperture dei manici.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Assicurati che i diritti siano rivolti l'uno verso l'altro prima di cucire, altrimenti le cuciture saranno visibili all'esterno della borsa."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Cuci la fodera",
+              "content": "Cuci la fodera allo stesso modo della borsa esterna. Lascia un'apertura di 2\" (5.1 cm) nella cucitura del fondo della fodera per rivoltare in seguito.",
+              "tip": {
+                "type": "warning",
+                "text": "Fai il punto indietro a entrambe le estremità dell'apertura per rivoltare, per evitare che la cucitura si apra ulteriormente durante il rivoltamento."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Unisci la borsa esterna e la fodera",
+              "content": "Metti la borsa esterna sul diritto e la fodera sul rovescio. Inserisci la borsa esterna nella fodera. Cuci lungo il bordo superiore della borsa, lasciando non cucite le aperture dei manici. Fai delle tacche nelle zone curve intorno all'apertura superiore, poi rivolta la borsa sul diritto attraverso l'apertura nella fodera.",
+              "tip": {
+                "type": "warning",
+                "text": "Fai le tacche nei margini di cucitura curvi con cura, senza tagliare i punti, per aiutare il bordo superiore a restare piatto dopo il rivoltamento."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Impuntura l'apertura della borsa",
+              "content": "Impuntura vicino al bordo superiore intorno all'apertura della borsa.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Stira bene il bordo superiore prima di impunturare, per ottenere una finitura pulita e professionale."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Cuci i manici per la spalla",
+              "content": "Metti le due estremità di ogni manico diritto contro diritto. Ripiega entrambi i bordi lunghi verso l'interno, verso il centro, poi cuci lungo il bordo lungo per fissare i manici.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantieni entrambi i manici esattamente della stessa lunghezza, così la shopper finita pende in modo uniforme quando la porti."
+              }
+            },
+            {
+              "number": 7,
+              "title": "Chiudi l'apertura per rivoltare",
+              "content": "Ripiega verso l'interno i bordi a vivo dell'apertura della fodera e cuci un punto dritto per chiudere l'apertura. La shopper è ora completa.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Ripiega il margine di cucitura in modo uniforme prima di cucire, così l'apertura chiusa si fonde ordinatamente con il resto della fodera."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:14:00"
+            },
+            {
+              "title": "Passo 2: Cuci i pezzi principali",
+              "time": "00:44:00"
+            },
+            {
+              "title": "Passo 3: Cuci i pezzi della fodera",
+              "time": "01:12:00"
+            },
+            {
+              "title": "Passo 4: Cuci la borsa",
+              "time": "01:37:00"
+            },
+            {
+              "title": "Passo 5: Impuntura",
+              "time": "03:18:00"
+            },
+            {
+              "title": "Passo 6: Cuci il manico",
+              "time": "03:50:00"
+            },
+            {
+              "title": "Passo 7: Cuci l'apertura per chiuderla",
+              "time": "04:39:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "categories": [
+    {
+      "name": "Beginner",
+      "items": [
+        {
+          "id": "everyday-floral-scrunchie",
+          "name": "Everyday Floral Scrunchie",
+          "isLocked": false,
+          "index": 1,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "Diámetro exterior: 6\" (15.2 cm). Grosor del aro elástico: 2.75\" (7 cm)",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Algodón tejido ligero, satén, lino o tela reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Algodón tejido ligero, satén, lino o tela reciclada\nUna tira de tela de 27.5\" x 6\" (69.9 x 15.2 cm)\nElástico\nHilo"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Puntada recta, volteo de tubos, inserción de elástico, pespunte"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Everyday%20Floral%20Scrunchie.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Everyday%20Floral%20Scrunchie.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar y preparar la tela",
+              "content": "Corta una tira de tela de 27.5\" x 6\" (69.9 x 15.2 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa un cortador circular y una regla para que los bordes de la tira queden rectos y el coletero terminado tenga una forma uniforme."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Coser los extremos cortos",
+              "content": "Coloca la tela derecho con derecho y cose los dos extremos cortos para formar un aro de tela.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Asegúrate de que la tela no esté torcida antes de coser los extremos; de lo contrario, el coletero terminado tendrá una forma irregular."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Coser el tubo",
+              "content": "Dobla el aro por la mitad a lo largo para formar cuatro capas de tela. Cose las dos capas exteriores mientras mantienes las dos capas interiores metidas dentro y sin coser. Mientras coses, tira continuamente de la tela interior a través del tubo para dejar a la vista la siguiente sección que vas a coser. Sigue cosiendo alrededor del aro y deja una abertura de 2 pulgadas para dar la vuelta. Da la vuelta al derecho a la tela a través de la abertura.",
+              "tip": {
+                "type": "warning",
+                "text": "Ten cuidado de no atrapar por accidente las capas interiores de tela en la costura, ya que eso impedirá que el tubo se voltee correctamente."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Insertar el elástico",
+              "content": "Pasa el elástico por la abertura de un extremo al otro. Ata firmemente los extremos del elástico y mete el nudo dentro del tubo de tela. Cierra la abertura con un pespunte para terminar el coletero.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Sujeta bien ambos extremos del elástico mientras lo pasas para evitar que uno se escape dentro del tubo de tela."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:06:00"
+            },
+            {
+              "title": "Paso 2: Coser",
+              "time": "00:18:00"
+            },
+            {
+              "title": "Paso 3: Insertar el elástico",
+              "time": "03:25:00"
+            },
+            {
+              "title": "Paso 4: Coser",
+              "time": "04:03:00"
+            }
+          ]
+        },
+        {
+          "id": "cozy-puffed-coaster",
+          "name": "Cozy Puffed Coaster",
+          "isLocked": "half",
+          "index": 2,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Retazos de algodón, algodón para patchwork, lino o tela reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Retazos de algodón, algodón para patchwork, lino o tela reciclada\nRelleno de fibra de poliéster o relleno de espuma\nAguja de coser a mano\nHilo"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Puntada recta, volteo, relleno, puntada invisible (puntada escalera)"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Cozy%20Puffed%20Coaster.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Cozy%20Puffed%20Coaster.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Cozy%20Puffed%20Coaster%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar y preparar la tela",
+              "content": "Prepara 2 piezas de tela. Traza un patrón cuadrado de 3.9\" x 3.9\" (9.9 x 9.9 cm) y añade un margen de costura de 0.4 pulgadas. Corta la tela por la línea de corte exterior.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa una regla de patchwork y un marcador de tela para que todos los lados queden perfectamente rectos y el posavasos tenga un acabado más profesional."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Coser alrededor de los bordes",
+              "content": "Cose por la línea de costura marcada y deja una abertura de 2 pulgadas para dar la vuelta.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Los principiantes suelen olvidar dejar la abertura para dar la vuelta o la hacen demasiado pequeña, lo que dificulta dar la vuelta al derecho al posavasos."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Dar la vuelta al derecho",
+              "content": "Da la vuelta al derecho al posavasos a través de la abertura.",
+              "tip": {
+                "type": "warning",
+                "text": "No tires de las esquinas con demasiada fuerza, ya que puedes estirar la abertura o deformar el posavasos."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Añadir el relleno",
+              "content": "Usa solo una pequeña cantidad de relleno de poliéster para que el posavasos no quede irregular ni abultado. Introduce el relleno por la abertura.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Rellenar en exceso es un error común y puede hacer que el posavasos se tambalee en lugar de quedar plano sobre la mesa."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Crear el detalle central",
+              "content": "Dibuja un cuadrado de 2\" x 2\" (5.1 x 5.1 cm) en el centro y cose sobre las líneas marcadas.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Marca el cuadrado desde el centro hacia fuera para que el detalle de costura quede perfectamente alineado."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Cerrar la abertura a mano",
+              "content": "Usa una puntada invisible (puntada escalera) para cerrar la abertura de forma limpia.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Elige un hilo del mismo color que la tela para que la puntada invisible prácticamente no se vea después de cerrar."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:14:00"
+            },
+            {
+              "title": "Paso 2: Coser",
+              "time": "00:55:00"
+            },
+            {
+              "title": "Paso 3: Dar la vuelta al derecho",
+              "time": "02:34:00"
+            },
+            {
+              "title": "Paso 4: Rellenar",
+              "time": "02:58:00"
+            },
+            {
+              "title": "Paso 5: El detalle central",
+              "time": "03:18:00"
+            },
+            {
+              "title": "Paso 6: Coser a mano",
+              "time": "04:33:00"
+            }
+          ]
+        },
+        {
+          "id": "fabric-cat-bookmark",
+          "name": "Fabric Cat Bookmark",
+          "isLocked": "full",
+          "index": 53,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Algodón tejido, algodón para patchwork, fieltro o tela reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Algodón tejido, algodón para patchwork, fieltro o tela reciclada\nUna pieza de tela rectangular de 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTela blanca para la cabeza del animal\nHilo\nMarcador de tela o rotulador de tela lavable\nMarcador de tela permanente para los detalles de la cara\nAlfileres o pinzas de costura"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Calcado de plantillas, puntada recta, dar la vuelta, piquetes en curvas, pespunte, montaje de aplicaciones, marcado de tela"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar y preparar la tela",
+              "content": "Prepara una pieza de tela de 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepara una plantilla de tu animal favorito y cálcala sobre una pieza doblada de tela blanca. Añade un margen de costura de 0.4 in alrededor de la plantilla y corta por la línea exterior de corte.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantén la tela doblada de forma pareja al calcar y cortar para que ambos lados de la cabeza del animal queden perfectamente simétricos."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Cose la cabeza del animal",
+              "content": "Coloca las piezas de la cabeza del animal derecho con derecho y cose siguiendo la línea de costura marcada. Deja una pequeña abertura en la parte inferior del cuello para dar la vuelta.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "No dejes la abertura para dar la vuelta demasiado pequeña, o será difícil voltear limpiamente las orejas y las partes curvas."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Recortar y hacer piquetes en las curvas",
+              "content": "Recorta los márgenes de costura y haz piquetes en las zonas curvas y en las esquinas.",
+              "tip": {
+                "type": "warning",
+                "text": "Haz los piquetes cerca de la costura sin cortar las puntadas, sobre todo alrededor de las orejas y de los rasgos curvos de la cara."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Da la vuelta al derecho a la cabeza del animal",
+              "content": "Da la vuelta al derecho a la cabeza del animal por la abertura que dejaste en el cuello.",
+              "tip": {
+                "type": "warning",
+                "text": "Usa una herramienta roma para dar la vuelta en lugar de tijeras u objetos afilados para evitar dañar la tela."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Monta el marcapáginas",
+              "content": "Dobla la pieza de tela rectangular por la mitad a lo largo, derecho con derecho. Introduce la cabeza del animal entre las dos capas de tela en uno de los bordes cortos, con la cabeza hacia dentro y centrada. Cose los tres lados abiertos restantes, dejando una abertura para dar la vuelta.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Comprueba que la cabeza del animal esté centrada antes de coser; si no, el marcapáginas terminado puede verse desigual."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Dar la vuelta al derecho",
+              "content": "Da la vuelta al derecho al marcapáginas por la abertura. Da forma con cuidado a todas las esquinas y endereza los bordes.",
+              "tip": {
+                "type": "warning",
+                "text": "Tira con suavidad al dar la vuelta para no forzar la costura donde está unida la cabeza del animal."
+              }
+            },
+            {
+              "number": 7,
+              "title": "Pespuntea el marcapáginas",
+              "content": "Pespuntea todo el borde exterior del marcapáginas, cerrando al mismo tiempo la abertura para dar la vuelta.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantén el pespunte a la misma distancia del borde para dar al marcapáginas un acabado pulido y profesional."
+              }
+            },
+            {
+              "number": 8,
+              "title": "Añadir los detalles de la cara",
+              "content": "Usa un marcador de tela permanente para dibujar la cara del animal y los detalles decorativos. Deja que la tinta se seque por completo para terminar el proyecto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Dibuja primero la cara a lápiz suave con un marcador lavable para asegurarte de que quede equilibrada antes de dibujarla de forma permanente."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:22:00"
+            },
+            {
+              "title": "Paso 2: Coser la cabeza del gato",
+              "time": "01:48:00"
+            },
+            {
+              "title": "Paso 3: Recortar - Hacer piquetes",
+              "time": "04:02:00"
+            },
+            {
+              "title": "Paso 4: Dar la vuelta al derecho",
+              "time": "04:26:00"
+            },
+            {
+              "title": "Paso 5: Coser el cuerpo y la cabeza",
+              "time": "04:35:00"
+            },
+            {
+              "title": "Paso 6: Dar la vuelta al derecho",
+              "time": "06:30:00"
+            },
+            {
+              "title": "Paso 7: Pespuntear el marcapáginas",
+              "time": "07:08:00"
+            },
+            {
+              "title": "Paso 8: Dibujar la cara del gato",
+              "time": "10:18:00"
+            }
+          ]
+        },
+        {
+          "id": "drawstring-pouch",
+          "name": "Drawstring Pouch",
+          "isLocked": "full",
+          "index": 60,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "Aproximadamente 6.5\" x 5\" (16.5 x 12.7 cm)",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Algodón, algodón para patchwork, lino, lona ligera o tela reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Algodón, algodón para patchwork, lino, lona ligera o tela reciclada\nDos piezas de tela de 7.9\" x 6.3\" (20.1 x 16 cm)\nCordón para cerrar\nHilo"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Puntada recta, costura francesa, pespunte, confección de jaretas para cordón, colocación del cordón"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar y preparar la tela",
+              "content": "Corta dos piezas de tela de 7.9\" x 6.3\" (20.1 x 16 cm). Traza una línea guía a 1.5 in (3.8 cm) por debajo del borde superior. Marca 3/8 in (1 cm) desde ambos bordes laterales en la zona de la abertura superior. Dobla los bordes laterales y superiores hacia el revés y sujétalos con pinzas.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Plancha los bordes doblados antes de coser para crear jaretas nítidas y uniformes y costuras laterales más limpias."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Crea las jaretas para el cordón",
+              "content": "Cose a lo largo de los bordes doblados para fijar los dobleces laterales y las jaretas superiores.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Evita cerrar con costura la jareta en las aberturas laterales, o después el cordón no podrá pasar."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Cose la bolsa con costura francesa",
+              "content": "Coloca las dos piezas de tela revés con revés y sujétalas con pinzas. Cose ambos lados y el borde inferior. Recorta los márgenes de costura. Da la vuelta a la bolsa del revés y vuelve a coser los lados y el fondo para encerrar los bordes sin acabar dentro de la costura.",
+              "tip": {
+                "type": "warning",
+                "text": "Recorta con cuidado el primer margen de costura antes de coser la segunda costura; si no, los bordes sin acabar pueden quedar visibles dentro de la bolsa terminada."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Pasar los cordones",
+              "content": "Da la vuelta al derecho a la bolsa. Corta dos cordones varias pulgadas más largos que la abertura de la bolsa. Pasa un cordón por ambas jaretas en una dirección. Pasa el segundo cordón por las jaretas en la dirección opuesta. Ata firmemente los extremos de cada cordón para crear el cierre y terminar el proyecto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Engancha un imperdible en el extremo de cada cordón para pasarlo por la jareta de forma más rápida y sencilla."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:12:00"
+            },
+            {
+              "title": "Paso 2: Coser las jaretas",
+              "time": "01:56:00"
+            },
+            {
+              "title": "Paso 3: Unir las piezas",
+              "time": "02:46:00"
+            },
+            {
+              "title": "Paso 4: Poner el cordón",
+              "time": "06:13:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Tela tejida o reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Tela tejida o reciclada\nAncho 59\" (149.9 cm): 18\" (45.7 cm)\nAncho 45\" (114.3 cm): 18\" (45.7 cm)\nCuerpo de la almohada de cuello: 2 piezas (según la plantilla)\nTodas las piezas incluyen un margen de costura de 0.4\" (1 cm).\nRelleno de fibra de poliéster\nHilo de coser a juego\nAlfileres o pinzas de costura\nMarcador de tela o tiza de sastre\nTijeras o cortador circular\nVolteador o palillo chino\nAguja de coser a mano\nPlancha y tabla de planchar"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Corte de patrones, marcado del margen de costura, costura de curvas, piquetes en las curvas, volteo, relleno, puntada invisible (puntada escalera), planchado"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Comfort%20Neck%20Pillow%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar y preparar la tela",
+              "content": "Prepara el patrón de la almohada de cuello. Traza el patrón sobre la tela y añade un margen de costura de 0.4\" (1 cm) alrededor de toda la forma. Corta la tela por la línea de corte exterior para obtener dos piezas del cuerpo de la almohada.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfiere las marcas centrales o de alineación del patrón antes de cortar para que sea más fácil hacer coincidir los bordes curvos al coser."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Coser el cuerpo de la almohada",
+              "content": "Coloca las dos piezas del cuerpo de la almohada derecho con derecho. Cose alrededor de todo el borde y deja una abertura de 2\" (5.1 cm) para dar la vuelta al derecho a la almohada.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Recuerda dejar sin coser la abertura para dar la vuelta y rematar con puntada atrás en ambos extremos para que la costura resista al voltear."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Recortar y hacer piquetes en las curvas",
+              "content": "Recorta el margen de costura sobrante y haz piquetes en los bordes curvos donde sea necesario.",
+              "tip": {
+                "type": "warning",
+                "text": "Haz los piquetes cerca de las costuras curvas sin cortar las puntadas; de lo contrario, la costura podría abrirse al dar la vuelta a la almohada."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Dar la vuelta al derecho",
+              "content": "Da la vuelta al derecho a la almohada a través de la abertura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa un volteador sin punta para sacar con suavidad las partes curvas sin dañar la tela."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Rellenar la almohada",
+              "content": "Rellena la almohada con relleno de fibra de poliéster a través de la abertura. Reparte el relleno de manera uniforme por toda la almohada hasta lograr la firmeza deseada.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Añade el relleno de fibra poco a poco en lugar de todo de una vez para evitar bultos y lograr una forma uniforme y cómoda."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Cerrar la abertura",
+              "content": "Cierra la abertura con puntada invisible (puntada escalera). Remata bien el hilo para terminar la almohada de cuello.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Haz puntadas invisibles pequeñas y bien espaciadas para que la abertura sea casi imperceptible después de tensar el hilo."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Paso 2: Coser la almohada",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Paso 3: Recortar - Hacer piquetes",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Paso 4: Dar la vuelta al derecho",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Paso 5: Rellenar",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Paso 6: Puntada invisible",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "floral-tote-bag",
+          "name": "Floral Tote Bag",
+          "isLocked": "half",
+          "index": 4,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "1 hour",
+          "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Tela tejida o reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Tela tejida o reciclada\nAncho 59\" (149.9 cm): 27\" (68.6 cm)\nAncho 45\" (114.3 cm): 27\" (68.6 cm)\nBolso exterior: 2 piezas (según la plantilla)\nForro: 2 piezas (según la plantilla)\nAsas: 2 piezas (según la plantilla)\nTodas las piezas incluyen un margen de costura de 0.4\" (1 cm), salvo que se indique lo contrario.\nHilo de coser a juego\nAlfileres o pinzas de costura\nMarcador de tela o tiza de sastre\nCinta métrica\nTijeras o cortador circular\nPlancha y tabla de planchar"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Corte de patrones, marcado del margen de costura, costura con puntada recta, confección de bolsos, confección del forro, costura de curvas, piquetes en las curvas, volteo, pespunte, confección de asas, planchado"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Floral_Tote_Bag.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Floral%20Tote%20Bag.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Floral%20Tote%20Bag%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar y preparar la tela",
+              "content": "Prepara el patrón del bolso tote. Coloca el patrón sobre la tela, traza el contorno y añade un margen de costura de 0.4\" (1 cm). Corta por la línea de corte exterior. Corta 2 piezas del bolso exterior y 2 piezas del forro.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfiere todos los piquetes y marcas de alineación antes de cortar para que sea más fácil ensamblar el bolso exterior y el forro."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Coser el bolso exterior",
+              "content": "Coloca las dos piezas del bolso exterior derecho con derecho. Cose los laterales y el borde inferior, dejando sin coser la boca del bolso y las aberturas de las asas.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Asegúrate de que los derechos estén enfrentados antes de coser; de lo contrario, las costuras se verán por fuera del bolso."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Coser el forro",
+              "content": "Cose el forro del mismo modo que el bolso exterior. Deja una abertura de 2\" (5.1 cm) en la costura inferior del forro para dar la vuelta más tarde.",
+              "tip": {
+                "type": "warning",
+                "text": "Remata con puntada atrás en ambos extremos de la abertura para dar la vuelta, para que la costura no se abra más al voltear."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Unir el bolso exterior y el forro",
+              "content": "Coloca el bolso exterior con el derecho hacia fuera y el forro con el revés hacia fuera. Mete el bolso exterior dentro del forro. Cose alrededor del borde superior del bolso, dejando sin coser las aberturas de las asas. Haz piquetes en las zonas curvas alrededor de la boca y luego da la vuelta al derecho al bolso a través de la abertura del forro.",
+              "tip": {
+                "type": "warning",
+                "text": "Haz los piquetes en los márgenes de costura curvos con cuidado, sin cortar la costura, para que el borde superior quede plano después de dar la vuelta."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Pespuntear la boca del bolso",
+              "content": "Haz un pespunte cerca del borde superior alrededor de la boca del bolso.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Plancha bien el borde superior antes de pespuntear para lograr un acabado limpio y profesional."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Coser las asas",
+              "content": "Coloca los dos extremos de cada asa derecho con derecho. Dobla ambos bordes largos hacia el centro y luego cose a lo largo del borde largo para fijar las asas.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Haz que ambas asas tengan exactamente la misma longitud para que el bolso cuelgue de forma equilibrada al llevarlo."
+              }
+            },
+            {
+              "number": 7,
+              "title": "Cerrar la abertura para dar la vuelta",
+              "content": "Dobla hacia dentro los bordes sin acabar de la abertura del forro y cose con puntada recta para cerrarla. El bolso tote ya está terminado.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Dobla el margen de costura de forma uniforme antes de coser para que la abertura cerrada se integre bien con el resto del forro."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:14:00"
+            },
+            {
+              "title": "Paso 2: Coser las piezas principales",
+              "time": "00:44:00"
+            },
+            {
+              "title": "Paso 3: Coser las piezas del forro",
+              "time": "01:12:00"
+            },
+            {
+              "title": "Paso 4: Coser el bolso",
+              "time": "01:37:00"
+            },
+            {
+              "title": "Paso 5: Pespuntear",
+              "time": "03:18:00"
+            },
+            {
+              "title": "Paso 6: Coser el asa",
+              "time": "03:50:00"
+            },
+            {
+              "title": "Paso 7: Cerrar la abertura",
+              "time": "04:39:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

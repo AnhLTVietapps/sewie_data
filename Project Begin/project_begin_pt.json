@@ -1,0 +1,668 @@
+{
+  "categories": [
+    {
+      "name": "Beginner",
+      "items": [
+        {
+          "id": "everyday-floral-scrunchie",
+          "name": "Everyday Floral Scrunchie",
+          "isLocked": false,
+          "index": 1,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "Diâmetro externo: 6\" (15.2 cm). Espessura do anel com elástico: 2.75\" (7 cm)",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Algodão plano leve, cetim, linho ou tecido reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Algodão plano leve, cetim, linho ou tecido reaproveitado\nUma tira de tecido medindo 27.5\" x 6\" (69.9 x 15.2 cm)\nElástico\nLinha"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Costura em ponto reto, desvirar tubo, inserção de elástico, pesponto"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Everyday%20Floral%20Scrunchie.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Everyday%20Floral%20Scrunchie.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar e preparar o tecido",
+              "content": "Corte uma tira de tecido medindo 27.5\" x 6\" (69.9 x 15.2 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Use cortador circular e régua para manter as bordas da tira retas e garantir que a xuxinha pronta tenha formato uniforme."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Costurar as pontas curtas",
+              "content": "Coloque o tecido direito com direito e costure as duas pontas curtas para formar um anel de tecido.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Verifique se o tecido não está torcido antes de costurar as pontas; caso contrário, a xuxinha pronta ficará com formato irregular."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Costurar o tubo",
+              "content": "Dobre o anel ao meio no sentido do comprimento para formar quatro camadas de tecido. Costure as duas camadas externas, mantendo as duas camadas internas dobradas para dentro e sem costurar. Enquanto costura, vá puxando o tecido interno pelo tubo para expor a próxima parte a ser costurada. Continue costurando ao redor do anel, deixando uma abertura de 2 polegadas para desvirar. Desvire o tecido pela abertura.",
+              "tip": {
+                "type": "warning",
+                "text": "Tome cuidado para não prender sem querer as camadas internas na costura, pois isso impede que o tubo seja desvirado corretamente."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Inserir o elástico",
+              "content": "Passe o elástico pela abertura de uma ponta à outra. Amarre bem as pontas do elástico e esconda o nó dentro do tubo de tecido. Feche a abertura com pesponto para finalizar a xuxinha.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Segure bem as duas pontas do elástico enquanto o passa, para evitar que uma ponta escorregue para dentro do tubo de tecido."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:06:00"
+            },
+            {
+              "title": "Passo 2: Costurar",
+              "time": "00:18:00"
+            },
+            {
+              "title": "Passo 3: Inserir o elástico",
+              "time": "03:25:00"
+            },
+            {
+              "title": "Passo 4: Costurar",
+              "time": "04:03:00"
+            }
+          ]
+        },
+        {
+          "id": "cozy-puffed-coaster",
+          "name": "Cozy Puffed Coaster",
+          "isLocked": "half",
+          "index": 2,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Retalhos de algodão, tricoline para patchwork, linho ou tecido reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Retalhos de algodão, tricoline para patchwork, linho ou tecido reaproveitado\nFibra siliconada de poliéster ou enchimento de espuma\nAgulha para costura à mão\nLinha"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Costura em ponto reto, desvirar, encher, ponto invisível (ponto escada)"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Cozy%20Puffed%20Coaster.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Cozy%20Puffed%20Coaster.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Cozy%20Puffed%20Coaster%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar e preparar o tecido",
+              "content": "Prepare 2 peças de tecido. Trace um molde quadrado de 3.9\" x 3.9\" (9.9 x 9.9 cm) e acrescente 0.4 polegada de margem de costura. Corte o tecido pela linha de corte externa.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Use régua de patchwork e caneta para tecido para manter todos os lados perfeitamente retos e ter um porta-copos com acabamento mais profissional."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Costurar ao redor das bordas",
+              "content": "Costure sobre a linha de costura marcada, deixando uma abertura de 2 polegadas para desvirar.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Iniciantes muitas vezes esquecem de deixar a abertura para desvirar ou a deixam pequena demais, o que dificulta desvirar o porta-copos."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Desvirar",
+              "content": "Desvire o porta-copos pela abertura.",
+              "tip": {
+                "type": "warning",
+                "text": "Não puxe os cantos com muita força, pois isso pode esticar a abertura ou deformar o porta-copos."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Colocar o enchimento",
+              "content": "Use só um pouco de enchimento de poliéster para que o porta-copos não fique irregular ou volumoso. Coloque o enchimento pela abertura.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Encher demais é um erro comum e pode fazer o porta-copos balançar em vez de ficar plano sobre a mesa."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Criar o detalhe central",
+              "content": "Desenhe um quadrado de 2\" x 2\" (5.1 x 5.1 cm) no centro e costure sobre as linhas marcadas.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Marque o quadrado do centro para fora para garantir que o detalhe da costura fique perfeitamente alinhado."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Fechar a abertura à mão",
+              "content": "Use o ponto invisível (ponto escada) para fechar a abertura com capricho.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Use linha da mesma cor do tecido para que o ponto invisível fique praticamente imperceptível depois de fechado."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:14:00"
+            },
+            {
+              "title": "Passo 2: Costurar",
+              "time": "00:55:00"
+            },
+            {
+              "title": "Passo 3: Desvirar",
+              "time": "02:34:00"
+            },
+            {
+              "title": "Passo 4: Encher",
+              "time": "02:58:00"
+            },
+            {
+              "title": "Passo 5: O detalhe central",
+              "time": "03:18:00"
+            },
+            {
+              "title": "Passo 6: Costurar à mão",
+              "time": "04:33:00"
+            }
+          ]
+        },
+        {
+          "id": "fabric-cat-bookmark",
+          "name": "Fabric Cat Bookmark",
+          "isLocked": "full",
+          "index": 53,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Algodão plano, tricoline, feltro ou tecido reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Algodão plano, tricoline, feltro ou tecido reaproveitado\nUma peça retangular de tecido de 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTecido branco para a cabeça do animal\nLinha\nCaneta para tecido ou caneta lavável para tecido\nCaneta permanente para tecido para os detalhes do rosto\nAlfinetes ou prendedores de costura"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Transferência de moldes, ponto reto, desvirar, piques nas curvas, pesponto, montagem de aplicação, marcação em tecido"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar e preparar o tecido",
+              "content": "Prepare uma peça de tecido de 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepare um molde do seu animal favorito e risque-o em um pedaço dobrado de tecido branco. Acrescente 0.4 polegada de margem de costura ao redor do molde e corte pela linha externa de corte.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantenha o tecido dobrado de maneira uniforme ao riscar e cortar para que os dois lados da cabeça do animal fiquem perfeitamente simétricos."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Costure a cabeça do animal",
+              "content": "Coloque as peças da cabeça do animal direito com direito e costure seguindo a linha de costura marcada. Deixe uma pequena abertura na parte de baixo do pescoço para desvirar.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Não deixe a abertura para desvirar muito pequena, ou será difícil desvirar as orelhas e as partes curvas com capricho."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Aparar e fazer piques nas curvas",
+              "content": "Apare as margens de costura e faça piques nas áreas curvas e nos cantos.",
+              "tip": {
+                "type": "warning",
+                "text": "Faça os piques perto da costura sem cortar os pontos, principalmente ao redor das orelhas e das curvas do rosto."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Desvire a cabeça do animal",
+              "content": "Desvire a cabeça do animal pela abertura deixada no pescoço.",
+              "tip": {
+                "type": "warning",
+                "text": "Use um virador sem ponta, e não tesouras ou objetos pontiagudos, para não danificar o tecido."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Monte o marcador de página",
+              "content": "Dobre a peça retangular de tecido ao meio no sentido do comprimento, direito com direito. Insira a cabeça do animal entre as duas camadas de tecido em uma das bordas curtas, com a cabeça voltada para dentro e centralizada. Costure ao redor dos três lados abertos restantes, deixando uma abertura para desvirar.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Confira se a cabeça do animal está centralizada antes de costurar; caso contrário, o marcador de página pronto pode ficar torto."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Desvirar",
+              "content": "Desvire o marcador de página pela abertura. Modele todos os cantos com cuidado e alinhe as bordas.",
+              "tip": {
+                "type": "warning",
+                "text": "Puxe com delicadeza ao desvirar para não forçar a costura onde a cabeça do animal está presa."
+              }
+            },
+            {
+              "number": 7,
+              "title": "Pesponte o marcador de página",
+              "content": "Pesponte ao redor de toda a borda externa do marcador de página, fechando a abertura para desvirar ao mesmo tempo.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantenha o pesponto sempre à mesma distância da borda para dar ao marcador de página um acabamento caprichado e profissional."
+              }
+            },
+            {
+              "number": 8,
+              "title": "Adicione os Detalhes do Rosto",
+              "content": "Use uma caneta permanente para tecido para desenhar o rosto do animal e os detalhes decorativos. Deixe a tinta secar completamente para finalizar o projeto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Faça primeiro um esboço leve do rosto com uma caneta lavável para garantir uma posição equilibrada antes de desenhar de forma permanente."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:22:00"
+            },
+            {
+              "title": "Passo 2: Costurar a cabeça do gato",
+              "time": "01:48:00"
+            },
+            {
+              "title": "Passo 3: Aparar - Fazer piques",
+              "time": "04:02:00"
+            },
+            {
+              "title": "Passo 4: Desvirar",
+              "time": "04:26:00"
+            },
+            {
+              "title": "Passo 5: Costurar o corpo e a cabeça",
+              "time": "04:35:00"
+            },
+            {
+              "title": "Passo 6: Desvirar",
+              "time": "06:30:00"
+            },
+            {
+              "title": "Passo 7: Pespontar o marcador de página",
+              "time": "07:08:00"
+            },
+            {
+              "title": "Passo 8: Desenhar o rosto do gato",
+              "time": "10:18:00"
+            }
+          ]
+        },
+        {
+          "id": "drawstring-pouch",
+          "name": "Drawstring Pouch",
+          "isLocked": "full",
+          "index": 60,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "Aproximadamente 6.5\" x 5\" (16.5 x 12.7 cm)",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Algodão, tricoline, linho, lona leve ou tecido reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Algodão, tricoline, linho, lona leve ou tecido reaproveitado\nDuas peças de tecido de 7.9\" x 6.3\" (20.1 x 16 cm)\nCordão para fechamento\nLinha"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Ponto reto, costura francesa, pesponto, confecção de passador para cordão, inserção de cordão"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar e preparar o tecido",
+              "content": "Corte duas peças de tecido de 7.9\" x 6.3\" (20.1 x 16 cm). Trace uma linha-guia a 1.5 polegada (3.8 cm) abaixo da borda superior. Marque 3/8 de polegada (1 cm) a partir das duas laterais na área da abertura superior. Dobre as laterais e as bordas superiores para o avesso e prenda com prendedores de costura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Passe as bordas dobradas a ferro antes de costurar para obter passadores bem definidos e uniformes e costuras laterais mais limpas."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Faça os passadores do cordão",
+              "content": "Costure ao longo das bordas dobradas para fixar as dobras laterais e os passadores superiores.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Evite fechar com costura o passador nas aberturas laterais, ou o cordão não conseguirá passar depois."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Costure a bolsinha com costura francesa",
+              "content": "Coloque as duas peças de tecido avesso com avesso e prenda com prendedores de costura. Costure as duas laterais e a borda inferior. Apare as margens de costura. Vire a bolsinha do avesso e costure novamente as laterais e o fundo para esconder as bordas cruas dentro da costura.",
+              "tip": {
+                "type": "warning",
+                "text": "Apare a primeira margem de costura com cuidado antes de fazer a segunda costura; caso contrário, as bordas cruas podem ficar aparentes dentro da bolsinha pronta."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Passar os cordões",
+              "content": "Desvire a bolsinha. Corte dois cordões alguns centímetros mais compridos que a abertura da bolsinha. Passe um cordão pelos dois passadores em uma direção. Passe o segundo cordão pelos passadores na direção oposta. Amarre bem as pontas de cada cordão para criar o fechamento e finalizar o projeto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Prenda um alfinete de segurança na ponta de cada cordão para passá-lo pelo passador de forma mais rápida e fácil."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:12:00"
+            },
+            {
+              "title": "Passo 2: Costurar os passadores",
+              "time": "01:56:00"
+            },
+            {
+              "title": "Passo 3: Costurar as peças juntas",
+              "time": "02:46:00"
+            },
+            {
+              "title": "Passo 4: Colocar o cordão",
+              "time": "06:13:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Tecido plano ou reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Tecido plano ou reaproveitado\nLargura 59\" (149.9 cm): 18\" (45.7 cm)\nLargura 45\" (114.3 cm): 18\" (45.7 cm)\nCorpo do travesseiro de pescoço: 2 peças (de acordo com o molde)\nTodas as peças incluem 0.4\" (1 cm) de margem de costura.\nFibra siliconada de poliéster\nLinha de costura da mesma cor\nAlfinetes ou prendedores de costura\nCaneta para tecido ou giz de alfaiate\nTesoura ou cortador circular\nVirador de tecido ou palito japonês (hashi)\nAgulha para costura à mão\nFerro e tábua de passar"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Corte com molde, marcação da margem de costura, costura de curvas, piques nas curvas, desvirar, encher, ponto invisível (ponto escada), passar a ferro"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Comfort%20Neck%20Pillow%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar e preparar o tecido",
+              "content": "Prepare o molde do travesseiro de pescoço. Trace o molde no tecido e acrescente 0.4\" (1 cm) de margem de costura em todo o contorno. Corte o tecido pela linha de corte externa para obter duas peças do corpo do travesseiro.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfira as marcas de centro ou de alinhamento do molde antes de cortar para facilitar o encaixe das bordas curvas durante a costura."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Costurar o corpo do travesseiro",
+              "content": "Coloque as duas peças do corpo do travesseiro direito com direito. Costure toda a borda, deixando uma abertura de 2\" (5.1 cm) para desvirar o travesseiro.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Lembre-se de deixar a abertura para desvirar sem costura e de fazer o arremate (retrocesso) nas duas pontas para que a costura fique firme ao desvirar."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Aparar e fazer piques nas curvas",
+              "content": "Apare o excesso da margem de costura e faça piques nas bordas curvas onde for necessário.",
+              "tip": {
+                "type": "warning",
+                "text": "Faça os piques perto das costuras curvas sem cortar os pontos; caso contrário, a costura pode abrir ao desvirar o travesseiro."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Desvirar",
+              "content": "Desvire o travesseiro pela abertura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Use um virador sem ponta para empurrar delicadamente as partes curvas sem danificar o tecido."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Encher o travesseiro",
+              "content": "Encha o travesseiro com fibra siliconada de poliéster pela abertura. Distribua o enchimento por igual em todo o travesseiro até atingir a firmeza desejada.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Coloque a fibra siliconada aos poucos, e não toda de uma vez, para evitar caroços e obter um formato uniforme e confortável."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Fechar a abertura",
+              "content": "Use o ponto invisível (ponto escada) para fechar a abertura. Arremate bem a linha para finalizar o travesseiro de pescoço.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantenha os pontos invisíveis pequenos e bem espaçados por igual para que a abertura fique quase imperceptível depois de puxar a linha."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Passo 2: Costurar o travesseiro",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Passo 3: Aparar - Fazer piques",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Passo 4: Desvirar",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Passo 5: Encher",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Passo 6: Ponto invisível",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "floral-tote-bag",
+          "name": "Floral Tote Bag",
+          "isLocked": "half",
+          "index": 4,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "1 hour",
+          "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Tecido plano ou reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Tecido plano ou reaproveitado\nLargura 59\" (149.9 cm): 27\" (68.6 cm)\nLargura 45\" (114.3 cm): 27\" (68.6 cm)\nBolsa externa: 2 peças (de acordo com o molde)\nForro: 2 peças (de acordo com o molde)\nAlças de ombro: 2 peças (de acordo com o molde)\nTodas as peças incluem 0.4\" (1 cm) de margem de costura, salvo indicação em contrário.\nLinha de costura da mesma cor\nAlfinetes ou prendedores de costura\nCaneta para tecido ou giz de alfaiate\nFita métrica\nTesoura ou cortador circular\nFerro e tábua de passar"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Corte com molde, marcação da margem de costura, costura em ponto reto, montagem de bolsa, montagem do forro, costura de curvas, piques nas curvas, desvirar, pesponto, confecção de alças, passar a ferro"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Floral_Tote_Bag.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Floral%20Tote%20Bag.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Floral%20Tote%20Bag%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Cortar e preparar o tecido",
+              "content": "Prepare o molde da ecobag. Coloque o molde sobre o tecido, contorne-o e acrescente 0.4\" (1 cm) de margem de costura. Corte pela linha de corte externa. Corte 2 peças da bolsa externa e 2 peças de forro.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfira todos os piques e marcas de alinhamento antes de cortar para facilitar a montagem da bolsa externa e do forro."
+              }
+            },
+            {
+              "number": 2,
+              "title": "Costurar a bolsa externa",
+              "content": "Coloque as duas peças da bolsa externa direito com direito. Costure as laterais e o fundo, deixando sem costura a boca da bolsa e as aberturas das alças.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Verifique se os lados direitos estão virados um para o outro antes de costurar; caso contrário, as costuras ficarão visíveis do lado de fora da bolsa."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Costurar o forro",
+              "content": "Costure o forro da mesma forma que a bolsa externa. Deixe uma abertura de 2\" (5.1 cm) na costura do fundo do forro para desvirar depois.",
+              "tip": {
+                "type": "warning",
+                "text": "Faça o arremate (retrocesso) nas duas pontas da abertura para desvirar, para evitar que a costura abra mais ao desvirar."
+              }
+            },
+            {
+              "number": 4,
+              "title": "Unir a bolsa externa e o forro",
+              "content": "Deixe a bolsa externa do lado direito e o forro do avesso. Coloque a bolsa externa dentro do forro. Costure ao redor da borda superior da bolsa, deixando sem costura as aberturas das alças. Faça piques nas curvas ao redor da boca da bolsa e depois desvire a bolsa pela abertura do forro.",
+              "tip": {
+                "type": "warning",
+                "text": "Faça os piques nas margens de costura curvas com cuidado, sem cortar a costura, para que a borda superior fique plana depois de desvirar."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Pespontar a boca da bolsa",
+              "content": "Faça um pesponto rente à borda superior ao redor da boca da bolsa.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Passe bem a borda superior a ferro antes de pespontar para obter um acabamento limpo e profissional."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Costurar as alças de ombro",
+              "content": "Coloque as duas pontas de cada alça direito com direito. Dobre as duas bordas compridas para dentro em direção ao centro e depois costure ao longo da borda comprida para fixar as alças.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantenha as duas alças exatamente do mesmo comprimento para que a ecobag fique equilibrada ao ser carregada."
+              }
+            },
+            {
+              "number": 7,
+              "title": "Fechar a abertura para desvirar",
+              "content": "Dobre as bordas cruas da abertura do forro para dentro e costure em ponto reto para fechar a abertura. A ecobag está pronta.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Dobre a margem de costura por igual antes de costurar para que a abertura fechada se misture bem ao resto do forro."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:14:00"
+            },
+            {
+              "title": "Passo 2: Costurar as peças principais",
+              "time": "00:44:00"
+            },
+            {
+              "title": "Passo 3: Costurar as peças do forro",
+              "time": "01:12:00"
+            },
+            {
+              "title": "Passo 4: Costurar a bolsa",
+              "time": "01:37:00"
+            },
+            {
+              "title": "Passo 5: Pespontar",
+              "time": "03:18:00"
+            },
+            {
+              "title": "Passo 6: Costurar a alça",
+              "time": "03:50:00"
+            },
+            {
+              "title": "Passo 7: Fechar a abertura com costura",
+              "time": "04:39:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

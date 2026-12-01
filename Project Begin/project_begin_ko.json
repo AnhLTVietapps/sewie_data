@@ -1,0 +1,668 @@
+{
+  "categories": [
+    {
+      "name": "Beginner",
+      "items": [
+        {
+          "id": "everyday-floral-scrunchie",
+          "name": "Everyday Floral Scrunchie",
+          "isLocked": false,
+          "index": 1,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "바깥지름: 6\" (15.2 cm). 고무줄 링 두께: 2.75\" (7 cm)",
+          "techPack": [
+            {
+              "title": "겉감",
+              "description": "가벼운 직조 면, 새틴, 리넨 또는 재활용 원단"
+            },
+            {
+              "title": "준비물",
+              "description": "가벼운 직조 면, 새틴, 리넨 또는 재활용 원단\n27.5\" x 6\" (69.9 x 15.2 cm) 크기의 원단 띠 1장\n고무줄\n실"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "직선 박기, 튜브 뒤집기, 고무줄 끼우기, 상침"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Everyday%20Floral%20Scrunchie.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Everyday%20Floral%20Scrunchie.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Everyday%20Floral%20Scrunchie/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "원단 재단 및 준비",
+              "content": "27.5\" x 6\" (69.9 x 15.2 cm) 크기의 원단 띠 1장을 재단하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "로터리 커터와 자를 사용해 띠의 가장자리를 곧게 재단하면 완성된 스크런치 모양이 고르게 나옵니다."
+              }
+            },
+            {
+              "number": 2,
+              "title": "짧은 양 끝 박기",
+              "content": "원단을 겉면끼리 마주 대고 짧은 양 끝을 박아 고리를 만드세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "끝을 박기 전에 원단이 꼬이지 않았는지 확인하세요. 꼬이면 스크런치 모양이 고르지 않습니다."
+              }
+            },
+            {
+              "number": 3,
+              "title": "튜브 박기",
+              "content": "고리를 길이 방향으로 반 접어 원단이 네 겹이 되게 하세요. 안쪽 두 겹은 안으로 넣어 박히지 않게 하고 바깥쪽 두 겹을 따라 박으세요. 박으면서 안쪽 원단을 튜브에서 계속 끌어내 다음에 박을 부분을 드러내세요. 고리를 따라 계속 박되 뒤집을 2인치 창구멍을 남기세요. 창구멍으로 원단을 뒤집으세요.",
+              "tip": {
+                "type": "warning",
+                "text": "안쪽 원단까지 실수로 함께 박지 않도록 주의하세요. 함께 박히면 튜브를 제대로 뒤집을 수 없습니다."
+              }
+            },
+            {
+              "number": 4,
+              "title": "고무줄 끼우기",
+              "content": "한쪽 끝에서 다른 쪽 끝까지 창구멍을 통해 고무줄을 끼우세요. 고무줄 양 끝을 단단히 묶고 매듭을 원단 튜브 안에 넣으세요. 창구멍을 상침으로 닫아 스크런치를 완성하세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "고무줄을 끼우는 동안 한쪽 끝이 원단 튜브 안으로 들어가지 않도록 양 끝을 단단히 잡으세요."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "1단계: 재단 - 준비",
+              "time": "00:06:00"
+            },
+            {
+              "title": "2단계: 박기",
+              "time": "00:18:00"
+            },
+            {
+              "title": "3단계: 고무줄 끼우기",
+              "time": "03:25:00"
+            },
+            {
+              "title": "4단계: 박기",
+              "time": "04:03:00"
+            }
+          ]
+        },
+        {
+          "id": "cozy-puffed-coaster",
+          "name": "Cozy Puffed Coaster",
+          "isLocked": "half",
+          "index": 2,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "15 min",
+          "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "겉감",
+              "description": "면, 퀼팅 면, 리넨 또는 재활용 원단 자투리"
+            },
+            {
+              "title": "준비물",
+              "description": "면, 퀼팅 면, 리넨 또는 재활용 원단 자투리\n폴리에스터 충전솜 또는 폼 충전재\n손바느질 바늘\n실"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "직선 박기, 뒤집기, 솜 채우기, 공그르기"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Cozy%20Puffed%20Coaster.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Cozy%20Puffed%20Coaster.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Cozy%20Puffed%20Coaster%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Cozy%20Puffed%20Coaster/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "원단 재단 및 준비",
+              "content": "원단 2장을 준비하세요. 3.9\" x 3.9\" (9.9 x 9.9 cm) 정사각형 패턴을 그리고 0.4인치 시접을 더하세요. 바깥 재단선을 따라 원단을 자르세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "퀼팅 자와 수성펜을 사용해 모든 변을 정확히 직각으로 표시하면 컵받침이 더 깔끔하게 완성됩니다."
+              }
+            },
+            {
+              "number": 2,
+              "title": "가장자리 박기",
+              "content": "표시한 박음선을 따라 박되 뒤집을 2인치 창구멍을 남기세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "초보자는 창구멍을 남기는 것을 잊거나 너무 작게 만드는 경우가 많아 컵받침을 뒤집기 어려울 수 있습니다."
+              }
+            },
+            {
+              "number": 3,
+              "title": "겉면으로 뒤집기",
+              "content": "창구멍으로 컵받침을 뒤집으세요.",
+              "tip": {
+                "type": "warning",
+                "text": "모서리를 너무 세게 잡아당기지 마세요. 창구멍이 늘어나거나 컵받침 모양이 변할 수 있습니다."
+              }
+            },
+            {
+              "number": 4,
+              "title": "충전재 넣기",
+              "content": "컵받침이 울퉁불퉁하거나 두꺼워지지 않도록 폴리에스터 충전솜을 조금만 사용하세요. 창구멍으로 솜을 넣으세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "솜을 너무 많이 넣으면 컵받침이 테이블에 평평하게 놓이지 않고 흔들릴 수 있습니다."
+              }
+            },
+            {
+              "number": 5,
+              "title": "가운데 장식 만들기",
+              "content": "중앙에 2\" x 2\" (5.1 x 5.1 cm) 정사각형을 그리고 표시선을 따라 박으세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "박음 장식이 정확히 정렬되도록 중앙에서 바깥쪽으로 정사각형을 표시하세요."
+              }
+            },
+            {
+              "number": 6,
+              "title": "창구멍 손바느질로 닫기",
+              "content": "공그르기(보이지 않는 바느질)로 창구멍을 깔끔하게 닫으세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "실 색을 원단에 맞추면 닫은 뒤 공그르기 자국이 거의 보이지 않습니다."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "1단계: 재단 - 준비",
+              "time": "00:14:00"
+            },
+            {
+              "title": "2단계: 박기",
+              "time": "00:55:00"
+            },
+            {
+              "title": "3단계: 겉면으로 뒤집기",
+              "time": "02:34:00"
+            },
+            {
+              "title": "4단계: 솜 채우기",
+              "time": "02:58:00"
+            },
+            {
+              "title": "5단계: 가운데 장식",
+              "time": "03:18:00"
+            },
+            {
+              "title": "6단계: 손바느질",
+              "time": "04:33:00"
+            }
+          ]
+        },
+        {
+          "id": "fabric-cat-bookmark",
+          "name": "Fabric Cat Bookmark",
+          "isLocked": "full",
+          "index": 53,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "techPack": [
+            {
+              "title": "겉감",
+              "description": "직물 코튼, 퀼팅 코튼, 펠트 또는 업사이클 원단"
+            },
+            {
+              "title": "준비물",
+              "description": "직물 코튼, 퀼팅 코튼, 펠트 또는 업사이클 원단\n8.6\" x 4.3\" (21.8 x 10.9 cm) 직사각형 원단 1개\n동물 머리용 흰색 원단\n실\n원단 마커 또는 지워지는 원단 펜\n얼굴 디테일용 영구 원단 마커\n시침핀 또는 재봉 클립"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "템플릿 본뜨기, 직선 박기, 뒤집기, 곡선 가위집 넣기, 상침, 아플리케 조립, 원단 표시"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "원단 재단 및 준비",
+              "content": "8.6\" x 4.3\" (21.8 x 10.9 cm) 원단 1개를 준비하세요. 좋아하는 동물 템플릿을 준비해 접은 흰색 원단에 본뜨세요. 템플릿 주위에 0.4인치 시접을 더하고 바깥쪽 재단선을 따라 자르세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "본뜨고 자르는 동안 원단이 고르게 접힌 상태를 유지하면 동물 머리 양쪽이 완벽하게 대칭이 됩니다."
+              }
+            },
+            {
+              "number": 2,
+              "title": "동물 머리 박기",
+              "content": "동물 머리 조각을 겉면끼리 마주 대고 놓고 표시된 박음선을 따라 박으세요. 뒤집기용으로 목 부분 아랫쪽에 작은 입구를 남겨 두세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "뒤집기용 입구를 너무 작게 만들지 마세요. 귀와 곡선 부분을 깔끔하게 뒤집기가 어려워집니다."
+              }
+            },
+            {
+              "number": 3,
+              "title": "곡선 시접 다듬고 가위집 넣기",
+              "content": "시접을 다듬고 곡선 부분과 모서리에 가위집을 넣으세요.",
+              "tip": {
+                "type": "warning",
+                "text": "박음선을 자르지 않도록 가까이 가위집을 넣으세요. 특히 귀와 곡선 얼굴 부분에서는 주의하세요."
+              }
+            },
+            {
+              "number": 4,
+              "title": "동물 머리 뒤집기",
+              "content": "목 부분에 남긴 입구를 통해 동물 머리를 뒤집으세요.",
+              "tip": {
+                "type": "warning",
+                "text": "원단이 손상되지 않도록 가위나 날카로운 물건 대신 뭉툭한 뒤집개를 사용하세요."
+              }
+            },
+            {
+              "number": 5,
+              "title": "책갈피 조립하기",
+              "content": "직사각형 원단을 겉면끼리 마주 대고 길이 방향으로 반 접으세요. 동물 머리를 두 원단 층 사이에 끼워 한쪽 짧은 가장자리를 따라 배치하되 머리가 안쪽을 향하고 가운데에 오게 하세요. 남은 세 열린 변 둘레를 박되 뒤집기용 입구를 남겨 두세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "박기 전에 동물 머리가 가운데에 있는지 확인하세요. 그렇지 않으면 완성된 책갈피가 고르지 않게 될 수 있습니다."
+              }
+            },
+            {
+              "number": 6,
+              "title": "겉면으로 뒤집기",
+              "content": "입구를 통해 책갈피를 뒤집으세요. 모든 모서리를 조심스럽게 다듬고 가장자리를 곧게 펴세요.",
+              "tip": {
+                "type": "warning",
+                "text": "뒤집을 때 부드럽게 당겨 동물 머리가 달린 솔기에 부담이 가지 않도록 하세요."
+              }
+            },
+            {
+              "number": 7,
+              "title": "책갈피 상침 박기",
+              "content": "책갈피 바깥쪽 가장자리 전체 둘레에 상침을 박아 뒤집기용 입구도 동시에 닫으세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "광택 있고 전문적인 마무리를 위해 상침이 가장자리에서 일정한 거리를 유지하도록 하세요."
+              }
+            },
+            {
+              "number": 8,
+              "title": "얼굴 세부 장식 더하기",
+              "content": "영구 원단 마커로 동물의 얼굴 특징과 장식 디테일을 그리세요. 잉크가 완전히 마를 때까지 기다려 프로젝트를 완성하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "영구적으로 그리기 전에 지워지는 마커로 얼굴 특징을 가볍게 밑그림 그리면 균형 잡힌 배치를 확인할 수 있습니다."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "1단계: 재단 - 준비",
+              "time": "00:22:00"
+            },
+            {
+              "title": "2단계: 고양이 머리 박기",
+              "time": "01:48:00"
+            },
+            {
+              "title": "3단계: 다듬고 가위집 넣기",
+              "time": "04:02:00"
+            },
+            {
+              "title": "4단계: 겉면으로 뒤집기",
+              "time": "04:26:00"
+            },
+            {
+              "title": "5단계: 몸통과 머리 박기",
+              "time": "04:35:00"
+            },
+            {
+              "title": "6단계: 뒤집기",
+              "time": "06:30:00"
+            },
+            {
+              "title": "7단계: 책갈피 상침",
+              "time": "07:08:00"
+            },
+            {
+              "title": "8단계: 고양이 얼굴 그리기",
+              "time": "10:18:00"
+            }
+          ]
+        },
+        {
+          "id": "drawstring-pouch",
+          "name": "Drawstring Pouch",
+          "isLocked": "full",
+          "index": 60,
+          "shuffle": true,
+          "level": "Beginner",
+          "time": "0.5 hours",
+          "finishedSize": "약 6.5\" x 5\" (16.5 x 12.7 cm)",
+          "techPack": [
+            {
+              "title": "겉감",
+              "description": "면, 퀼팅 면, 리넨, 얇은 캔버스 또는 재활용 원단"
+            },
+            {
+              "title": "준비물",
+              "description": "면, 퀼팅 면, 리넨, 얇은 캔버스 또는 재활용 원단\n7.9\" x 6.3\" (20.1 x 16 cm) 크기의 원단 2장\n조임끈\n실"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "직선 박기, 통솔, 상침, 조임끈 통로 만들기, 끈 끼우기"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "원단 재단 및 준비",
+              "content": "7.9\" x 6.3\" (20.1 x 16 cm) 크기의 원단 두 장을 재단하세요. 윗가장자리에서 1.5인치 (3.8 cm) 아래에 기준선을 그리세요. 위쪽 입구 부분의 양쪽 옆가장자리에서 3/8인치 (1 cm)를 표시하세요. 옆가장자리와 윗가장자리를 안면 쪽으로 접고 클립으로 고정하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "박기 전에 접힌 가장자리를 다리면 끈 통로가 선명하고 고르며 옆 솔기도 깔끔해집니다."
+              }
+            },
+            {
+              "number": 2,
+              "title": "조임끈 통로 만들기",
+              "content": "접힌 가장자리를 따라 박아 옆 접힘과 위쪽 통로를 고정하세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "옆 입구에서 통로를 닫아 박지 마세요. 그러면 나중에 조임끈을 통과시킬 수 없습니다."
+              }
+            },
+            {
+              "number": 3,
+              "title": "통솔로 가방 박기",
+              "content": "원단 두 장을 안면끼리 마주 대고 클립으로 고정하세요. 양옆과 밑가장자리를 따라 박으세요. 시접을 다듬으세요. 가방의 안면이 밖을 향하게 뒤집고 양옆과 밑면을 다시 박아 재단면이 솔기 안에 들어가게 하세요.",
+              "tip": {
+                "type": "warning",
+                "text": "두 번째 솔기를 박기 전에 첫 번째 시접을 조심스럽게 다듬으세요. 그렇지 않으면 완성된 가방 안쪽에 재단면이 보일 수 있습니다."
+              }
+            },
+            {
+              "number": 4,
+              "title": "조임끈 꿰기",
+              "content": "가방을 뒤집으세요. 가방 입구보다 몇 인치 긴 끈 두 개를 자르세요. 첫 번째 끈을 두 통로에 한 방향으로 끼우세요. 두 번째 끈은 반대 방향에서 끼우세요. 각 끈의 끝을 단단히 묶어 조임끈 여밈을 완성하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "각 끈 끝에 옷핀을 달면 통로에 더 빠르고 쉽게 끼울 수 있습니다."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "1단계: 재단 - 준비",
+              "time": "00:12:00"
+            },
+            {
+              "title": "2단계: 통로 박기",
+              "time": "01:56:00"
+            },
+            {
+              "title": "3단계: 함께 박기",
+              "time": "02:46:00"
+            },
+            {
+              "title": "4단계: 조임끈 달기",
+              "time": "06:13:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "techPack": [
+            {
+              "title": "겉감",
+              "description": "직조 원단 또는 재활용 원단"
+            },
+            {
+              "title": "준비물",
+              "description": "직조 원단 또는 재활용 원단\n폭 59\" (149.9 cm): 18\" (45.7 cm)\n폭 45\" (114.3 cm): 18\" (45.7 cm)\n목베개 몸판: 2장 (패턴에 따름)\n모든 조각에 0.4\" (1 cm) 시접이 포함됩니다.\n폴리에스터 충전솜\n색을 맞춘 재봉실\n시침핀 또는 재봉 클립\n수성펜 또는 재단 초크\n가위 또는 로터리 커터\n뒤집기 도구 또는 젓가락\n손바느질 바늘\n다리미와 다리미판"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "패턴 재단, 시접 표시, 곡선 솔기 박기, 곡선에 가위집 넣기, 뒤집기, 솜 채우기, 공그르기, 다림질"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Comfort%20Neck%20Pillow%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "원단 재단 및 준비",
+              "content": "목베개 패턴을 준비하세요. 패턴을 원단에 옮기고 전체 둘레에 0.4\" (1 cm) 시접을 더하세요. 바깥 재단선을 따라 원단을 잘라 베개 몸판 2장을 만드세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "재단 전에 패턴의 중심 표시와 맞춤 표시를 옮기면 박을 때 곡선 가장자리를 맞추기 쉽습니다."
+              }
+            },
+            {
+              "number": 2,
+              "title": "베개 몸판 박기",
+              "content": "베개 몸판 2장을 겉면끼리 마주 대세요. 베개를 뒤집을 2\" (5.1 cm) 창구멍을 남기고 전체 가장자리를 따라 박으세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "창구멍을 박지 말고 남겨 두세요. 뒤집는 동안 솔기가 풀리지 않도록 양 끝에서 되박음질하세요."
+              }
+            },
+            {
+              "number": 3,
+              "title": "곡선 시접 다듬고 가위집 넣기",
+              "content": "남는 시접을 다듬고 필요한 곡선 가장자리에 가위집을 넣으세요.",
+              "tip": {
+                "type": "warning",
+                "text": "실을 자르지 않도록 곡선 박음선 가까이에 가위집을 넣으세요. 실이 끊어지면 베개를 뒤집을 때 솔기가 벌어질 수 있습니다."
+              }
+            },
+            {
+              "number": 4,
+              "title": "겉면으로 뒤집기",
+              "content": "창구멍으로 베개를 뒤집으세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "끝이 뭉툭한 뒤집기 도구로 원단이 손상되지 않게 곡선 부분을 부드럽게 밀어내세요."
+              }
+            },
+            {
+              "number": 5,
+              "title": "베개에 솜 채우기",
+              "content": "창구멍으로 폴리에스터 충전솜을 넣으세요. 원하는 단단함이 될 때까지 베개 전체에 솜을 고르게 펴 넣으세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "솜을 한꺼번에 넣지 말고 조금씩 넣으면 뭉침 없이 편안하고 고른 모양을 만들 수 있습니다."
+              }
+            },
+            {
+              "number": 6,
+              "title": "창구멍 닫기",
+              "content": "공그르기로 창구멍을 닫으세요. 실을 단단히 매듭지어 목베개를 완성하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "공그르기 간격을 작고 고르게 유지하면 실을 당긴 뒤 창구멍이 거의 보이지 않습니다."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "1단계: 재단 - 준비",
+              "time": "00:16:00"
+            },
+            {
+              "title": "2단계: 베개 박기",
+              "time": "00:39:00"
+            },
+            {
+              "title": "3단계: 다듬기 - 가위집 넣기",
+              "time": "01:19:00"
+            },
+            {
+              "title": "4단계: 겉면으로 뒤집기",
+              "time": "01:49:00"
+            },
+            {
+              "title": "5단계: 솜 채우기",
+              "time": "02:12:00"
+            },
+            {
+              "title": "6단계: 공그르기",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "floral-tote-bag",
+          "name": "Floral Tote Bag",
+          "isLocked": "half",
+          "index": 4,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "1 hour",
+          "finishedSize": "12.2\" x 16.9\" x 3\" (31 x 42.9 x 7.6 cm)",
+          "techPack": [
+            {
+              "title": "겉감",
+              "description": "직조 원단 또는 재활용 원단"
+            },
+            {
+              "title": "준비물",
+              "description": "직조 원단 또는 재활용 원단\n폭 59\" (149.9 cm): 27\" (68.6 cm)\n폭 45\" (114.3 cm): 27\" (68.6 cm)\n가방 겉감: 2장 (패턴에 따름)\n안감: 2장 (패턴에 따름)\n어깨끈: 2장 (패턴에 따름)\n별도 표시가 없으면 모든 조각에 0.4\" (1 cm) 시접이 포함됩니다.\n색을 맞춘 재봉실\n시침핀 또는 재봉 클립\n수성펜 또는 재단 초크\n줄자\n가위 또는 로터리 커터\n다리미와 다리미판"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "패턴 재단, 시접 표시, 직선 박기, 가방 만들기, 안감 만들기, 곡선 솔기 박기, 곡선에 가위집 넣기, 뒤집기, 상침, 끈 만들기, 다림질"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Floral_Tote_Bag.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Floral%20Tote%20Bag.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Floral%20Tote%20Bag%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Floral%20Tote%20Bag/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "title": "원단 재단 및 준비",
+              "content": "토트백 패턴을 준비하세요. 패턴을 원단 위에 놓고 둘레를 그린 다음 0.4\" (1 cm) 시접을 더하세요. 바깥 재단선을 따라 자르세요. 가방 겉감 2장과 안감 2장을 재단하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "겉가방과 안감을 쉽게 조립할 수 있도록 재단 전에 모든 맞춤 표시와 정렬 표시를 옮기세요."
+              }
+            },
+            {
+              "number": 2,
+              "title": "겉가방 박기",
+              "content": "겉가방 조각 2장을 겉면끼리 마주 대세요. 양옆과 바닥을 따라 박고 가방 입구와 끈을 달 부분은 박지 마세요.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "박기 전에 겉면끼리 마주 보고 있는지 확인하세요. 그렇지 않으면 가방 바깥에 솔기가 보입니다."
+              }
+            },
+            {
+              "number": 3,
+              "title": "안감 박기",
+              "content": "겉가방과 같은 방법으로 안감을 박으세요. 나중에 뒤집을 수 있도록 안감 바닥 솔기에 2\" (5.1 cm) 창구멍을 남기세요.",
+              "tip": {
+                "type": "warning",
+                "text": "뒤집을 때 솔기가 더 벌어지지 않도록 창구멍 양 끝에서 되박음질하세요."
+              }
+            },
+            {
+              "number": 4,
+              "title": "겉가방과 안감 잇기",
+              "content": "겉가방은 겉면이 밖을 향하게, 안감은 안면이 밖을 향하게 두세요. 겉가방을 안감 안에 넣으세요. 끈을 달 부분은 남겨 두고 가방 윗가장자리를 따라 박으세요. 입구 주위의 곡선에 가위집을 넣은 뒤 안감의 창구멍으로 가방을 뒤집으세요.",
+              "tip": {
+                "type": "warning",
+                "text": "뒤집은 뒤 윗가장자리가 평평하게 놓이도록 박음선을 자르지 않게 곡선 시접에 조심스럽게 가위집을 넣으세요."
+              }
+            },
+            {
+              "number": 5,
+              "title": "가방 입구 상침하기",
+              "content": "가방 입구의 윗가장자리 가까이를 상침하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "상침 전에 윗가장자리를 충분히 다림질하면 깔끔하게 마감됩니다."
+              }
+            },
+            {
+              "number": 6,
+              "title": "어깨끈 박기",
+              "content": "각 끈의 양 끝을 겉면끼리 마주 대세요. 긴 양쪽 가장자리를 가운데로 접은 다음 긴 가장자리를 따라 박아 끈을 고정하세요.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "가방을 들었을 때 고르게 걸리도록 두 끈의 길이를 정확히 같게 하세요."
+              }
+            },
+            {
+              "number": 7,
+              "title": "뒤집은 창구멍 닫기",
+              "content": "안감 창구멍의 재단면을 안으로 접고 직선 박기로 닫으세요. 토트백이 완성되었습니다.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "닫은 부분이 안감의 다른 솔기와 자연스럽게 어우러지도록 박기 전에 시접을 고르게 접으세요."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "1단계: 재단 - 준비",
+              "time": "00:14:00"
+            },
+            {
+              "title": "2단계: 겉감 조각 박기",
+              "time": "00:44:00"
+            },
+            {
+              "title": "3단계: 안감 조각 박기",
+              "time": "01:12:00"
+            },
+            {
+              "title": "4단계: 가방 박기",
+              "time": "01:37:00"
+            },
+            {
+              "title": "5단계: 상침하기",
+              "time": "03:18:00"
+            },
+            {
+              "title": "6단계: 끈 박기",
+              "time": "03:50:00"
+            },
+            {
+              "title": "7단계: 창구멍 닫아 박기",
+              "time": "04:39:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
