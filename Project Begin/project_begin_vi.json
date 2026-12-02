@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "Có đủ mọi cỡ",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Vải chính",
-              "description": "Vải cotton dệt thoi, cotton chần bông, nỉ hoặc vải tái sử dụng"
+              "description": "Dùng hai miếng vải cotton phối hợp để làm khăn tam giác cho chó có thể dùng hai mặt. Chọn cotton chần bông hoặc vải dệt mỏng khác, thoải mái, dễ giặt và giữ dáng tốt."
             },
             {
-              "title": "Vật liệu cần chuẩn bị",
-              "description": "Vải cotton dệt thoi, cotton chần bông, nỉ hoặc vải tái sử dụng\nMột miếng vải hình chữ nhật 8.6\" x 4.3\" (21.8 x 10.9 cm)\nVải trắng làm đầu con vật\nChỉ\nBút đánh dấu vải hoặc bút viết vải có thể giặt sạch\nBút viết vải không phai để vẽ mặt\nGhim hoặc kẹp vải"
+              "title": "Rập và cỡ",
+              "description": "Rập khăn có nhiều cỡ cho các giống chó. Chọn cỡ theo vòng cổ chó và độ vừa mong muốn, sau đó in và chuẩn bị miếng rập tương ứng trước khi cắt."
+            },
+            {
+              "title": "Thiết kế hai mặt",
+              "description": "Khăn dùng hai lớp vải nên mặt nào cũng có thể quay ra ngoài. Chọn màu tương phản, họa tiết phối hợp hoặc hai kiểu hoa văn khác nhau để một phụ kiện có hai diện mạo."
+            },
+            {
+              "title": "Dụng cụ và phụ liệu",
+              "description": "Chỉ may cùng màu, kéo cắt vải hoặc dao cắt tròn và thớt cắt vải, thước thẳng hoặc thước dây, kẹp vải hoặc ghim, bút đánh dấu vải hoặc phấn may, bàn ủi và cầu ủi, máy may."
             },
             {
               "title": "Techniques Required",
-              "description": "Sang dấu rập, may mũi thẳng, lộn vải, bấm khía đường cong, may diễu, ráp miếng vải đính trang trí, đánh dấu vải"
+              "description": "Cắt vải theo rập, may đường thẳng và cong, úp mặt phải hai lớp vải vào nhau để nối, chừa lỗ để lộn, bấm khía đường chừa may ở chỗ cong, lộn vải, ủi, đóng lỗ và may diễu."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Cắt và chuẩn bị vải",
-              "content": "Chuẩn bị một miếng vải 8.6\" x 4.3\" (21.8 x 10.9 cm). Chuẩn bị rập con vật yêu thích và vẽ theo rập lên miếng vải trắng gấp đôi. Thêm đường chừa may 0.4-inch quanh rập rồi cắt theo đường cắt ngoài.",
+              "title": "Bước 1: Cắt - Chuẩn bị",
+              "content": "Bạn cần vải chính, kéo, ghim hoặc kẹp, bút đánh dấu vải và chỉ may.\nCắt 2 miếng chính theo số đo như hình.",
               "tip": {
                 "type": "pro_tip",
-                "text": "Giữ vải gấp đều khi vẽ và cắt để hai bên đầu con vật đối xứng."
-              }
+                "text": "Đo vòng cổ chó hơi lỏng và chừa đủ khoảng để khăn thành phẩm nằm thoải mái, không bó chặt."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "May đầu con vật",
-              "content": "Úp hai mặt phải của hai miếng đầu con vật vào nhau và may theo đường đã đánh dấu. Chừa một lỗ nhỏ ở dưới cổ để lộn.",
+              "title": "Bước 2: May mép trên",
+              "content": "Úp hai mặt phải vải vào nhau, căn mép và ghim phía trên.\nCăn giữa chân vịt với đường may.\nMay tới 2–3 mũi rồi lại mũi để cố định.\nTiếp tục may dọc mép, nhớ lại mũi ở cuối đường may.\nMở đường may và ủi phẳng.",
               "tip": {
-                "type": "common_mistake",
-                "text": "Đừng chừa lỗ lộn quá nhỏ, nếu không sẽ khó lộn gọn tai và các đoạn cong."
-              }
+                "type": "pro_tip",
+                "text": "Dùng hai họa tiết tương phản sẽ làm rõ tính năng hai mặt và cho khăn hai kiểu khác nhau."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Cắt gọn và bấm khía đường cong",
-              "content": "Cắt gọn đường chừa may và bấm khía các đoạn cong, góc.",
+              "title": "Bước 3: May lai hai đầu",
+              "content": "Gấp 1/4 inch (0.6 cm) ở mỗi đầu mở, ủi, gấp thêm 1/4 inch (0.6 cm), ủi và ghim.\nLặp lại tương tự ở phía kia.\nMay diễu dọc mép để cố định.",
               "tip": {
-                "type": "warning",
-                "text": "Bấm khía sát đường may nhưng không cắt đứt chỉ, nhất là quanh tai và các nét mặt cong."
-              }
+                "type": "common_mistake",
+                "text": "Gấp mỗi đầu hai lần, mỗi lần 1/4 inch (0.6 cm), và ủi trước khi may diễu để hai lai rộng bằng nhau và nằm phẳng."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Lộn đầu con vật ra mặt phải",
-              "content": "Lộn đầu con vật ra mặt phải qua lỗ chừa ở cổ.",
-              "tip": {
-                "type": "warning",
-                "text": "Dùng dụng cụ lộn đầu tù thay vì kéo hoặc vật sắc nhọn để tránh làm hỏng vải."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Ráp dấu trang",
-              "content": "Gấp đôi miếng vải hình chữ nhật theo chiều dài, úp hai mặt phải vào nhau. Kẹp đầu con vật giữa hai lớp vải dọc một mép ngắn, hướng đầu vào trong và căn giữa. May quanh ba cạnh còn hở, chừa một lỗ để lộn.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Kiểm tra đầu con vật nằm giữa trước khi may, nếu không dấu trang thành phẩm có thể trông lệch."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Lộn ra mặt phải",
-              "content": "Lộn dấu trang ra mặt phải qua lỗ chừa. Cẩn thận chỉnh các góc và vuốt thẳng các mép.",
-              "tip": {
-                "type": "warning",
-                "text": "Kéo nhẹ khi lộn để không làm căng đường may gắn đầu con vật."
-              }
-            },
-            {
-              "number": 7,
-              "title": "May diễu dấu trang",
-              "content": "May diễu quanh toàn bộ mép ngoài dấu trang, đồng thời đóng lỗ lộn.",
+              "title": "Bước 4: May các cạnh xiên",
+              "content": "Úp hai mặt phải vải vào nhau, căn mép và ghim.\nCăn giữa chân vịt với đường may và may dọc các cạnh xiên.\nLộn khăn ra mặt phải, nhẹ nhàng đẩy các góc ra rồi ủi phẳng.\nMay diễu dọc mép để cố định và hoàn thiện.\nVậy là xong! Khăn tam giác cho chó đã sẵn sàng để đeo!",
               "tip": {
                 "type": "pro_tip",
-                "text": "Giữ đường may diễu cách mép đều nhau để dấu trang gọn đẹp."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Thêm chi tiết khuôn mặt",
-              "content": "Dùng bút viết vải không phai để vẽ nét mặt và chi tiết trang trí cho con vật. Để mực khô hoàn toàn để hoàn thiện sản phẩm.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Trước tiên, phác nhẹ nét mặt bằng bút có thể giặt sạch để căn vị trí cân đối rồi mới vẽ bằng bút không phai."
-              }
+                "text": "Bắt đầu bằng cách căn các góc và điểm giữa, rồi kẹp dọc mép để các lớp không xê dịch."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Bước 1: Cắt - Chuẩn bị",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Bước 2: May đầu mèo",
-              "time": "01:48:00"
+              "title": "Bước 2: May mép trên",
+              "time": "00:17:00"
             },
             {
-              "title": "Bước 3: Cắt gọn và bấm khía",
-              "time": "04:02:00"
+              "title": "Bước 3: May lai hai đầu",
+              "time": "02:00:00"
             },
             {
-              "title": "Bước 4: Lộn ra mặt phải",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Bước 5: May thân và đầu",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Bước 6: Lộn ra mặt phải",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Bước 7: May diễu dấu trang",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Bước 8: Vẽ mặt mèo",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Khoảng 6.5 inch x 5 inch (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Vải chính",
-              "description": "Vải cotton, vải cotton quilt, vải lanh, vải canvas nhẹ hoặc vải vụn tái chế"
-            },
-            {
-              "title": "Vật liệu cần chuẩn bị",
-              "description": "Vải cotton, vải cotton quilt, vải lanh, vải canvas nhẹ hoặc vải vụn tái chế\nHai mảnh vải 7.9 inch x 6.3 inch (20.1 x 16 cm)\nDây rút\nChỉ may"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "May thẳng, Đường may Pháp, May diễu, Làm đường luồn dây rút, Luồn dây"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Cắt và chuẩn bị vải",
-              "content": "Cắt hai mảnh vải 7.9 inch x 6.3 inch (20.1 x 16 cm). Vẽ một đường chuẩn cách mép trên 1.5 inch (3.8 cm). Đánh dấu 3/8 inch (1 cm) tính từ cả hai mép bên ở khu vực miệng túi phía trên. Gấp các mép bên và mép trên sang mặt trái rồi cố định bằng kẹp vải.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Ủi các mép đã gấp trước khi may để tạo đường luồn sắc nét, đều và đường may bên sạch hơn."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Tạo đường luồn dây rút",
-              "content": "May dọc theo các mép đã gấp để cố định nếp gấp bên và đường luồn ở phía trên.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Tránh may kín đường luồn ở các lỗ mở bên hông, nếu không dây rút sẽ không luồn qua được sau này."
-              }
-            },
-            {
-              "number": 3,
-              "title": "May túi bằng đường may Pháp",
-              "content": "Úp hai mặt trái của hai mảnh vải vào nhau và cố định bằng kẹp vải. May dọc cả hai bên và mép dưới. Tỉa đường chừa may. Lộn túi sang mặt trái và may lại dọc các bên và mép dưới để giấu mép vải thô vào trong đường may.",
-              "tip": {
-                "type": "warning",
-                "text": "Tỉa cẩn thận đường chừa may đầu tiên trước khi may đường may thứ hai, nếu không mép vải thô có thể vẫn lộ ra bên trong túi thành phẩm."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Luồn dây rút",
-              "content": "Lộn túi ra mặt phải. Cắt hai sợi dây dài hơn miệng túi vài inch. Luồn một sợi dây qua cả hai đường luồn theo một hướng. Luồn sợi dây thứ hai qua các đường luồn từ hướng ngược lại. Buộc chặt hai đầu của mỗi sợi dây để tạo khóa dây rút và hoàn thành.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Gắn một kim băng vào đầu mỗi sợi dây để luồn qua đường luồn nhanh và dễ hơn."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Bước 1: Cắt - Chuẩn bị",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Bước 2: May đường luồn",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Bước 3: May các mảnh lại",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Bước 4: Thêm dây rút",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Vải chính",
-              "description": "Vải dệt hoặc vải tái sử dụng"
-            },
-            {
-              "title": "Vật liệu cần chuẩn bị",
-              "description": "Vải dệt hoặc vải tái sử dụng\nKhổ 59\" (149.9 cm): 18\" (45.7 cm)\nKhổ 45\" (114.3 cm): 18\" (45.7 cm)\nThân gối kê cổ: 2 miếng (theo rập)\nTất cả các miếng đã gồm đường chừa may 0.4\" (1 cm).\nBông gòn polyester\nChỉ may cùng màu\nGhim hoặc kẹp vải\nBút đánh dấu vải hoặc phấn may\nKéo hoặc dao cắt tròn\nDụng cụ lộn vải hoặc đũa\nKim khâu tay\nBàn ủi và cầu ủi"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Cắt theo rập, đánh dấu đường chừa may, may đường cong, bấm khía đường cong, lộn vải, nhồi bông, khâu giấu mũi, ủi"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Cắt và chuẩn bị vải",
-              "content": "Chuẩn bị rập gối kê cổ. Vẽ rập lên vải và thêm đường chừa may 0.4\" (1 cm) quanh toàn bộ hình. Cắt theo đường cắt ngoài để được hai miếng thân gối.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Chuyển các dấu tâm hoặc dấu căn từ rập trước khi cắt để dễ khớp các mép cong khi may."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "May thân gối",
-              "content": "Úp hai mặt phải của hai miếng thân gối vào nhau. May quanh toàn bộ mép, chừa lỗ 2\" (5.1 cm) để lộn gối ra mặt phải.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Nhớ để hở lỗ chừa và lại mũi ở hai đầu để đường may không bung khi lộn."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Cắt gọn và bấm khía đường cong",
-              "content": "Cắt bớt đường chừa may thừa và bấm khía các mép cong khi cần.",
-              "tip": {
-                "type": "warning",
-                "text": "Bấm sát đường may cong nhưng không cắt đứt chỉ, nếu không đường may có thể bung khi lộn gối."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Lộn ra mặt phải",
-              "content": "Lộn gối ra mặt phải qua lỗ chừa.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Dùng dụng cụ lộn đầu tù nhẹ nhàng đẩy các đoạn cong ra mà không làm hỏng vải."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Nhồi bông vào gối",
-              "content": "Cho bông gòn polyester vào gối qua lỗ chừa. Dàn bông đều khắp gối đến độ chắc mong muốn.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Cho bông gòn vào từng ít một thay vì nhồi một lần để tránh vón cục và tạo dáng đều, êm."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Đóng lỗ chừa",
-              "content": "Khâu giấu mũi để đóng lỗ chừa. Thắt chỉ chắc để hoàn thành gối kê cổ.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Khâu giấu mũi nhỏ và cách đều để lỗ chừa gần như không thấy sau khi rút chỉ."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Bước 1: Cắt - Chuẩn bị",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Bước 2: May gối",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Bước 3: Cắt gọn - Bấm khía",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Bước 4: Lộn ra mặt phải",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Bước 5: Nhồi bông",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Bước 6: Khâu giấu mũi",
-              "time": "02:28:00"
+              "title": "Bước 4: May các cạnh xiên",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Bước 7: May kín lỗ chừa",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Vải chính",
+              "description": "Vải dệt hoặc vải tái sử dụng"
+            },
+            {
+              "title": "Vật liệu cần chuẩn bị",
+              "description": "Vải dệt hoặc vải tái sử dụng\nKhổ 59\" (149.9 cm): 18\" (45.7 cm)\nKhổ 45\" (114.3 cm): 18\" (45.7 cm)\nThân gối kê cổ: 2 miếng (theo rập)\nTất cả các miếng đã gồm đường chừa may 0.4\" (1 cm).\nBông gòn polyester\nChỉ may cùng màu\nGhim hoặc kẹp vải\nBút đánh dấu vải hoặc phấn may\nKéo hoặc dao cắt tròn\nDụng cụ lộn vải hoặc đũa\nKim khâu tay\nBàn ủi và cầu ủi"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Cắt theo rập, đánh dấu đường chừa may, may đường cong, bấm khía đường cong, lộn vải, nhồi bông, khâu giấu mũi, ủi"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cắt và chuẩn bị vải",
+              "content": "Chuẩn bị rập gối kê cổ. Vẽ rập lên vải và thêm đường chừa may 0.4\" (1 cm) quanh toàn bộ hình. Cắt theo đường cắt ngoài để được hai miếng thân gối.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Chuyển các dấu tâm hoặc dấu căn từ rập trước khi cắt để dễ khớp các mép cong khi may."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "May thân gối",
+              "content": "Úp hai mặt phải của hai miếng thân gối vào nhau. May quanh toàn bộ mép, chừa lỗ 2\" (5.1 cm) để lộn gối ra mặt phải.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Nhớ để hở lỗ chừa và lại mũi ở hai đầu để đường may không bung khi lộn."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Cắt gọn và bấm khía đường cong",
+              "content": "Cắt bớt đường chừa may thừa và bấm khía các mép cong khi cần.",
+              "tip": {
+                "type": "warning",
+                "text": "Bấm sát đường may cong nhưng không cắt đứt chỉ, nếu không đường may có thể bung khi lộn gối."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Lộn ra mặt phải",
+              "content": "Lộn gối ra mặt phải qua lỗ chừa.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Dùng dụng cụ lộn đầu tù nhẹ nhàng đẩy các đoạn cong ra mà không làm hỏng vải."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Nhồi bông vào gối",
+              "content": "Cho bông gòn polyester vào gối qua lỗ chừa. Dàn bông đều khắp gối đến độ chắc mong muốn.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Cho bông gòn vào từng ít một thay vì nhồi một lần để tránh vón cục và tạo dáng đều, êm."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Đóng lỗ chừa",
+              "content": "Khâu giấu mũi để đóng lỗ chừa. Thắt chỉ chắc để hoàn thành gối kê cổ.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Khâu giấu mũi nhỏ và cách đều để lỗ chừa gần như không thấy sau khi rút chỉ."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Bước 1: Cắt - Chuẩn bị",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Bước 2: May gối",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Bước 3: Cắt gọn - Bấm khía",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Bước 4: Lộn ra mặt phải",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Bước 5: Nhồi bông",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Bước 6: Khâu giấu mũi",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Khoảng 3.5\" x 3.9\" (8.9 x 9.9 cm) (có thể tùy chỉnh)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Vải chính",
+              "description": "Vải cotton, cotton chần bông, canvas, linen hoặc vải tái sử dụng"
+            },
+            {
+              "title": "Vật liệu cần chuẩn bị",
+              "description": "Vải cotton, cotton chần bông, canvas, linen hoặc vải tái sử dụng\nHai miếng vải ngoài kích thước 7.87 inch x 3.54 inch (20 x 9 cm)\nHai miếng vải lót kích thước 7.87 inch x 3.54 inch (20 x 9 cm)\nKhóa kéo\nChỉ may\nKẹp vải hoặc ghim"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "May khóa kéo, may mũi thẳng, may diễu, làm túi, lộn vải"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cắt và chuẩn bị vải",
+              "content": "Cắt bốn miếng vải kích thước 7.87 inch x 3.54 inch (20 x 9 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Xếp chồng các lớp vải rồi cắt cùng lúc để các miếng túi có kích thước giống hệt nhau."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "May khóa kéo",
+              "content": "Đặt một bên khóa kéo giữa hai mặt phải của hai lớp vải, căn theo chiều dài. May dọc mép khóa kéo để cố định các lớp. Lặp lại với bên khóa kéo còn lại và hai miếng vải kia. Sau khi may, hai phần vải ở hai bên khóa kéo phải đối xứng.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Căn hai bên khóa kéo cho đều trước khi may, nếu không túi có thể bị xoắn hoặc lệch khi hoàn thành."
+              }
+            },
+            {
+              "number": 3,
+              "title": "May diễu dọc khóa kéo",
+              "content": "Lộn vải ra mặt phải. May diễu dọc hai bên khóa kéo để vải nằm phẳng và không kẹt vào răng khóa.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Ủi vải hướng ra xa khóa kéo trước khi may diễu để hoàn thiện gọn đẹp hơn."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "May thân túi",
+              "content": "Mở các miếng vải và úp hai mặt phải vào nhau. Đảm bảo khóa kéo đã mở một phần trước khi may. May quanh mép ngoài của túi, chừa lỗ rộng khoảng 1.97 inch (5 cm) để lộn.",
+              "tip": {
+                "type": "warning",
+                "text": "Luôn mở khóa kéo trước khi may kín túi, nếu không có thể không lộn túi ra mặt phải được."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Lộn ra mặt phải",
+              "content": "Lộn túi ra mặt phải qua lỗ chừa. Cẩn thận chỉnh các góc và mép, đảm bảo góc đã được lộn hết.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Đẩy góc ra quá mạnh có thể làm giãn hoặc hỏng vải, nhất là vải mỏng."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Đóng lỗ chừa",
+              "content": "Gấp đường chừa may ở lỗ chừa vào trong và may mũi thẳng sát mép để đóng lỗ. Hoàn thành sản phẩm.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Ủi phẳng lỗ chừa trước khi may để chỗ đóng hòa vào đường may của túi."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Bước 1: Cắt - Chuẩn bị",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Bước 2: May khóa kéo vào vải",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Bước 3: May diễu",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Bước 4: May ráp túi",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Bước 5: Lộn ra mặt phải",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Bước 6: May kín vải lót",
+              "time": "07:09:00"
             }
           ]
         }

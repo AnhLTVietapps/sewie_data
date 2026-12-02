@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "Available in all sizes",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Main Fabric",
-              "description": "Woven cotton, quilting cotton, felt, or upcycled fabric"
+              "description": "Two coordinating pieces of cotton fabric are used to create a fully reversible dog bandana. Choose quilting cotton or another lightweight woven fabric that is comfortable, easy to wash, and holds its shape well."
             },
             {
-              "title": "Materials Needed",
-              "description": "Woven cotton, quilting cotton, felt, or upcycled fabric\nOne rectangle fabric piece measuring 8.6\" x 4.3\" (21.8 x 10.9 cm)\nWhite fabric for the animal head\nThread\nFabric marker or washable fabric pen\nPermanent fabric marker for facial details\nPins or sewing clips"
+              "title": "Pattern & Sizing",
+              "description": "The bandana pattern is available in multiple sizes to fit different dogs. Select the size based on your dog's neck measurement and preferred bandana fit, then print and prepare the corresponding pattern piece before cutting."
+            },
+            {
+              "title": "Reversible Design",
+              "description": "The bandana uses two fabric layers, allowing either side to be worn as the outside. Choose contrasting colors, coordinating prints, or two different patterns to create two looks in one finished accessory."
+            },
+            {
+              "title": "Tools & Notions",
+              "description": "Matching thread, fabric scissors or a rotary cutter and cutting mat, ruler or measuring tape, sewing clips or pins, fabric marker or chalk, iron and ironing board, and a sewing machine."
             },
             {
               "title": "Techniques Required",
-              "description": "Template Tracing, Straight Stitching, Turning, Clipping Curves, Topstitching, Appliqué Assembly, Fabric Marking"
+              "description": "Cutting fabric from a pattern, sewing straight and curved seams, joining two fabric layers right sides together, leaving a turning opening, clipping seam allowances around curves, turning, pressing, closing an opening, and topstitching."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Cut and Prepare the Fabric",
-              "content": "Prepare one fabric piece measuring 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepare a template of your favorite animal and trace it onto a folded piece of white fabric. Add a 0.4-inch seam allowance around the template and cut along the outer cutting line.",
+              "title": "Step 1: Cut - Prepare",
+              "content": "You will need main fabric, scissors, pins or clips, a fabric marker and thread.\nCut 2 main pieces following the measurements as shown",
               "tip": {
                 "type": "pro_tip",
-                "text": "Keep the fabric folded evenly while tracing and cutting so both sides of the animal head remain perfectly symmetrical."
-              }
+                "text": "Measure your dog's neck loosely and allow enough room for the finished bandana to sit comfortably without feeling tight."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "Sew the Animal Head",
-              "content": "Place the animal head pieces right sides together and sew along the marked stitching line. Leave a small opening at the bottom of the neck area for turning.",
+              "title": "Step 2: Stitching the top edge",
+              "content": "Place the fabrics right sides together, align the edges and pin at the top.\nAlign the center of the presser foot with the stitching line.\nSew 2–3 stitches forward, then backstitch to secure.\nContinue sewing along the edge, remember to backstitch at the end to secure the seam.\nOpen the seam and press it flat.",
               "tip": {
-                "type": "common_mistake",
-                "text": "Do not make the turning opening too small, or it will be difficult to turn the ears and curved sections neatly."
-              }
+                "type": "pro_tip",
+                "text": "Using contrasting prints makes the reversible feature more noticeable and gives the bandana two distinct looks."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Trim and Clip the Curves",
-              "content": "Trim the seam allowances and clip the curved areas and corners.",
+              "title": "Step 3: Hemming the cuffs",
+              "content": "Fold over 1/4 inch (0.6 cm) at each cuff opening, press, fold over 1/4 inch (0.6 cm) again, press and pin.\nRepeat the same process for the other side.\nTopstitch along the edge to secure it",
               "tip": {
-                "type": "warning",
-                "text": "Clip close to the seam without cutting through the stitches, especially around ears and curved facial features."
-              }
+                "type": "common_mistake",
+                "text": "Fold each cuff twice by the same 1/4 inch (0.6 cm) and press before topstitching, so both cuff hems are the same width and lie flat."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Turn the Animal Head Right Side Out",
-              "content": "Turn the animal head right side out through the opening left at the neck.",
-              "tip": {
-                "type": "warning",
-                "text": "Use a blunt turning tool rather than scissors or sharp objects to avoid damaging the fabric."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Assemble the Bookmark",
-              "content": "Fold the rectangular fabric piece in half lengthwise with right sides together. Insert the animal head between the two fabric layers along one short edge, ensuring the head faces inward and is centered. Sew around the remaining three open sides, leaving a turning opening.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Check that the animal head is centered before sewing, otherwise the finished bookmark may look uneven."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Turn Right Side Out",
-              "content": "Turn the bookmark right side out through the opening. Carefully shape all corners and straighten the edges.",
-              "tip": {
-                "type": "warning",
-                "text": "Pull gently when turning to prevent stress on the seam where the animal head is attached."
-              }
-            },
-            {
-              "number": 7,
-              "title": "Topstitch the Bookmark",
-              "content": "Topstitch around the entire outer edge of the bookmark, closing the turning opening at the same time.",
+              "title": "Step 4: Sew angles",
+              "content": "Place the fabrics right sides together, aligning the edges and pin.\nAlign the center of the presser foot with the stitching line and sew along the angled edges.\nTurn the bandana right side out, gently push out the corners and press flat with an iron.\nTopstitch along the edge to secure it and finish.\nAnd that’s it! Our pup bandana is ready to wear!",
               "tip": {
                 "type": "pro_tip",
-                "text": "Keep the topstitching an even distance from the edge to give the bookmark a polished and professional finish."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Add the Facial Details",
-              "content": "Use a permanent fabric marker to draw the animal's facial features and decorative details. Allow the ink to dry completely to finish the project.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Lightly sketch the facial features first with a washable marker to ensure balanced placement before drawing permanently."
-              }
+                "text": "Start by matching the corners and center points, then add clips along the edges to keep the layers from shifting."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Step 1: Cut - Prepare",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Step 2: Sew the cat head",
-              "time": "01:48:00"
+              "title": "Step 2: Stitching the top edge",
+              "time": "00:17:00"
             },
             {
-              "title": "Step 3: Tim - Clip",
-              "time": "04:02:00"
+              "title": "Step 3: Hemming the cuffs",
+              "time": "02:00:00"
             },
             {
-              "title": "Step 4: Turn right side out",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Step 5: Sew the body and head",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Step 6: Turn right side out",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Step 7: Topstich the bookmark",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Step 8: Draw cat face",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Approximately 6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Main Fabric",
-              "description": "Cotton, quilting cotton, linen, lightweight canvas, or upcycled fabric"
-            },
-            {
-              "title": "Materials Needed",
-              "description": "Cotton, quilting cotton, linen, lightweight canvas, or upcycled fabric\nTwo fabric pieces measuring 7.9\" x 6.3\" (20.1 x 16 cm)\nDrawstring cord\nThread"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Straight Stitching, French Seams, Topstitching, Drawstring Casing Construction, Cord Insertion"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Cut and Prepare the Fabric",
-              "content": "Cut two fabric pieces measuring 7.9\" x 6.3\" (20.1 x 16 cm). Draw a guideline 1.5 inches (3.8 cm) below the top edge. Mark 3/8 inch (1 cm) from both side edges at the top opening area. Fold the side edges and top edges to the wrong side and secure them with clips.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Press the folded edges before stitching to create crisp, even casings and cleaner side seams."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Create the Drawstring Casings",
-              "content": "Sew along the folded edges to secure the side folds and top casings.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Avoid stitching the casing closed at the side openings, or the drawstring will not be able to pass through later."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Sew the Bag Using French Seams",
-              "content": "Place the two fabric pieces wrong sides together and secure with clips. Sew along both sides and the bottom edge. Trim the seam allowances. Turn the bag wrong side out and sew along the sides and bottom again to enclose the raw edges inside the seam.",
-              "tip": {
-                "type": "warning",
-                "text": "Trim the first seam allowance carefully before sewing the second seam, otherwise the raw edges may remain visible inside the finished bag."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Insert the Drawstrings",
-              "content": "Turn the bag right side out. Cut two cords several inches longer than the bag opening. Thread one cord through both casings in one direction. Thread the second cord through the casings from the opposite direction. Tie the ends of each cord securely to create the drawstring closure and complete the project.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Attach a safety pin to the end of each cord to make threading through the casing faster and easier."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Step 1: Cut - Prepare",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Step 2: Sew the casings",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Step 3: Sew together",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Step 4: Add drawstring",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Main Fabric",
-              "description": "Woven or upcycled fabric"
-            },
-            {
-              "title": "Materials Needed",
-              "description": "Woven or upcycled fabric\nWidth 59\" (149.9 cm): 18\" (45.7 cm)\nWidth 45\" (114.3 cm): 18\" (45.7 cm)\nNeck pillow body: 2 pieces (according to the template)\nAll pieces include a 0.4\" (1 cm) seam allowance.\nPolyester fiberfill\nMatching sewing thread\nPins or sewing clips\nFabric marker or tailor's chalk\nScissors or rotary cutter\nTurning tool or chopstick\nHand-sewing needle\nIron and ironing board"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Pattern Cutting, Seam Allowance Marking, Curved Seam Sewing, Clipping Curves, Turning, Stuffing, Ladder Stitch, Pressing"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Cut and Prepare the Fabric",
-              "content": "Prepare the neck pillow pattern. Trace the pattern onto the fabric and add a 0.4\" (1 cm) seam allowance around the entire shape. Cut the fabric along the outer cutting line to create two pillow body pieces.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Transfer any center or alignment marks from the pattern before cutting to make matching the curved edges easier during sewing."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "Sew the Pillow Body",
-              "content": "Place the two pillow body pieces right sides together. Sew around the entire edge, leaving a 2\" (5.1 cm) opening for turning the pillow right side out.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Remember to leave the turning opening unsewn and backstitch at both ends so the seam stays secure during turning."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Trim and Clip the Curves",
-              "content": "Trim away the excess seam allowance and clip the curved edges where needed.",
-              "tip": {
-                "type": "warning",
-                "text": "Clip close to the curved seams without cutting through the stitching, or the seam may split when the pillow is turned."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Turn Right Side Out",
-              "content": "Turn the pillow right side out through the opening.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Use a blunt turning tool to gently push out the curved sections without damaging the fabric."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Stuff the Pillow",
-              "content": "Fill the pillow with polyester fiberfill through the opening. Spread the stuffing evenly throughout the pillow until it reaches the desired firmness.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Add the fiberfill gradually instead of all at once to prevent lumps and achieve an even, comfortable shape."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Close the Opening",
-              "content": "Use a ladder stitch to close the opening. Tie off the thread securely to complete the neck pillow.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Keep the ladder stitches small and evenly spaced so the opening becomes nearly invisible after tightening the thread."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Step 1: Cut - Prepare",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Step 2: Sew the pillow",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Step 3: Trim - Clip",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Step 4: Turn right side out",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Step 5: Stuff",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Step 6: Ladder stitch",
-              "time": "02:28:00"
+              "title": "Step 4: Sew angles",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Step 7: Sew the opening closed",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Main Fabric",
+              "description": "Woven or upcycled fabric"
+            },
+            {
+              "title": "Materials Needed",
+              "description": "Woven or upcycled fabric\nWidth 59\" (149.9 cm): 18\" (45.7 cm)\nWidth 45\" (114.3 cm): 18\" (45.7 cm)\nNeck pillow body: 2 pieces (according to the template)\nAll pieces include a 0.4\" (1 cm) seam allowance.\nPolyester fiberfill\nMatching sewing thread\nPins or sewing clips\nFabric marker or tailor's chalk\nScissors or rotary cutter\nTurning tool or chopstick\nHand-sewing needle\nIron and ironing board"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Pattern Cutting, Seam Allowance Marking, Curved Seam Sewing, Clipping Curves, Turning, Stuffing, Ladder Stitch, Pressing"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cut and Prepare the Fabric",
+              "content": "Prepare the neck pillow pattern. Trace the pattern onto the fabric and add a 0.4\" (1 cm) seam allowance around the entire shape. Cut the fabric along the outer cutting line to create two pillow body pieces.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfer any center or alignment marks from the pattern before cutting to make matching the curved edges easier during sewing."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "Sew the Pillow Body",
+              "content": "Place the two pillow body pieces right sides together. Sew around the entire edge, leaving a 2\" (5.1 cm) opening for turning the pillow right side out.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Remember to leave the turning opening unsewn and backstitch at both ends so the seam stays secure during turning."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Trim and Clip the Curves",
+              "content": "Trim away the excess seam allowance and clip the curved edges where needed.",
+              "tip": {
+                "type": "warning",
+                "text": "Clip close to the curved seams without cutting through the stitching, or the seam may split when the pillow is turned."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Turn Right Side Out",
+              "content": "Turn the pillow right side out through the opening.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Use a blunt turning tool to gently push out the curved sections without damaging the fabric."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Stuff the Pillow",
+              "content": "Fill the pillow with polyester fiberfill through the opening. Spread the stuffing evenly throughout the pillow until it reaches the desired firmness.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Add the fiberfill gradually instead of all at once to prevent lumps and achieve an even, comfortable shape."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Close the Opening",
+              "content": "Use a ladder stitch to close the opening. Tie off the thread securely to complete the neck pillow.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Keep the ladder stitches small and evenly spaced so the opening becomes nearly invisible after tightening the thread."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Step 1: Cut - Prepare",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Step 2: Sew the pillow",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Step 3: Trim - Clip",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Step 4: Turn right side out",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Step 5: Stuff",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Step 6: Ladder stitch",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Approximately 3.5\" x 3.9\" (8.9 x 9.9 cm) (customizable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Main Fabric",
+              "description": "Cotton, quilting cotton, canvas, linen, or upcycled fabric"
+            },
+            {
+              "title": "Materials Needed",
+              "description": "Cotton, quilting cotton, canvas, linen, or upcycled fabric\nTwo outer fabric pieces measuring 7.87 inches x 3.54 inches (20 x 9 cm)\nTwo lining fabric pieces measuring 7.87 inches x 3.54 inches (20 x 9 cm)\nZipper\nThread\nSewing clips or pins"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Zipper Installation, Straight Stitching, Topstitching, Bag Construction, Turning"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cut and Prepare the Fabric",
+              "content": "Cut four fabric pieces measuring 7.87 inches x 3.54 inches (20 x 9 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Stack the fabric layers and cut them together to ensure all pouch pieces are exactly the same size."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "Attach the Zipper",
+              "content": "Place one side of the zipper between the right sides of two fabric layers, aligning it lengthwise. Sew along the zipper edge to secure the layers. Repeat with the other side of the zipper and the remaining two fabric pieces. Once sewn, the two fabric sections should be symmetrical on either side of the zipper.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Make sure both zipper sides are aligned evenly before stitching, otherwise the pouch may become twisted or uneven when finished."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Topstitch Along the Zipper",
+              "content": "Turn the fabric right side out. Topstitch along both sides of the zipper to keep the fabric flat and prevent it from catching in the zipper teeth.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Press the fabric away from the zipper before topstitching for a cleaner and more professional finish."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "Sew the Pouch Body",
+              "content": "Open the fabric pieces and place the right sides together. Ensure the zipper is partially open before sewing. Stitch around the outer edges of the pouch, leaving an opening approximately 1.97 inches (5 cm) wide for turning.",
+              "tip": {
+                "type": "warning",
+                "text": "Always open the zipper before sewing the pouch closed, otherwise it may be impossible to turn the pouch right side out."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Turn Right Side Out",
+              "content": "Turn the pouch right side out through the opening. Carefully shape all corners and edges, making sure the corners are fully turned out.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Pushing the corners out too aggressively can stretch or damage the fabric, especially on lightweight materials."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Close the Opening",
+              "content": "Fold the seam allowances of the opening inward and sew a straight stitch close to the edge to close the opening. Complete the project.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Press the opening flat before stitching to help the closure blend neatly into the pouch seam."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Step 1: Cut - Prepare",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Step 2: Sew zipper to fabrics",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Step 3: Topstitch",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Step 4: Sew the pouch together",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Step 5: Turn right side out",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Step 6: Sew the lining closed",
+              "time": "07:09:00"
             }
           ]
         }

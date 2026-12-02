@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "Disponível em todos os tamanhos",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tecido principal",
-              "description": "Algodão plano, tricoline, feltro ou tecido reaproveitado"
+              "description": "Duas peças de tecido de algodão que combinam entre si são usadas para criar uma bandana de cachorro totalmente dupla face. Escolha tricoline para patchwork ou outro tecido plano leve que seja confortável, fácil de lavar e que mantenha bem o formato."
             },
             {
-              "title": "Materiais necessários",
-              "description": "Algodão plano, tricoline, feltro ou tecido reaproveitado\nUma peça retangular de tecido de 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTecido branco para a cabeça do animal\nLinha\nCaneta para tecido ou caneta lavável para tecido\nCaneta permanente para tecido para os detalhes do rosto\nAlfinetes ou prendedores de costura"
+              "title": "Molde e tamanho",
+              "description": "O molde da bandana está disponível em vários tamanhos para servir em cachorros diferentes. Escolha o tamanho de acordo com a medida do pescoço do seu cachorro e o caimento preferido da bandana; depois imprima e prepare a peça de molde correspondente antes de cortar."
+            },
+            {
+              "title": "Design dupla face",
+              "description": "A bandana usa duas camadas de tecido, permitindo que qualquer um dos lados seja usado por fora. Escolha cores contrastantes, estampas que combinam ou duas estampas diferentes para criar dois visuais em um único acessório pronto."
+            },
+            {
+              "title": "Ferramentas e aviamentos",
+              "description": "Linha da mesma cor, tesoura para tecido ou cortador circular e base de corte, régua ou fita métrica, prendedores de costura ou alfinetes, caneta para tecido ou giz, ferro e tábua de passar e uma máquina de costura."
             },
             {
               "title": "Techniques Required",
-              "description": "Transferência de moldes, ponto reto, desvirar, piques nas curvas, pesponto, montagem de aplicação, marcação em tecido"
+              "description": "Corte de tecido com molde, costura de retas e curvas, união de duas camadas de tecido direito com direito, deixar uma abertura para desvirar, piques nas margens de costura das curvas, desvirar, passar a ferro, fechar uma abertura e pesponto."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Cortar e preparar o tecido",
-              "content": "Prepare uma peça de tecido de 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepare um molde do seu animal favorito e risque-o em um pedaço dobrado de tecido branco. Acrescente 0.4 polegada de margem de costura ao redor do molde e corte pela linha externa de corte.",
+              "title": "Passo 1: Cortar - Preparar",
+              "content": "Você vai precisar de tecido principal, tesoura, alfinetes ou prendedores, caneta para tecido e linha.\nCorte 2 peças principais seguindo as medidas indicadas",
               "tip": {
                 "type": "pro_tip",
-                "text": "Mantenha o tecido dobrado de maneira uniforme ao riscar e cortar para que os dois lados da cabeça do animal fiquem perfeitamente simétricos."
-              }
+                "text": "Meça o pescoço do seu cachorro sem apertar e deixe folga suficiente para que a bandana pronta fique confortável, sem apertar."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "Costure a cabeça do animal",
-              "content": "Coloque as peças da cabeça do animal direito com direito e costure seguindo a linha de costura marcada. Deixe uma pequena abertura na parte de baixo do pescoço para desvirar.",
+              "title": "Passo 2: Costurar a borda superior",
+              "content": "Coloque os tecidos direito com direito, alinhe as bordas e prenda com alfinetes na parte de cima.\nAlinhe o centro do calcador com a linha de costura.\nCosture 2–3 pontos para frente e depois faça o arremate (retrocesso) para fixar.\nContinue costurando ao longo da borda e lembre-se de fazer o arremate (retrocesso) no final para fixar a costura.\nAbra a costura e passe-a a ferro.",
               "tip": {
-                "type": "common_mistake",
-                "text": "Não deixe a abertura para desvirar muito pequena, ou será difícil desvirar as orelhas e as partes curvas com capricho."
-              }
+                "type": "pro_tip",
+                "text": "Usar estampas contrastantes destaca o recurso dupla face e dá à bandana dois visuais bem diferentes."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Aparar e fazer piques nas curvas",
-              "content": "Apare as margens de costura e faça piques nas áreas curvas e nos cantos.",
+              "title": "Passo 3: Fazer a bainha dos punhos",
+              "content": "Dobre 1/4 polegada (0.6 cm) em cada abertura do punho, passe a ferro, dobre 1/4 polegada (0.6 cm) novamente, passe a ferro e prenda com alfinetes.\nRepita o mesmo processo do outro lado.\nFaça um pesponto ao longo da borda para fixar",
               "tip": {
-                "type": "warning",
-                "text": "Faça os piques perto da costura sem cortar os pontos, principalmente ao redor das orelhas e das curvas do rosto."
-              }
+                "type": "common_mistake",
+                "text": "Dobre cada punho duas vezes com a mesma medida de 1/4 polegada (0.6 cm) e passe a ferro antes de pespontar, para que as duas bainhas dos punhos fiquem da mesma largura e planas."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Desvire a cabeça do animal",
-              "content": "Desvire a cabeça do animal pela abertura deixada no pescoço.",
-              "tip": {
-                "type": "warning",
-                "text": "Use um virador sem ponta, e não tesouras ou objetos pontiagudos, para não danificar o tecido."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Monte o marcador de página",
-              "content": "Dobre a peça retangular de tecido ao meio no sentido do comprimento, direito com direito. Insira a cabeça do animal entre as duas camadas de tecido em uma das bordas curtas, com a cabeça voltada para dentro e centralizada. Costure ao redor dos três lados abertos restantes, deixando uma abertura para desvirar.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Confira se a cabeça do animal está centralizada antes de costurar; caso contrário, o marcador de página pronto pode ficar torto."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Desvirar",
-              "content": "Desvire o marcador de página pela abertura. Modele todos os cantos com cuidado e alinhe as bordas.",
-              "tip": {
-                "type": "warning",
-                "text": "Puxe com delicadeza ao desvirar para não forçar a costura onde a cabeça do animal está presa."
-              }
-            },
-            {
-              "number": 7,
-              "title": "Pesponte o marcador de página",
-              "content": "Pesponte ao redor de toda a borda externa do marcador de página, fechando a abertura para desvirar ao mesmo tempo.",
+              "title": "Passo 4: Costurar os ângulos",
+              "content": "Coloque os tecidos direito com direito, alinhando as bordas, e prenda com alfinetes.\nAlinhe o centro do calcador com a linha de costura e costure ao longo das bordas em ângulo.\nDesvire a bandana, empurre os cantos delicadamente e passe a ferro.\nFaça um pesponto ao longo da borda para fixar e finalizar.\nE pronto! Nossa bandana para cachorro está pronta para usar!",
               "tip": {
                 "type": "pro_tip",
-                "text": "Mantenha o pesponto sempre à mesma distância da borda para dar ao marcador de página um acabamento caprichado e profissional."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Adicione os Detalhes do Rosto",
-              "content": "Use uma caneta permanente para tecido para desenhar o rosto do animal e os detalhes decorativos. Deixe a tinta secar completamente para finalizar o projeto.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Faça primeiro um esboço leve do rosto com uma caneta lavável para garantir uma posição equilibrada antes de desenhar de forma permanente."
-              }
+                "text": "Comece fazendo coincidir os cantos e os pontos centrais e depois coloque prendedores ao longo das bordas para evitar que as camadas se desloquem."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Passo 1: Cortar - Preparar",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Passo 2: Costurar a cabeça do gato",
-              "time": "01:48:00"
+              "title": "Passo 2: Costurar a borda superior",
+              "time": "00:17:00"
             },
             {
-              "title": "Passo 3: Aparar - Fazer piques",
-              "time": "04:02:00"
+              "title": "Passo 3: Fazer a bainha dos punhos",
+              "time": "02:00:00"
             },
             {
-              "title": "Passo 4: Desvirar",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Passo 5: Costurar o corpo e a cabeça",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Passo 6: Desvirar",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Passo 7: Pespontar o marcador de página",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Passo 8: Desenhar o rosto do gato",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Aproximadamente 6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Tecido principal",
-              "description": "Algodão, tricoline, linho, lona leve ou tecido reaproveitado"
-            },
-            {
-              "title": "Materiais necessários",
-              "description": "Algodão, tricoline, linho, lona leve ou tecido reaproveitado\nDuas peças de tecido de 7.9\" x 6.3\" (20.1 x 16 cm)\nCordão para fechamento\nLinha"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Ponto reto, costura francesa, pesponto, confecção de passador para cordão, inserção de cordão"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Cortar e preparar o tecido",
-              "content": "Corte duas peças de tecido de 7.9\" x 6.3\" (20.1 x 16 cm). Trace uma linha-guia a 1.5 polegada (3.8 cm) abaixo da borda superior. Marque 3/8 de polegada (1 cm) a partir das duas laterais na área da abertura superior. Dobre as laterais e as bordas superiores para o avesso e prenda com prendedores de costura.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Passe as bordas dobradas a ferro antes de costurar para obter passadores bem definidos e uniformes e costuras laterais mais limpas."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Faça os passadores do cordão",
-              "content": "Costure ao longo das bordas dobradas para fixar as dobras laterais e os passadores superiores.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Evite fechar com costura o passador nas aberturas laterais, ou o cordão não conseguirá passar depois."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Costure a bolsinha com costura francesa",
-              "content": "Coloque as duas peças de tecido avesso com avesso e prenda com prendedores de costura. Costure as duas laterais e a borda inferior. Apare as margens de costura. Vire a bolsinha do avesso e costure novamente as laterais e o fundo para esconder as bordas cruas dentro da costura.",
-              "tip": {
-                "type": "warning",
-                "text": "Apare a primeira margem de costura com cuidado antes de fazer a segunda costura; caso contrário, as bordas cruas podem ficar aparentes dentro da bolsinha pronta."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Passar os cordões",
-              "content": "Desvire a bolsinha. Corte dois cordões alguns centímetros mais compridos que a abertura da bolsinha. Passe um cordão pelos dois passadores em uma direção. Passe o segundo cordão pelos passadores na direção oposta. Amarre bem as pontas de cada cordão para criar o fechamento e finalizar o projeto.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Prenda um alfinete de segurança na ponta de cada cordão para passá-lo pelo passador de forma mais rápida e fácil."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Passo 1: Cortar - Preparar",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Passo 2: Costurar os passadores",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Passo 3: Costurar as peças juntas",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Passo 4: Colocar o cordão",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Tecido principal",
-              "description": "Tecido plano ou reaproveitado"
-            },
-            {
-              "title": "Materiais necessários",
-              "description": "Tecido plano ou reaproveitado\nLargura 59\" (149.9 cm): 18\" (45.7 cm)\nLargura 45\" (114.3 cm): 18\" (45.7 cm)\nCorpo do travesseiro de pescoço: 2 peças (de acordo com o molde)\nTodas as peças incluem 0.4\" (1 cm) de margem de costura.\nFibra siliconada de poliéster\nLinha de costura da mesma cor\nAlfinetes ou prendedores de costura\nCaneta para tecido ou giz de alfaiate\nTesoura ou cortador circular\nVirador de tecido ou palito japonês (hashi)\nAgulha para costura à mão\nFerro e tábua de passar"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Corte com molde, marcação da margem de costura, costura de curvas, piques nas curvas, desvirar, encher, ponto invisível (ponto escada), passar a ferro"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Cortar e preparar o tecido",
-              "content": "Prepare o molde do travesseiro de pescoço. Trace o molde no tecido e acrescente 0.4\" (1 cm) de margem de costura em todo o contorno. Corte o tecido pela linha de corte externa para obter duas peças do corpo do travesseiro.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Transfira as marcas de centro ou de alinhamento do molde antes de cortar para facilitar o encaixe das bordas curvas durante a costura."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "Costurar o corpo do travesseiro",
-              "content": "Coloque as duas peças do corpo do travesseiro direito com direito. Costure toda a borda, deixando uma abertura de 2\" (5.1 cm) para desvirar o travesseiro.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Lembre-se de deixar a abertura para desvirar sem costura e de fazer o arremate (retrocesso) nas duas pontas para que a costura fique firme ao desvirar."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Aparar e fazer piques nas curvas",
-              "content": "Apare o excesso da margem de costura e faça piques nas bordas curvas onde for necessário.",
-              "tip": {
-                "type": "warning",
-                "text": "Faça os piques perto das costuras curvas sem cortar os pontos; caso contrário, a costura pode abrir ao desvirar o travesseiro."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Desvirar",
-              "content": "Desvire o travesseiro pela abertura.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Use um virador sem ponta para empurrar delicadamente as partes curvas sem danificar o tecido."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Encher o travesseiro",
-              "content": "Encha o travesseiro com fibra siliconada de poliéster pela abertura. Distribua o enchimento por igual em todo o travesseiro até atingir a firmeza desejada.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Coloque a fibra siliconada aos poucos, e não toda de uma vez, para evitar caroços e obter um formato uniforme e confortável."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Fechar a abertura",
-              "content": "Use o ponto invisível (ponto escada) para fechar a abertura. Arremate bem a linha para finalizar o travesseiro de pescoço.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Mantenha os pontos invisíveis pequenos e bem espaçados por igual para que a abertura fique quase imperceptível depois de puxar a linha."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Passo 1: Cortar - Preparar",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Passo 2: Costurar o travesseiro",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Passo 3: Aparar - Fazer piques",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Passo 4: Desvirar",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Passo 5: Encher",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Passo 6: Ponto invisível",
-              "time": "02:28:00"
+              "title": "Passo 4: Costurar os ângulos",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Passo 7: Fechar a abertura com costura",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Tecido plano ou reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Tecido plano ou reaproveitado\nLargura 59\" (149.9 cm): 18\" (45.7 cm)\nLargura 45\" (114.3 cm): 18\" (45.7 cm)\nCorpo do travesseiro de pescoço: 2 peças (de acordo com o molde)\nTodas as peças incluem 0.4\" (1 cm) de margem de costura.\nFibra siliconada de poliéster\nLinha de costura da mesma cor\nAlfinetes ou prendedores de costura\nCaneta para tecido ou giz de alfaiate\nTesoura ou cortador circular\nVirador de tecido ou palito japonês (hashi)\nAgulha para costura à mão\nFerro e tábua de passar"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Corte com molde, marcação da margem de costura, costura de curvas, piques nas curvas, desvirar, encher, ponto invisível (ponto escada), passar a ferro"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cortar e preparar o tecido",
+              "content": "Prepare o molde do travesseiro de pescoço. Trace o molde no tecido e acrescente 0.4\" (1 cm) de margem de costura em todo o contorno. Corte o tecido pela linha de corte externa para obter duas peças do corpo do travesseiro.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfira as marcas de centro ou de alinhamento do molde antes de cortar para facilitar o encaixe das bordas curvas durante a costura."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "Costurar o corpo do travesseiro",
+              "content": "Coloque as duas peças do corpo do travesseiro direito com direito. Costure toda a borda, deixando uma abertura de 2\" (5.1 cm) para desvirar o travesseiro.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Lembre-se de deixar a abertura para desvirar sem costura e de fazer o arremate (retrocesso) nas duas pontas para que a costura fique firme ao desvirar."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Aparar e fazer piques nas curvas",
+              "content": "Apare o excesso da margem de costura e faça piques nas bordas curvas onde for necessário.",
+              "tip": {
+                "type": "warning",
+                "text": "Faça os piques perto das costuras curvas sem cortar os pontos; caso contrário, a costura pode abrir ao desvirar o travesseiro."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Desvirar",
+              "content": "Desvire o travesseiro pela abertura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Use um virador sem ponta para empurrar delicadamente as partes curvas sem danificar o tecido."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Encher o travesseiro",
+              "content": "Encha o travesseiro com fibra siliconada de poliéster pela abertura. Distribua o enchimento por igual em todo o travesseiro até atingir a firmeza desejada.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Coloque a fibra siliconada aos poucos, e não toda de uma vez, para evitar caroços e obter um formato uniforme e confortável."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Fechar a abertura",
+              "content": "Use o ponto invisível (ponto escada) para fechar a abertura. Arremate bem a linha para finalizar o travesseiro de pescoço.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantenha os pontos invisíveis pequenos e bem espaçados por igual para que a abertura fique quase imperceptível depois de puxar a linha."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Passo 2: Costurar o travesseiro",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Passo 3: Aparar - Fazer piques",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Passo 4: Desvirar",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Passo 5: Encher",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Passo 6: Ponto invisível",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Aproximadamente 3.5\" x 3.9\" (8.9 x 9.9 cm) (personalizável)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tecido principal",
+              "description": "Algodão, tricoline para patchwork, lona, linho ou tecido reaproveitado"
+            },
+            {
+              "title": "Materiais necessários",
+              "description": "Algodão, tricoline para patchwork, lona, linho ou tecido reaproveitado\nDuas peças de tecido externo medindo 7.87 polegadas x 3.54 polegadas (20 x 9 cm)\nDuas peças de forro medindo 7.87 polegadas x 3.54 polegadas (20 x 9 cm)\nZíper\nLinha\nPrendedores de costura ou alfinetes"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Aplicação de zíper, costura em ponto reto, pesponto, montagem de bolsa, desvirar"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cortar e preparar o tecido",
+              "content": "Corte quatro peças de tecido medindo 7.87 polegadas x 3.54 polegadas (20 x 9 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Empilhe as camadas de tecido e corte todas juntas para garantir que todas as peças da necessaire tenham exatamente o mesmo tamanho."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "Aplicar o zíper",
+              "content": "Coloque um lado do zíper entre os lados direitos de duas camadas de tecido, alinhando no sentido do comprimento. Costure ao longo da borda do zíper para prender as camadas. Repita com o outro lado do zíper e as outras duas peças de tecido. Depois de costuradas, as duas partes de tecido devem ficar simétricas dos dois lados do zíper.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Verifique se os dois lados do zíper estão bem alinhados antes de costurar; caso contrário, a necessaire pode ficar torta ou irregular no final."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Pespontar ao longo do zíper",
+              "content": "Desvire o tecido. Faça um pesponto dos dois lados do zíper para manter o tecido plano e evitar que ele fique preso nos dentes do zíper.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Passe o tecido a ferro afastando-o do zíper antes de pespontar, para um acabamento mais limpo e profissional."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "Costurar o corpo da necessaire",
+              "content": "Abra as peças de tecido e coloque-as direito com direito. Deixe o zíper parcialmente aberto antes de costurar. Costure ao redor das bordas externas da necessaire, deixando uma abertura de aproximadamente 1.97 polegada (5 cm) para desvirar.",
+              "tip": {
+                "type": "warning",
+                "text": "Sempre abra o zíper antes de fechar a necessaire com costura; caso contrário, pode ser impossível desvirá-la."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Desvirar",
+              "content": "Desvire a necessaire pela abertura. Modele com cuidado todos os cantos e bordas, garantindo que os cantos fiquem totalmente desvirados.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Empurrar os cantos com muita força pode esticar ou danificar o tecido, principalmente em materiais leves."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Fechar a abertura",
+              "content": "Dobre as margens de costura da abertura para dentro e costure em ponto reto rente à borda para fechar a abertura. Finalize o projeto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Passe a abertura a ferro antes de costurar para que o fechamento se misture bem à costura da necessaire."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Cortar - Preparar",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Passo 2: Costurar o zíper nos tecidos",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Passo 3: Pespontar",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Passo 4: Montar a necessaire",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Passo 5: Desvirar",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Passo 6: Fechar o forro com costura",
+              "time": "07:09:00"
             }
           ]
         }

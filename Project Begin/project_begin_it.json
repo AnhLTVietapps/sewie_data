@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "Disponibile in tutte le taglie",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tessuto principale",
-              "description": "Cotone a trama, cotone per quilting, feltro o tessuto riciclato"
+              "description": "Due pezzi coordinati di tessuto di cotone vengono usati per creare una bandana per cani completamente reversibile. Scegli cotone da quilting o un altro tessuto leggero che sia comodo, facile da lavare e mantenga bene la forma."
             },
             {
-              "title": "Materiali necessari",
-              "description": "Cotone a trama, cotone per quilting, feltro o tessuto riciclato\nUn pezzo di tessuto rettangolare da 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTessuto bianco per la testa dell'animale\nFilo\nPennarello per tessuto o penna lavabile per tessuto\nPennarello indelebile per tessuto per i dettagli del viso\nSpilli o mollette per cucito"
+              "title": "Cartamodello e taglie",
+              "description": "Il cartamodello della bandana è disponibile in più taglie per adattarsi a cani diversi. Seleziona la taglia in base alla misura del collo del tuo cane e alla vestibilità preferita della bandana, poi stampa e prepara il pezzo di cartamodello corrispondente prima di tagliare."
+            },
+            {
+              "title": "Design reversibile",
+              "description": "La bandana usa due strati di tessuto, permettendo di indossare entrambi i lati come esterno. Scegli colori a contrasto, fantasie coordinate o due motivi diversi per creare due look in un unico accessorio finito."
+            },
+            {
+              "title": "Strumenti e accessori",
+              "description": "Filo abbinato, forbici per tessuto o taglierina rotante e tappetino da taglio, righello o metro da sarta, mollette per cucito o spilli, pennarello per tessuto o gesso, ferro da stiro e asse da stiro, e una macchina da cucire."
             },
             {
               "title": "Techniques Required",
-              "description": "Tracciatura di modelli, Punto dritto, Rivoltatura, Taglio di curve, Impuntura, Assemblaggio di appliqué, Marcatura di tessuto"
+              "description": "Taglio del tessuto da un cartamodello, cucitura di cuciture dritte e curve, unione di due strati di tessuto diritto contro diritto, lasciare un'apertura per rivoltare, fare tacche nei margini di cucitura intorno alle curve, piegare e stirare il tessuto, rivoltare, stirare, chiudere un'apertura e impunturare."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Taglio e preparazione del tessuto",
-              "content": "Prepara un pezzo di tessuto da 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepara un modello del tuo animale preferito e traccialo su un pezzo piegato di tessuto bianco. Aggiungi un margine di cucitura di 0.4-inch intorno al modello e taglia lungo la linea di taglio esterna.",
+              "title": "Passo 1: Taglio - Preparazione",
+              "content": "Ti serviranno tessuto principale, forbici, spilli o mollette, un pennarello per tessuto e filo.\nTaglia 2 pezzi principali seguendo le misure come mostrato",
               "tip": {
                 "type": "pro_tip",
-                "text": "Mantieni il tessuto piegato in modo uniforme mentre tracci e tagli in modo che entrambi i lati della testa dell'animale rimangano perfettamente simmetrici."
-              }
+                "text": "Misura il collo del tuo cane in modo lasco e lascia abbastanza spazio perché la bandana finita si appoggi comodamente senza risultare stretta."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "Cuci la testa dell'animale",
-              "content": "Metti i pezzi della testa dell'animale diritto contro diritto e cuci lungo la linea di cucitura segnata. Lascia una piccola apertura in fondo alla zona del collo per rivoltare.",
+              "title": "Passo 2: Cucitura del bordo superiore",
+              "content": "Metti i tessuti diritto contro diritto, allinea i bordi e fissa con uno spillo in alto.\nAllinea il centro del piedino con la linea di cucitura.\nCuci 2–3 punti in avanti, poi fai il punto indietro per fissare.\nContinua a cucire lungo il bordo, ricordati di fare il punto indietro alla fine per fissare la cucitura.\nApri la cucitura e stirala in piano.",
               "tip": {
-                "type": "common_mistake",
-                "text": "Non fare l'apertura per rivoltare troppo piccola, altrimenti sarà difficile rivoltare ordinatamente le orecchie e le sezioni curve."
-              }
+                "type": "pro_tip",
+                "text": "Usare fantasie a contrasto rende la caratteristica reversibile più evidente e dà alla bandana due aspetti distinti."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Rifila e fai le tacche nelle curve",
-              "content": "Rifila i margini di cucitura e fai tacche nelle zone curve e negli angoli.",
+              "title": "Passo 3: Orlatura dei polsini",
+              "content": "Ripiega 1/4 inch (0.6 cm) a ogni apertura del polsino, stira, ripiega di nuovo 1/4 inch (0.6 cm), stira e fissa con uno spillo.\nRipeti lo stesso procedimento per l'altro lato.\nImpuntura lungo il bordo per fissarlo",
               "tip": {
-                "type": "warning",
-                "text": "Fai tacche vicino alla cucitura senza tagliare i punti, specialmente intorno alle orecchie e ai tratti curvi del viso."
-              }
+                "type": "common_mistake",
+                "text": "Ripiega ogni polsino due volte dello stesso 1/4 inch (0.6 cm) e stira prima di impunturare, così entrambi gli orli dei polsini hanno la stessa larghezza e restano piatti."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Rivolta la testa dell'animale sul diritto",
-              "content": "Rivolta la testa dell'animale sul diritto attraverso l'apertura lasciata al collo.",
-              "tip": {
-                "type": "warning",
-                "text": "Usate un attrezzo smussato, non forbici o oggetti appuntiti, per non danneggiare il tessuto."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Assembla il segnalibro",
-              "content": "Piega il pezzo di tessuto rettangolare a metà nel senso della lunghezza con il diritto contro diritto. Inserisci la testa dell'animale tra i due strati di tessuto lungo un lato corto, assicurandoti che la testa sia rivolta verso l'interno e sia centrata. Cuci intorno ai tre lati aperti rimanenti, lasciando un'apertura per rivoltare.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Controlla che la testa dell'animale sia centrata prima di cucire, altrimenti il segnalibro finito potrebbe sembrare storto."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Rivolta sul diritto",
-              "content": "Rivolta il segnalibro sul diritto attraverso l'apertura. Modella con cura tutti gli angoli e raddrizza i bordi.",
-              "tip": {
-                "type": "warning",
-                "text": "Tira delicatamente durante la rivoltatura per evitare tensioni sulla cucitura dove è attaccata la testa dell'animale."
-              }
-            },
-            {
-              "number": 7,
-              "title": "Esegui l'impuntura del segnalibro",
-              "content": "Esegui un'impuntura intorno all'intero bordo esterno del segnalibro, chiudendo contemporaneamente l'apertura per rivoltare.",
+              "title": "Passo 4: Cuci gli angoli",
+              "content": "Metti i tessuti diritto contro diritto, allineando i bordi e fissando con uno spillo.\nAllinea il centro del piedino con la linea di cucitura e cuci lungo i bordi angolati.\nRivolta la bandana sul diritto, spingi fuori delicatamente gli angoli e stira in piano con il ferro da stiro.\nImpuntura lungo il bordo per fissarlo e finire.\nE il gioco è fatto! La nostra bandana per cuccioli è pronta da indossare!",
               "tip": {
                 "type": "pro_tip",
-                "text": "Mantieni l'impuntura a una distanza uniforme dal bordo per dare al segnalibro una finitura curata e professionale."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Aggiungere i dettagli del viso",
-              "content": "Usa un pennarello indelebile per tessuto per disegnare i tratti del viso dell'animale e i dettagli decorativi. Lascia asciugare completamente l'inchiostro per finire il progetto.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Disegna leggermente i tratti del viso prima con un pennarello lavabile per garantire una posizione equilibrata prima di disegnare in modo permanente."
-              }
+                "text": "Inizia abbinando gli angoli e i punti centrali, poi aggiungi mollette lungo i bordi per evitare che gli strati si spostino."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Passo 1: Taglio - Preparazione",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Passo 2: Cuci la testa del gatto",
-              "time": "01:48:00"
+              "title": "Passo 2: Cucitura del bordo superiore",
+              "time": "00:17:00"
             },
             {
-              "title": "Passo 3: Rifila e fai le tacche",
-              "time": "04:02:00"
+              "title": "Passo 3: Orlatura dei polsini",
+              "time": "02:00:00"
             },
             {
-              "title": "Passo 4: Rivolta sul diritto",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Passo 5: Cuci il corpo e la testa",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Passo 6: Rivoltare sul diritto",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Passo 7: Impuntura il segnalibro",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Passo 8: Disegna il viso del gatto",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Circa 6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Tessuto principale",
-              "description": "Cotone, cotone da quilting, lino, tela leggera o tessuto di recupero"
-            },
-            {
-              "title": "Materiali necessari",
-              "description": "Cotone, cotone da quilting, lino, tela leggera o tessuto di recupero\nDue pezzi di tessuto da 7.9\" x 6.3\" (20.1 x 16 cm)\nCordoncino per la chiusura\nFilo"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Cucitura diritta, cuciture francesi, impuntura, realizzazione della coulisse, inserimento del cordoncino"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Taglio e preparazione del tessuto",
-              "content": "Taglia due pezzi di tessuto da 7.9\" x 6.3\" (20.1 x 16 cm). Traccia una linea guida a 1.5 pollici (3.8 cm) sotto il bordo superiore. Segna 3/8 di pollice (1 cm) da entrambi i bordi laterali nella zona dell'apertura superiore. Piega i bordi laterali e superiori sul rovescio e fissali con le mollette.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Stira i bordi piegati prima di cucire per ottenere coulisse regolari e cuciture laterali più pulite."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Realizza le coulisse",
-              "content": "Cuci lungo i bordi ripiegati per fissare le pieghe laterali e le coulisse superiori.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Non chiudere con la cucitura le aperture laterali delle coulisse, altrimenti non potrai infilarvi il cordoncino."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Cuci il sacchetto con cuciture francesi",
-              "content": "Metti i due pezzi di tessuto rovescio contro rovescio e fissali con le mollette. Cuci i due lati e il fondo. Rifila i margini di cucitura. Rivolta il sacchetto sul rovescio e cuci di nuovo i lati e il fondo, racchiudendo i bordi a vivo nella cucitura.",
-              "tip": {
-                "type": "warning",
-                "text": "Rifila con cura il margine della prima cucitura prima di eseguire la seconda, altrimenti i bordi a vivo potrebbero restare visibili all'interno del sacchetto."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Inserire i cordoncini",
-              "content": "Rivolta il sacchetto sul diritto. Taglia due cordoncini più lunghi di qualche pollice rispetto all'apertura. Infila il primo attraverso entrambe le coulisse in una direzione e il secondo dalla direzione opposta. Annoda saldamente le estremità di ciascun cordoncino per creare la chiusura e completare il progetto.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Fissa una spilla da balia all'estremità di ciascun cordoncino per infilarlo nella coulisse più facilmente e in fretta."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Passo 1: Taglio - Preparazione",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Passo 2: Cuci le coulisse",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Passo 3: Unisci i pezzi",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Passo 4: Inserisci i cordoncini",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Tessuto principale",
-              "description": "Tessuto o tessuto di recupero"
-            },
-            {
-              "title": "Materiali necessari",
-              "description": "Tessuto o tessuto di recupero\nLarghezza 59\" (149.9 cm): 18\" (45.7 cm)\nLarghezza 45\" (114.3 cm): 18\" (45.7 cm)\nCorpo del cuscino per il collo: 2 pezzi (secondo il cartamodello)\nTutti i pezzi includono un margine di cucitura di 0.4\" (1 cm).\nImbottitura in fibra di poliestere\nFilo da cucito abbinato\nSpilli o mollette per cucito\nPennarello per tessuto o gesso da sarto\nForbici o taglierina rotante\nStrumento per rivoltare o bacchetta\nAgo per cucire a mano\nFerro da stiro e asse da stiro"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Taglio del cartamodello, Segnatura del margine di cucitura, Cucitura di curve, Taglio delle tacche nelle curve, Rivoltamento, Imbottitura, Punto scaletta, Stiratura"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Taglio e preparazione del tessuto",
-              "content": "Prepara il cartamodello del cuscino per il collo. Traccia il cartamodello sul tessuto e aggiungi un margine di cucitura di 0.4\" (1 cm) intorno a tutta la forma. Taglia il tessuto lungo la linea di taglio esterna per creare due pezzi per il corpo del cuscino.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Trasferisci eventuali segni di centro o di allineamento dal cartamodello prima di tagliare, per facilitare l'abbinamento dei bordi curvi durante la cucitura."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "Cuci il corpo del cuscino",
-              "content": "Metti i due pezzi del corpo del cuscino diritto contro diritto. Cuci lungo tutto il bordo, lasciando un'apertura di 2\" (5.1 cm) per rivoltare il cuscino sul diritto.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Ricordati di lasciare non cucita l'apertura per rivoltare e di fare il punto indietro a entrambe le estremità, così la cucitura resta salda durante il rivoltamento."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Rifila e fai le tacche nelle curve",
-              "content": "Elimina il margine di cucitura in eccesso e fai le tacche nei bordi curvi dove serve.",
-              "tip": {
-                "type": "warning",
-                "text": "Fai le tacche vicino alle cuciture curve senza tagliare i punti, altrimenti la cucitura potrebbe aprirsi quando il cuscino viene rivoltato."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Rivolta sul diritto",
-              "content": "Rivolta il cuscino sul diritto attraverso l'apertura.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Usa uno strumento smussato per rivoltare per spingere fuori delicatamente le sezioni curve senza danneggiare il tessuto."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Imbottisci il cuscino",
-              "content": "Riempi il cuscino con imbottitura in fibra di poliestere attraverso l'apertura. Distribuisci l'imbottitura in modo uniforme in tutto il cuscino finché non raggiunge la consistenza desiderata.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Aggiungi l'imbottitura in fibra gradualmente, invece che tutta in una volta, per evitare grumi e ottenere una forma uniforme e confortevole."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Chiudi l'apertura",
-              "content": "Usa un punto scaletta per chiudere l'apertura. Annoda bene il filo per completare il cuscino per il collo.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Mantieni i punti scaletta piccoli e ben distanziati, così l'apertura diventa quasi invisibile dopo aver tirato il filo."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Passo 1: Taglio - Preparazione",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Passo 2: Cuci il cuscino",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Passo 3: Rifila - Fai le tacche",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Passo 4: Rivolta sul diritto",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Passo 5: Imbottisci",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Passo 6: Punto scaletta",
-              "time": "02:28:00"
+              "title": "Passo 4: Cuci gli angoli",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Passo 7: Cuci l'apertura per chiuderla",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Tessuto o tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Tessuto o tessuto di recupero\nLarghezza 59\" (149.9 cm): 18\" (45.7 cm)\nLarghezza 45\" (114.3 cm): 18\" (45.7 cm)\nCorpo del cuscino per il collo: 2 pezzi (secondo il cartamodello)\nTutti i pezzi includono un margine di cucitura di 0.4\" (1 cm).\nImbottitura in fibra di poliestere\nFilo da cucito abbinato\nSpilli o mollette per cucito\nPennarello per tessuto o gesso da sarto\nForbici o taglierina rotante\nStrumento per rivoltare o bacchetta\nAgo per cucire a mano\nFerro da stiro e asse da stiro"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Taglio del cartamodello, Segnatura del margine di cucitura, Cucitura di curve, Taglio delle tacche nelle curve, Rivoltamento, Imbottitura, Punto scaletta, Stiratura"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Prepara il cartamodello del cuscino per il collo. Traccia il cartamodello sul tessuto e aggiungi un margine di cucitura di 0.4\" (1 cm) intorno a tutta la forma. Taglia il tessuto lungo la linea di taglio esterna per creare due pezzi per il corpo del cuscino.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Trasferisci eventuali segni di centro o di allineamento dal cartamodello prima di tagliare, per facilitare l'abbinamento dei bordi curvi durante la cucitura."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "Cuci il corpo del cuscino",
+              "content": "Metti i due pezzi del corpo del cuscino diritto contro diritto. Cuci lungo tutto il bordo, lasciando un'apertura di 2\" (5.1 cm) per rivoltare il cuscino sul diritto.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Ricordati di lasciare non cucita l'apertura per rivoltare e di fare il punto indietro a entrambe le estremità, così la cucitura resta salda durante il rivoltamento."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Rifila e fai le tacche nelle curve",
+              "content": "Elimina il margine di cucitura in eccesso e fai le tacche nei bordi curvi dove serve.",
+              "tip": {
+                "type": "warning",
+                "text": "Fai le tacche vicino alle cuciture curve senza tagliare i punti, altrimenti la cucitura potrebbe aprirsi quando il cuscino viene rivoltato."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Rivolta sul diritto",
+              "content": "Rivolta il cuscino sul diritto attraverso l'apertura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa uno strumento smussato per rivoltare per spingere fuori delicatamente le sezioni curve senza danneggiare il tessuto."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Imbottisci il cuscino",
+              "content": "Riempi il cuscino con imbottitura in fibra di poliestere attraverso l'apertura. Distribuisci l'imbottitura in modo uniforme in tutto il cuscino finché non raggiunge la consistenza desiderata.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Aggiungi l'imbottitura in fibra gradualmente, invece che tutta in una volta, per evitare grumi e ottenere una forma uniforme e confortevole."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Chiudi l'apertura",
+              "content": "Usa un punto scaletta per chiudere l'apertura. Annoda bene il filo per completare il cuscino per il collo.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Mantieni i punti scaletta piccoli e ben distanziati, così l'apertura diventa quasi invisibile dopo aver tirato il filo."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Passo 2: Cuci il cuscino",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Passo 3: Rifila - Fai le tacche",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Passo 4: Rivolta sul diritto",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Passo 5: Imbottisci",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Passo 6: Punto scaletta",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Circa 3.5\" x 3.9\" (8.9 x 9.9 cm) (personalizzabile)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tessuto principale",
+              "description": "Cotone, cotone da quilting, tela canvas, lino o tessuto di recupero"
+            },
+            {
+              "title": "Materiali necessari",
+              "description": "Cotone, cotone da quilting, tela canvas, lino o tessuto di recupero\nDue pezzi di tessuto esterno da 7.87 inches x 3.54 inches (20 x 9 cm)\nDue pezzi di tessuto per fodera da 7.87 inches x 3.54 inches (20 x 9 cm)\nCerniera\nFilo\nMollette per cucito o spilli"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Installazione della cerniera, Cucitura a punto dritto, Impuntura, Costruzione della borsa, Rivoltamento"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Taglio e preparazione del tessuto",
+              "content": "Taglia quattro pezzi di tessuto da 7.87 inches x 3.54 inches (20 x 9 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Sovrapponi gli strati di tessuto e tagliali insieme per assicurarti che tutti i pezzi del borsellino abbiano esattamente la stessa misura."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "Attacca la cerniera",
+              "content": "Metti un lato della cerniera tra i diritti di due strati di tessuto, allineandola nel senso della lunghezza. Cuci lungo il bordo della cerniera per fissare gli strati. Ripeti con l'altro lato della cerniera e gli altri due pezzi di tessuto. Una volta cucite, le due sezioni di tessuto devono essere simmetriche ai due lati della cerniera.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Assicurati che entrambi i lati della cerniera siano allineati in modo uniforme prima di cucire, altrimenti il borsellino potrebbe risultare attorcigliato o irregolare una volta finito."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Impuntura lungo la cerniera",
+              "content": "Rivolta il tessuto sul diritto. Impuntura lungo entrambi i lati della cerniera per mantenere il tessuto piatto ed evitare che si impigli nei denti della cerniera.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Stira il tessuto lontano dalla cerniera prima di impunturare, per una finitura più pulita e professionale."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "Cuci il corpo del borsellino",
+              "content": "Apri i pezzi di tessuto e mettili diritto contro diritto. Assicurati che la cerniera sia parzialmente aperta prima di cucire. Cuci lungo i bordi esterni del borsellino, lasciando un'apertura di circa 1.97 inches (5 cm) per rivoltare.",
+              "tip": {
+                "type": "warning",
+                "text": "Apri sempre la cerniera prima di cucire il borsellino per chiuderlo, altrimenti potrebbe essere impossibile rivoltare il borsellino sul diritto."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Rivolta sul diritto",
+              "content": "Rivolta il borsellino sul diritto attraverso l'apertura. Modella con cura tutti gli angoli e i bordi, assicurandoti che gli angoli siano completamente rivoltati.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Spingere fuori gli angoli con troppa forza può allungare o danneggiare il tessuto, soprattutto con i materiali leggeri."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Chiudi l'apertura",
+              "content": "Ripiega verso l'interno i margini di cucitura dell'apertura e cuci un punto dritto vicino al bordo per chiudere l'apertura. Il progetto è completo.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Stira l'apertura in piano prima di cucire, per aiutare la chiusura a fondersi ordinatamente con la cucitura del borsellino."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Passo 1: Taglio - Preparazione",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Passo 2: Cuci la cerniera ai tessuti",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Passo 3: Impuntura",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Passo 4: Cuci insieme il borsellino",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Passo 5: Rivolta sul diritto",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Passo 6: Cuci la fodera per chiuderla",
+              "time": "07:09:00"
             }
           ]
         }

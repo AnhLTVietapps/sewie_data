@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "In allen Größen erhältlich",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Oberstoff",
-              "description": "Gewebte Baumwolle, Patchworkbaumwolle, Filz oder Upcycling-Stoff"
+              "description": "Zwei aufeinander abgestimmte Baumwollstoffe ergeben ein vollständig wendbares Hundehalstuch. Wähle Patchworkstoff oder einen anderen leichten Webstoff, der bequem, pflegeleicht und formstabil ist."
             },
             {
-              "title": "Benötigtes Material",
-              "description": "Gewebte Baumwolle, Patchworkbaumwolle, Filz oder Upcycling-Stoff\nEin rechteckiges Stoffteil von 8.6\" x 4.3\" (21.8 x 10.9 cm)\nWeißer Stoff für den Tierkopf\nNähgarn\nMarkierstift oder auswaschbarer Stoffstift\nPermanenter Textilmarker für die Gesichtsdetails\nStecknadeln oder Stoffklammern"
+              "title": "Schnittmuster & Größe",
+              "description": "Das Halstuch-Schnittmuster gibt es in mehreren Größen für verschiedene Hunde. Wähle die Größe nach dem Halsumfang deines Hundes und dem gewünschten Sitz, drucke dann das passende Schnittteil aus und bereite es vor dem Zuschneiden vor."
+            },
+            {
+              "title": "Wendbares Design",
+              "description": "Das Halstuch besteht aus zwei Stofflagen, sodass jede Seite außen getragen werden kann. Wähle Kontrastfarben, abgestimmte Drucke oder zwei verschiedene Muster, um zwei Looks in einem Accessoire zu erhalten."
+            },
+            {
+              "title": "Werkzeuge & Kurzwaren",
+              "description": "Passendes Nähgarn, Stoffschere oder Rollschneider und Schneidematte, Lineal oder Maßband, Stoffklammern oder Stecknadeln, Markierstift oder Kreide, Bügeleisen und Bügelbrett und eine Nähmaschine."
             },
             {
               "title": "Techniques Required",
-              "description": "Schablonen übertragen, Geradstich, Wenden, Rundungen einschneiden, Absteppen, Applikation zusammennähen, Stoff markieren"
+              "description": "Stoff nach Schnittmuster zuschneiden, gerade und runde Nähte nähen, zwei Stofflagen rechts auf rechts verbinden, eine Wendeöffnung lassen, Nahtzugaben an Rundungen einschneiden, wenden, bügeln, eine Öffnung schließen und absteppen."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Stoff zuschneiden und vorbereiten",
-              "content": "Bereiten Sie ein Stoffteil von 8.6\" x 4.3\" (21.8 x 10.9 cm) vor. Bereiten Sie eine Schablone Ihres Lieblingstiers vor und übertragen Sie sie auf ein gefaltetes Stück weißen Stoff. Geben Sie rund um die Schablone 0.4 Zoll Nahtzugabe hinzu und schneiden Sie entlang der äußeren Schnittlinie zu.",
+              "title": "Schritt 1: Zuschneiden - Vorbereiten",
+              "content": "Du brauchst Oberstoff, eine Schere, Stecknadeln oder Klammern, einen Markierstift und Nähgarn.\nSchneide 2 Hauptteile nach den gezeigten Maßen zu",
               "tip": {
                 "type": "pro_tip",
-                "text": "Halten Sie den Stoff beim Übertragen und Zuschneiden gleichmäßig gefaltet, damit beide Seiten des Tierkopfes genau symmetrisch bleiben."
-              }
+                "text": "Miss den Hals deines Hundes locker und lass genug Spielraum, damit das fertige Halstuch bequem sitzt und nicht eng anliegt."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "Den Tierkopf nähen",
-              "content": "Legen Sie die Tierkopfteile rechts auf rechts aufeinander und nähen Sie entlang der markierten Nahtlinie. Lassen Sie unten am Hals eine kleine Wendeöffnung frei.",
+              "title": "Schritt 2: Die Oberkante nähen",
+              "content": "Lege die Stoffe rechts auf rechts, richte die Kanten aus und stecke sie oben fest.\nRichte die Mitte des Nähfußes an der Nahtlinie aus.\nNähe 2–3 Stiche vorwärts und verriegle dann.\nNähe weiter entlang der Kante und denk daran, am Ende zu verriegeln, um die Naht zu sichern.\nBügle die Naht auseinander.",
               "tip": {
-                "type": "common_mistake",
-                "text": "Machen Sie die Wendeöffnung nicht zu klein, sonst lassen sich Ohren und gerundete Bereiche nur schwer sauber wenden."
-              }
+                "type": "pro_tip",
+                "text": "Mit kontrastierenden Drucken fällt die Wendefunktion stärker auf und das Halstuch bekommt zwei unterschiedliche Looks."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Zurückschneiden und Rundungen einschneiden",
-              "content": "Schneiden Sie die Nahtzugaben zurück und schneiden Sie Rundungen und Ecken ein.",
+              "title": "Schritt 3: Die Bündchen säumen",
+              "content": "Schlage an jeder Bündchenöffnung 1/4 Zoll (0.6 cm) um, bügle, schlage erneut 1/4 Zoll (0.6 cm) um, bügle und stecke fest.\nWiederhole das auf der anderen Seite.\nSteppe entlang der Kante ab, um alles zu fixieren",
               "tip": {
-                "type": "warning",
-                "text": "Schneiden Sie nah an der Naht ein, ohne die Stiche zu durchtrennen, besonders an den Ohren und gerundeten Gesichtspartien."
-              }
+                "type": "common_mistake",
+                "text": "Schlage jedes Bündchen zweimal um dieselben 1/4 Zoll (0.6 cm) um und bügle es vor dem Absteppen, damit beide Säume gleich breit sind und flach liegen."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Den Tierkopf wenden",
-              "content": "Wenden Sie den Tierkopf durch die Öffnung am Hals.",
-              "tip": {
-                "type": "warning",
-                "text": "Verwende ein stumpfes Wendewerkzeug statt Schere oder scharfer Gegenstände, um den Stoff nicht zu beschädigen."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Das Lesezeichen zusammennähen",
-              "content": "Falten Sie das rechteckige Stoffteil der Länge nach rechts auf rechts. Schieben Sie den Tierkopf an einer kurzen Kante mittig zwischen die zwei Stofflagen, sodass der Kopf nach innen zeigt. Nähen Sie die übrigen drei offenen Seiten zu und lassen Sie eine Wendeöffnung frei.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Prüfen Sie vor dem Nähen, ob der Tierkopf mittig sitzt, sonst kann das fertige Lesezeichen schief aussehen."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Wenden",
-              "content": "Wenden Sie das Lesezeichen durch die Öffnung. Formen Sie alle Ecken sorgfältig aus und richten Sie die Kanten gerade.",
-              "tip": {
-                "type": "warning",
-                "text": "Ziehen Sie beim Wenden behutsam, damit die Naht, an der der Tierkopf befestigt ist, nicht belastet wird."
-              }
-            },
-            {
-              "number": 7,
-              "title": "Das Lesezeichen absteppen",
-              "content": "Steppen Sie rund um die gesamte Außenkante des Lesezeichens ab und schließen Sie dabei gleichzeitig die Wendeöffnung.",
+              "title": "Schritt 4: Die Schrägen nähen",
+              "content": "Lege die Stoffe rechts auf rechts, richte die Kanten aus und stecke sie fest.\nRichte die Mitte des Nähfußes an der Nahtlinie aus und nähe entlang der schrägen Kanten.\nWende das Halstuch, drücke die Ecken vorsichtig heraus und bügle es flach.\nSteppe entlang der Kante ab, um es zu fixieren und fertigzustellen.\nUnd das war's! Unser Hundehalstuch ist bereit zum Tragen!",
               "tip": {
                 "type": "pro_tip",
-                "text": "Halten Sie beim Absteppen einen gleichmäßigen Abstand zur Kante, damit das Lesezeichen gepflegt und professionell aussieht."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Gesichtsdetails hinzufügen",
-              "content": "Zeichnen Sie das Gesicht und die Zierdetails des Tieres mit einem permanenten Textilmarker auf. Lassen Sie die Farbe vollständig trocknen, um das Projekt fertigzustellen.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Skizzieren Sie das Gesicht zuerst leicht mit einem auswaschbaren Stift, damit es ausgewogen sitzt, bevor Sie dauerhaft zeichnen."
-              }
+                "text": "Lege zuerst die Ecken und Mittelpunkte aufeinander und setze dann Klammern entlang der Kanten, damit die Lagen nicht verrutschen."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Schritt 1: Zuschneiden - Vorbereiten",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Schritt 2: Den Katzenkopf nähen",
-              "time": "01:48:00"
+              "title": "Schritt 2: Die Oberkante nähen",
+              "time": "00:17:00"
             },
             {
-              "title": "Schritt 3: Zurückschneiden - Einschneiden",
-              "time": "04:02:00"
+              "title": "Schritt 3: Die Bündchen säumen",
+              "time": "02:00:00"
             },
             {
-              "title": "Schritt 4: Wenden",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Schritt 5: Körper und Kopf nähen",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Schritt 6: Wenden",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Schritt 7: Das Lesezeichen absteppen",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Schritt 8: Das Katzengesicht zeichnen",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Ca. 6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Oberstoff",
-              "description": "Baumwolle, Patchworkbaumwolle, Leinen, leichter Canvas oder Upcycling-Stoff"
-            },
-            {
-              "title": "Benötigtes Material",
-              "description": "Baumwolle, Patchworkbaumwolle, Leinen, leichter Canvas oder Upcycling-Stoff\nZwei Stoffteile von 7.9\" x 6.3\" (20.1 x 16 cm)\nKordel für den Zugbeutel\nNähgarn"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Geradstich, Französische Naht, Absteppen, Tunnelzug nähen, Kordel einziehen"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Stoff zuschneiden und vorbereiten",
-              "content": "Schneiden Sie zwei Stoffteile von 7.9\" x 6.3\" (20.1 x 16 cm) zu. Zeichnen Sie eine Hilfslinie 1.5 Zoll (3.8 cm) unterhalb der Oberkante. Markieren Sie im Bereich der oberen Öffnung 3/8 Zoll (1 cm) von beiden Seitenkanten. Schlagen Sie die Seiten- und Oberkanten zur linken Stoffseite um und fixieren Sie sie mit Stoffklammern.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Bügeln Sie die umgeschlagenen Kanten vor dem Nähen, um scharfe, gleichmäßige Tunnelzüge und sauberere Seitennähte zu erhalten."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Die Tunnelzüge nähen",
-              "content": "Nähen Sie entlang der umgeschlagenen Kanten, um die seitlichen Umschläge und die oberen Tunnelzüge zu fixieren.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Nähen Sie den Tunnelzug an den seitlichen Öffnungen nicht zu, sonst lässt sich die Kordel später nicht durchziehen."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Den Beutel mit Französischen Nähten nähen",
-              "content": "Legen Sie die zwei Stoffteile links auf links aufeinander und fixieren Sie sie mit Stoffklammern. Nähen Sie beide Seiten und die Unterkante entlang. Schneiden Sie die Nahtzugaben zurück. Drehen Sie den Beutel auf links und nähen Sie die Seiten und die Unterkante erneut, um die offenen Schnittkanten in der Naht einzuschließen.",
-              "tip": {
-                "type": "warning",
-                "text": "Schneiden Sie die erste Nahtzugabe sorgfältig zurück, bevor Sie die zweite Naht nähen, sonst können die offenen Schnittkanten im fertigen Beutel sichtbar bleiben."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Die Kordeln einziehen",
-              "content": "Wenden Sie den Beutel. Schneiden Sie zwei Kordeln zu, die einige Zoll länger als die Beutelöffnung sind. Ziehen Sie eine Kordel in einer Richtung durch beide Tunnelzüge. Ziehen Sie die zweite Kordel aus der entgegengesetzten Richtung durch die Tunnelzüge. Verknoten Sie die Enden jeder Kordel fest, sodass der Zugverschluss entsteht, und stellen Sie das Projekt fertig.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Befestigen Sie eine Sicherheitsnadel am Ende jeder Kordel, damit sie sich schneller und leichter durch den Tunnelzug ziehen lässt."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Schritt 1: Zuschneiden - Vorbereiten",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Schritt 2: Die Tunnelzüge nähen",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Schritt 3: Zusammennähen",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Schritt 4: Die Kordel einziehen",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Oberstoff",
-              "description": "Webstoff oder recycelter Stoff"
-            },
-            {
-              "title": "Benötigtes Material",
-              "description": "Webstoff oder recycelter Stoff\nBreite 59\" (149.9 cm): 18\" (45.7 cm)\nBreite 45\" (114.3 cm): 18\" (45.7 cm)\nNackenkissen: 2 Teile (laut Schablone)\nAlle Teile enthalten 0.4\" (1 cm) Nahtzugabe.\nPolyester-Füllwatte\nPassendes Nähgarn\nStecknadeln oder Stoffklammern\nMarkierstift oder Schneiderkreide\nSchere oder Rollschneider\nWendehilfe oder Essstäbchen\nHandnähnadel\nBügeleisen und Bügelbrett"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Schnittmuster zuschneiden, Nahtzugabe markieren, Rundungen nähen, Rundungen einschneiden, Wenden, Ausstopfen, Matratzenstich, Bügeln"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Stoff zuschneiden und vorbereiten",
-              "content": "Bereite das Schnittmuster für das Nackenkissen vor. Übertrage das Schnittmuster auf den Stoff und gib rundherum 0.4\" (1 cm) Nahtzugabe hinzu. Schneide den Stoff entlang der äußeren Schnittlinie zu, sodass zwei Kissenteile entstehen.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Übertrage vor dem Zuschneiden alle Mittel- und Passzeichen vom Schnittmuster, damit sich die runden Kanten beim Nähen leichter aufeinanderlegen lassen."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "Das Kissen nähen",
-              "content": "Lege die beiden Kissenteile rechts auf rechts. Nähe rundherum und lass eine Öffnung von 2\" (5.1 cm) zum Wenden des Kissens frei.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Denk daran, die Wendeöffnung offen zu lassen und an beiden Enden zu verriegeln, damit die Naht beim Wenden hält."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Zurückschneiden und Rundungen einschneiden",
-              "content": "Schneide überschüssige Nahtzugabe zurück und schneide die Rundungen bei Bedarf ein.",
-              "tip": {
-                "type": "warning",
-                "text": "Schneide dicht an den runden Nähten ein, ohne die Stiche zu durchtrennen, sonst kann die Naht beim Wenden des Kissens aufreißen."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Wenden",
-              "content": "Wende das Kissen durch die Öffnung.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Drücke die Rundungen mit einer stumpfen Wendehilfe vorsichtig heraus, ohne den Stoff zu beschädigen."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Das Kissen ausstopfen",
-              "content": "Fülle das Kissen durch die Öffnung mit Polyester-Füllwatte. Verteile die Füllung gleichmäßig im Kissen, bis die gewünschte Festigkeit erreicht ist.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Gib die Füllwatte nach und nach statt auf einmal hinein, um Klumpen zu vermeiden und eine gleichmäßige, bequeme Form zu erhalten."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Die Öffnung schließen",
-              "content": "Schließe die Öffnung mit dem Matratzenstich. Vernähe den Faden sicher, um das Nackenkissen fertigzustellen.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Halte die Matratzenstiche klein und gleichmäßig, damit die Öffnung nach dem Festziehen des Fadens fast unsichtbar ist."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Schritt 1: Zuschneiden - Vorbereiten",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Schritt 2: Das Kissen nähen",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Schritt 3: Zurückschneiden - Einschneiden",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Schritt 4: Wenden",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Schritt 5: Ausstopfen",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Schritt 6: Matratzenstich",
-              "time": "02:28:00"
+              "title": "Schritt 4: Die Schrägen nähen",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Schritt 7: Die Öffnung zunähen",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Oberstoff",
+              "description": "Webstoff oder recycelter Stoff"
+            },
+            {
+              "title": "Benötigtes Material",
+              "description": "Webstoff oder recycelter Stoff\nBreite 59\" (149.9 cm): 18\" (45.7 cm)\nBreite 45\" (114.3 cm): 18\" (45.7 cm)\nNackenkissen: 2 Teile (laut Schablone)\nAlle Teile enthalten 0.4\" (1 cm) Nahtzugabe.\nPolyester-Füllwatte\nPassendes Nähgarn\nStecknadeln oder Stoffklammern\nMarkierstift oder Schneiderkreide\nSchere oder Rollschneider\nWendehilfe oder Essstäbchen\nHandnähnadel\nBügeleisen und Bügelbrett"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Schnittmuster zuschneiden, Nahtzugabe markieren, Rundungen nähen, Rundungen einschneiden, Wenden, Ausstopfen, Matratzenstich, Bügeln"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Stoff zuschneiden und vorbereiten",
+              "content": "Bereite das Schnittmuster für das Nackenkissen vor. Übertrage das Schnittmuster auf den Stoff und gib rundherum 0.4\" (1 cm) Nahtzugabe hinzu. Schneide den Stoff entlang der äußeren Schnittlinie zu, sodass zwei Kissenteile entstehen.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Übertrage vor dem Zuschneiden alle Mittel- und Passzeichen vom Schnittmuster, damit sich die runden Kanten beim Nähen leichter aufeinanderlegen lassen."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "Das Kissen nähen",
+              "content": "Lege die beiden Kissenteile rechts auf rechts. Nähe rundherum und lass eine Öffnung von 2\" (5.1 cm) zum Wenden des Kissens frei.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Denk daran, die Wendeöffnung offen zu lassen und an beiden Enden zu verriegeln, damit die Naht beim Wenden hält."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Zurückschneiden und Rundungen einschneiden",
+              "content": "Schneide überschüssige Nahtzugabe zurück und schneide die Rundungen bei Bedarf ein.",
+              "tip": {
+                "type": "warning",
+                "text": "Schneide dicht an den runden Nähten ein, ohne die Stiche zu durchtrennen, sonst kann die Naht beim Wenden des Kissens aufreißen."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Wenden",
+              "content": "Wende das Kissen durch die Öffnung.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Drücke die Rundungen mit einer stumpfen Wendehilfe vorsichtig heraus, ohne den Stoff zu beschädigen."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Das Kissen ausstopfen",
+              "content": "Fülle das Kissen durch die Öffnung mit Polyester-Füllwatte. Verteile die Füllung gleichmäßig im Kissen, bis die gewünschte Festigkeit erreicht ist.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Gib die Füllwatte nach und nach statt auf einmal hinein, um Klumpen zu vermeiden und eine gleichmäßige, bequeme Form zu erhalten."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Die Öffnung schließen",
+              "content": "Schließe die Öffnung mit dem Matratzenstich. Vernähe den Faden sicher, um das Nackenkissen fertigzustellen.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Halte die Matratzenstiche klein und gleichmäßig, damit die Öffnung nach dem Festziehen des Fadens fast unsichtbar ist."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Schritt 1: Zuschneiden - Vorbereiten",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Schritt 2: Das Kissen nähen",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Schritt 3: Zurückschneiden - Einschneiden",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Schritt 4: Wenden",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Schritt 5: Ausstopfen",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Schritt 6: Matratzenstich",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Ca. 3.5\" x 3.9\" (8.9 x 9.9 cm) (anpassbar)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Oberstoff",
+              "description": "Baumwolle, Patchworkstoff, Canvas, Leinen oder recycelter Stoff"
+            },
+            {
+              "title": "Benötigtes Material",
+              "description": "Baumwolle, Patchworkstoff, Canvas, Leinen oder recycelter Stoff\nZwei Oberstoffteile von 7.87 Zoll x 3.54 Zoll (20 x 9 cm)\nZwei Futterteile von 7.87 Zoll x 3.54 Zoll (20 x 9 cm)\nReißverschluss\nNähgarn\nStoffklammern oder Stecknadeln"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Reißverschluss einnähen, Geradstich, Absteppen, Taschenkonstruktion, Wenden"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Stoff zuschneiden und vorbereiten",
+              "content": "Schneide vier Stoffteile von 7.87 Zoll x 3.54 Zoll (20 x 9 cm) zu.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Lege die Stofflagen übereinander und schneide sie gemeinsam zu, damit alle Teile des Täschchens genau gleich groß sind."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "Den Reißverschluss annähen",
+              "content": "Lege eine Seite des Reißverschlusses der Länge nach zwischen die rechten Stoffseiten von zwei Stofflagen. Nähe entlang der Reißverschlusskante, um die Lagen zu fixieren. Wiederhole das mit der anderen Seite des Reißverschlusses und den beiden übrigen Stoffteilen. Danach sollten die beiden Stoffabschnitte symmetrisch auf beiden Seiten des Reißverschlusses liegen.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Achte darauf, dass beide Reißverschlussseiten vor dem Nähen gleichmäßig ausgerichtet sind, sonst kann das fertige Täschchen verdreht oder schief werden."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Entlang des Reißverschlusses absteppen",
+              "content": "Wende den Stoff auf die rechte Stoffseite. Steppe beide Seiten des Reißverschlusses ab, damit der Stoff flach liegt und sich nicht in den Zähnen verfängt.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Bügle den Stoff vor dem Absteppen vom Reißverschluss weg, um ein saubereres und professionelleres Ergebnis zu erzielen."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "Den Taschenkörper nähen",
+              "content": "Klappe die Stoffteile auf und lege sie rechts auf rechts. Öffne den Reißverschluss vor dem Nähen ein Stück. Nähe rund um die Außenkanten des Täschchens und lass eine Wendeöffnung von ca. 1.97 Zoll (5 cm) frei.",
+              "tip": {
+                "type": "warning",
+                "text": "Öffne den Reißverschluss immer, bevor du das Täschchen zunähst, sonst lässt es sich eventuell nicht mehr wenden."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Wenden",
+              "content": "Wende das Täschchen durch die Öffnung. Forme alle Ecken und Kanten sorgfältig aus und achte darauf, dass die Ecken vollständig ausgeformt sind.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Wenn du die Ecken zu kräftig herausdrückst, kann der Stoff ausleiern oder beschädigt werden, besonders bei leichten Materialien."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Die Öffnung schließen",
+              "content": "Schlage die Nahtzugaben der Öffnung nach innen und schließe sie mit einem knappkantigen Geradstich. Fertig ist das Projekt.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Bügle die Öffnung vor dem Nähen flach, damit sich der Verschluss sauber in die Naht des Täschchens einfügt."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Schritt 1: Zuschneiden - Vorbereiten",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Schritt 2: Reißverschluss an die Stoffe nähen",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Schritt 3: Absteppen",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Schritt 4: Das Täschchen zusammennähen",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Schritt 5: Wenden",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Schritt 6: Das Futter zunähen",
+              "time": "07:09:00"
             }
           ]
         }

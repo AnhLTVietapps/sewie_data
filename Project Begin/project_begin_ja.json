@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "全サイズに対応",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "表地",
-              "description": "織りコットン、キルティングコットン、フェルト、またはアップサイクル布"
+              "description": "色柄の合う綿生地を2枚使い、両面使える犬用バンダナを作ります。犬が快適に着けられ、洗いやすく形を保ちやすいキルティング用綿生地などの薄手の織物を選びます。"
             },
             {
-              "title": "必要な材料",
-              "description": "織りコットン、キルティングコットン、フェルト、またはアップサイクル布\n8.6\" x 4.3\" (21.8 x 10.9 cm)の長方形の布1枚\n動物の頭用の白い布\n糸\n布用マーカーまたは洗える布用ペン\n顔の細部用の油性布用マーカー\nまち針または仮止めクリップ"
+              "title": "型紙とサイズ",
+              "description": "バンダナの型紙はさまざまな犬に合う複数のサイズがあります。犬の首回りと好みの着用感に合わせてサイズを選び、対応する型紙を印刷して準備してから裁断します。"
+            },
+            {
+              "title": "リバーシブル仕様",
+              "description": "バンダナは2枚の布を重ねて作り、どちらの面も表にして着用できます。対照的な色、調和する柄、または異なる2種類の柄を選ぶと、1枚で2通りの見た目を楽しめます。"
+            },
+            {
+              "title": "道具と副資材",
+              "description": "生地に合う糸、裁ちばさみまたはロータリーカッターとカッティングマット、定規またはメジャー、仮止めクリップまたはまち針、チャコペン、アイロンとアイロン台、ミシン。"
             },
             {
               "title": "Techniques Required",
-              "description": "型紙のトレース、直線縫い、表に返す、カーブの切り込み、トップステッチ、アップリケの組み立て、布への印付け"
+              "description": "型紙に沿った裁断、直線と曲線の縫製、布2枚を中表に縫い合わせる作業、返し口を残す作業、曲線部分の縫い代への切り込み、表に返す作業、アイロンがけ、返し口を閉じる作業、ステッチ。"
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "布を裁断して準備する",
-              "content": "8.6\" x 4.3\" (21.8 x 10.9 cm)の布を1枚用意します。好きな動物の型紙を用意し、折った白い布に写します。型紙の周囲に0.4-inchの縫い代を付け、外側の裁断線に沿って切ります。",
+              "title": "ステップ1：裁断・準備",
+              "content": "表地、はさみ、まち針またはクリップ、チャコペン、糸を用意します。\n図の寸法に従って表地を2枚裁断します。",
               "tip": {
                 "type": "pro_tip",
-                "text": "動物の頭の両側が完全に対称になるよう、トレースと裁断の間、折った布を均等に保ちます。"
-              }
+                "text": "犬の首回りをゆるめに測り、完成したバンダナがきつくならず快適に収まる余裕を持たせます。"
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "動物の頭を縫う",
-              "content": "動物の頭の布2枚を中表に合わせ、印の縫い線に沿って縫います。首の下部に返すための小さな開口部を残します。",
+              "title": "ステップ2：上端を縫う",
+              "content": "布を中表に合わせ、端をそろえて上部をまち針で留めます。\n押さえ金の中心を縫い線に合わせます。\n2–3針前に縫い、返し縫いで固定します。\n端に沿って縫い続け、最後も返し縫いをして縫い目を固定します。\n縫い目を開いて平らにアイロンをかけます。",
               "tip": {
-                "type": "common_mistake",
-                "text": "返し口を小さくしすぎると、耳やカーブした部分をきれいに表に返すのが難しくなります。"
-              }
+                "type": "pro_tip",
+                "text": "対照的な柄を使うとリバーシブルの特徴が引き立ち、バンダナの両面で異なる印象を楽しめます。"
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "カーブの縫い代を切りそろえる",
-              "content": "縫い代を切り揃え、カーブした部分と角に切り込みを入れます。",
+              "title": "ステップ3：両端の裾を始末する",
+              "content": "両端の開きで布を1/4 inch (0.6 cm)折ってアイロンをかけ、もう一度1/4 inch (0.6 cm)折ってアイロンをかけ、まち針で留めます。\n反対側も同じように折ります。\n端に沿ってステッチをかけて固定します。",
               "tip": {
-                "type": "warning",
-                "text": "縫い目を切らずに縫い目の近くまで切り込みを入れます。特に耳やカーブした顔の部分では注意します。"
-              }
+                "type": "common_mistake",
+                "text": "両端の三つ折りが同じ幅で平らになるよう、それぞれ同じ1/4 inch (0.6 cm)を2回折り、ステッチ前にアイロンで整えます。"
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "動物の頭を表に返す",
-              "content": "首の開口部から動物の頭を表に返します。",
-              "tip": {
-                "type": "warning",
-                "text": "布を傷めないよう、はさみなどの鋭い道具ではなく先の丸い返し具を使います。"
-              }
-            },
-            {
-              "number": 5,
-              "title": "ブックマークを組み立てる",
-              "content": "長方形の布を縦半分に中表に折ります。動物の頭を2枚の布の層の間、短い端の1辺に沿って挟み、頭が内側を向いて中心に来るようにします。残りの3辺の開いた側を縫い、返すための開口部を残します。",
-              "tip": {
-                "type": "common_mistake",
-                "text": "縫う前に、動物の頭が中心にあるか確認します。そうでないと、完成したブックマークが不均等に見えることがあります。"
-              }
-            },
-            {
-              "number": 6,
-              "title": "表に返す",
-              "content": "開口部からブックマークを表に返します。すべての角を丁寧に整え、端をまっすぐにします。",
-              "tip": {
-                "type": "warning",
-                "text": "動物の頭が付いている縫い目に負担をかけないよう、表に返す際は優しく引きます。"
-              }
-            },
-            {
-              "number": 7,
-              "title": "ブックマークにトップステッチをかける",
-              "content": "ブックマークの外周全体にトップステッチをかけ、同時に返し口を閉じます。",
+              "title": "ステップ4：斜めの辺を縫う",
+              "content": "布を中表に合わせ、端をそろえてまち針で留めます。\n押さえ金の中心を縫い線に合わせ、斜めの辺に沿って縫います。\nバンダナを表に返し、角を優しく押し出してアイロンで平らに整えます。\n端に沿ってステッチをかけ、仕上げます。\nこれで完成です。犬用バンダナを着けられます！",
               "tip": {
                 "type": "pro_tip",
-                "text": "磨かれたプロらしい仕上がりにするため、トップステッチを端から均等な距離に保ちます。"
-              }
-            },
-            {
-              "number": 8,
-              "title": "顔の細部を加える",
-              "content": "油性の布用マーカーで動物の顔の特徴や飾りの細部を描きます。インクが完全に乾くまで待ち、作品を完成させます。",
-              "tip": {
-                "type": "pro_tip",
-                "text": "永久的に描く前に、洗えるマーカーで顔の特徴を軽く下書きし、バランスの良い配置を確認します。"
-              }
+                "text": "まず角と中心を合わせ、布がずれないよう端に沿ってクリップを追加します。"
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "ステップ1：裁断・準備",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "ステップ2：猫の頭を縫う",
-              "time": "01:48:00"
+              "title": "ステップ2：上端を縫う",
+              "time": "00:17:00"
             },
             {
-              "title": "ステップ3：トリム・クリップ",
-              "time": "04:02:00"
+              "title": "ステップ3：両端の裾を始末する",
+              "time": "02:00:00"
             },
             {
-              "title": "ステップ4：表に返す",
-              "time": "04:26:00"
-            },
-            {
-              "title": "ステップ5：本体と頭を縫う",
-              "time": "04:35:00"
-            },
-            {
-              "title": "ステップ6：表に返す",
-              "time": "06:30:00"
-            },
-            {
-              "title": "ステップ7：ブックマークにトップステッチをかける",
-              "time": "07:08:00"
-            },
-            {
-              "title": "ステップ8：猫の顔を描く",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "約6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "表地",
-              "description": "綿生地、キルティング用綿生地、リネン、薄手の帆布、または再利用した生地"
-            },
-            {
-              "title": "必要な材料",
-              "description": "綿生地、キルティング用綿生地、リネン、薄手の帆布、または再利用した生地\n7.9\" x 6.3\" (20.1 x 16 cm)の布を2枚\n巾着ひも\n糸"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "直線縫い、袋縫い、ステッチ、巾着ひもの通し口作り、ひも通し"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "布を裁断して準備する",
-              "content": "7.9\" x 6.3\" (20.1 x 16 cm)の布を2枚裁断します。上端から1.5 inches (3.8 cm)下に補助線を引きます。上部の口の両脇で端から3/8 inch (1 cm)の位置に印を付けます。脇と上端を裏側に折り、クリップで留めます。",
-              "tip": {
-                "type": "pro_tip",
-                "text": "通し口と脇をきれいに仕上げるため、縫う前に折った端をアイロンで整えます。"
-              }
-            },
-            {
-              "number": 2,
-              "title": "巾着ひもの通し口を作る",
-              "content": "折った端に沿って縫い、脇の折り目と上部の通し口を固定します。",
-              "tip": {
-                "type": "common_mistake",
-                "text": "脇の開きで通し口を縫い閉じないでください。後でひもを通せなくなります。"
-              }
-            },
-            {
-              "number": 3,
-              "title": "袋縫いで袋を作る",
-              "content": "布2枚を外表に合わせ、クリップで留めます。両脇と底を縫い、縫い代を切りそろえます。袋を裏に返し、脇と底をもう一度縫って裁ち端を縫い目の中に包みます。",
-              "tip": {
-                "type": "warning",
-                "text": "2本目を縫う前に最初の縫い代を丁寧に切りそろえます。そうしないと完成した袋の内側に裁ち端が見える場合があります。"
-              }
-            },
-            {
-              "number": 4,
-              "title": "巾着ひもを通す",
-              "content": "袋を表に返します。袋の口より数インチ長いひもを2本切ります。1本目を両方の通し口に一方向から通し、2本目を反対方向から通します。それぞれの両端をしっかり結んで巾着を完成させます。",
-              "tip": {
-                "type": "pro_tip",
-                "text": "各ひもの端に安全ピンを付けると、通し口へ速く簡単に通せます。"
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "ステップ1：裁断・準備",
-              "time": "00:12:00"
-            },
-            {
-              "title": "ステップ2：通し口を縫う",
-              "time": "01:56:00"
-            },
-            {
-              "title": "ステップ3：縫い合わせる",
-              "time": "02:46:00"
-            },
-            {
-              "title": "ステップ4：巾着ひもを付ける",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "表地",
-              "description": "織物または再利用した生地"
-            },
-            {
-              "title": "必要な材料",
-              "description": "織物または再利用した生地\n幅59\" (149.9 cm): 18\" (45.7 cm)\n幅45\" (114.3 cm): 18\" (45.7 cm)\nネックピロー本体: 2枚（型紙に従う）\nすべてのパーツに0.4\" (1 cm)の縫い代を含みます。\nポリエステルの手芸綿\n生地に合うミシン糸\nまち針または仮止めクリップ\nチャコペンまたは仕立て用チャコ\nはさみまたはロータリーカッター\n返し具または箸\n手縫い針\nアイロンとアイロン台"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "型紙に沿った裁断、縫い代の印付け、曲線の縫製、カーブへの切り込み、表に返す作業、綿詰め、コの字とじ、アイロンがけ"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "布を裁断して準備する",
-              "content": "ネックピローの型紙を用意します。型紙を布に写し、全周に0.4\" (1 cm)の縫い代を加えます。外側の裁断線に沿って切り、ピロー本体を2枚作ります。",
-              "tip": {
-                "type": "pro_tip",
-                "text": "曲線部分を縫うときに合わせやすいよう、裁断前に型紙の中心と合わせ位置の印を写します。"
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "ピロー本体を縫う",
-              "content": "ピロー本体2枚を中表に合わせます。表に返すための2\" (5.1 cm)の返し口を残し、周囲を縫います。",
-              "tip": {
-                "type": "common_mistake",
-                "text": "返し口を縫わずに残し、返すときに縫い目がほどけないよう両端に返し縫いをします。"
-              }
-            },
-            {
-              "number": 3,
-              "title": "カーブの縫い代を切りそろえる",
-              "content": "余分な縫い代を切り落とし、必要な箇所のカーブに切り込みを入れます。",
-              "tip": {
-                "type": "warning",
-                "text": "縫い目を切らないよう、カーブの縫い目の近くまで切り込みを入れます。縫い目を切ると、表に返したときにほつれることがあります。"
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "表に返す",
-              "content": "返し口からピローを表に返します。",
-              "tip": {
-                "type": "pro_tip",
-                "text": "布を傷めないよう、先の丸い返し具でカーブ部分を優しく押し出します。"
-              }
-            },
-            {
-              "number": 5,
-              "title": "ピローに綿を詰める",
-              "content": "返し口からポリエステルの手芸綿を詰めます。好みの硬さになるまで、ピロー全体に綿を均等に広げます。",
-              "tip": {
-                "type": "common_mistake",
-                "text": "綿を一度に詰めず、少しずつ入れると、だまにならず均一で快適な形に仕上がります。"
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "返し口を閉じる",
-              "content": "返し口をコの字とじで閉じます。糸をしっかり結んでネックピローを完成させます。",
-              "tip": {
-                "type": "pro_tip",
-                "text": "糸を締めた後に返し口がほとんど見えなくなるよう、コの字とじの針目を小さく均等にします。"
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "ステップ1：裁断・準備",
-              "time": "00:16:00"
-            },
-            {
-              "title": "ステップ2：ピローを縫う",
-              "time": "00:39:00"
-            },
-            {
-              "title": "ステップ3：縫い代を切りそろえる・切り込みを入れる",
-              "time": "01:19:00"
-            },
-            {
-              "title": "ステップ4：表に返す",
-              "time": "01:49:00"
-            },
-            {
-              "title": "ステップ5：綿を詰める",
-              "time": "02:12:00"
-            },
-            {
-              "title": "ステップ6：コの字とじをする",
-              "time": "02:28:00"
+              "title": "ステップ4：斜めの辺を縫う",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "ステップ7：返し口を縫い閉じる",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "表地",
+              "description": "織物または再利用した生地"
+            },
+            {
+              "title": "必要な材料",
+              "description": "織物または再利用した生地\n幅59\" (149.9 cm): 18\" (45.7 cm)\n幅45\" (114.3 cm): 18\" (45.7 cm)\nネックピロー本体: 2枚（型紙に従う）\nすべてのパーツに0.4\" (1 cm)の縫い代を含みます。\nポリエステルの手芸綿\n生地に合うミシン糸\nまち針または仮止めクリップ\nチャコペンまたは仕立て用チャコ\nはさみまたはロータリーカッター\n返し具または箸\n手縫い針\nアイロンとアイロン台"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "型紙に沿った裁断、縫い代の印付け、曲線の縫製、カーブへの切り込み、表に返す作業、綿詰め、コの字とじ、アイロンがけ"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "布を裁断して準備する",
+              "content": "ネックピローの型紙を用意します。型紙を布に写し、全周に0.4\" (1 cm)の縫い代を加えます。外側の裁断線に沿って切り、ピロー本体を2枚作ります。",
+              "tip": {
+                "type": "pro_tip",
+                "text": "曲線部分を縫うときに合わせやすいよう、裁断前に型紙の中心と合わせ位置の印を写します。"
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "ピロー本体を縫う",
+              "content": "ピロー本体2枚を中表に合わせます。表に返すための2\" (5.1 cm)の返し口を残し、周囲を縫います。",
+              "tip": {
+                "type": "common_mistake",
+                "text": "返し口を縫わずに残し、返すときに縫い目がほどけないよう両端に返し縫いをします。"
+              }
+            },
+            {
+              "number": 3,
+              "title": "カーブの縫い代を切りそろえる",
+              "content": "余分な縫い代を切り落とし、必要な箇所のカーブに切り込みを入れます。",
+              "tip": {
+                "type": "warning",
+                "text": "縫い目を切らないよう、カーブの縫い目の近くまで切り込みを入れます。縫い目を切ると、表に返したときにほつれることがあります。"
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "表に返す",
+              "content": "返し口からピローを表に返します。",
+              "tip": {
+                "type": "pro_tip",
+                "text": "布を傷めないよう、先の丸い返し具でカーブ部分を優しく押し出します。"
+              }
+            },
+            {
+              "number": 5,
+              "title": "ピローに綿を詰める",
+              "content": "返し口からポリエステルの手芸綿を詰めます。好みの硬さになるまで、ピロー全体に綿を均等に広げます。",
+              "tip": {
+                "type": "common_mistake",
+                "text": "綿を一度に詰めず、少しずつ入れると、だまにならず均一で快適な形に仕上がります。"
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "返し口を閉じる",
+              "content": "返し口をコの字とじで閉じます。糸をしっかり結んでネックピローを完成させます。",
+              "tip": {
+                "type": "pro_tip",
+                "text": "糸を締めた後に返し口がほとんど見えなくなるよう、コの字とじの針目を小さく均等にします。"
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "ステップ1：裁断・準備",
+              "time": "00:16:00"
+            },
+            {
+              "title": "ステップ2：ピローを縫う",
+              "time": "00:39:00"
+            },
+            {
+              "title": "ステップ3：縫い代を切りそろえる・切り込みを入れる",
+              "time": "01:19:00"
+            },
+            {
+              "title": "ステップ4：表に返す",
+              "time": "01:49:00"
+            },
+            {
+              "title": "ステップ5：綿を詰める",
+              "time": "02:12:00"
+            },
+            {
+              "title": "ステップ6：コの字とじをする",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "約3.5\" x 3.9\" (8.9 x 9.9 cm)（調整可能）",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "表地",
+              "description": "綿生地、キルティング用綿生地、帆布、リネン、または再利用した生地"
+            },
+            {
+              "title": "必要な材料",
+              "description": "綿生地、キルティング用綿生地、帆布、リネン、または再利用した生地\n7.87 inches x 3.54 inches (20 x 9 cm)の表地を2枚\n7.87 inches x 3.54 inches (20 x 9 cm)の裏地を2枚\nファスナー\n糸\n仮止めクリップまたはまち針"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "ファスナー付け、直線縫い、ステッチ、バッグ作り、表に返す作業"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "布を裁断して準備する",
+              "content": "7.87 inches x 3.54 inches (20 x 9 cm)の布を4枚裁断します。",
+              "tip": {
+                "type": "pro_tip",
+                "text": "ポーチの各パーツが同じ大きさになるよう、布を重ねて一緒に裁断します。"
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "ファスナーを付ける",
+              "content": "ファスナーの片側を2枚の布の表側の間にはさみ、長辺に沿ってそろえます。ファスナーの端に沿って縫い、布を固定します。反対側のファスナーも残りの2枚の布に同様に縫い付けます。縫い終わると、ファスナーの両側に布が対称に付きます。",
+              "tip": {
+                "type": "common_mistake",
+                "text": "縫う前にファスナーの両側が均等にそろっていることを確認します。ずれていると、完成したポーチがねじれたり、ゆがんだりします。"
+              }
+            },
+            {
+              "number": 3,
+              "title": "ファスナー沿いにステッチをかける",
+              "content": "布を表に返します。布が平らに収まり、ファスナーの歯に巻き込まれないよう、ファスナーの両側にステッチをかけます。",
+              "tip": {
+                "type": "pro_tip",
+                "text": "ステッチをかける前に布をファスナーから離れる方向にアイロンで整えると、きれいに仕上がります。"
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "ポーチ本体を縫う",
+              "content": "布を開いて中表に合わせます。縫う前にファスナーを少し開けておきます。表に返すための約1.97 inches (5 cm)の開きを残し、ポーチの外周を縫います。",
+              "tip": {
+                "type": "warning",
+                "text": "ポーチを閉じて縫う前に、必ずファスナーを開けておきます。閉じたまま縫うと、ポーチを表に返せなくなることがあります。"
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "表に返す",
+              "content": "返し口からポーチを表に返します。角をしっかり出し、すべての角と端の形を丁寧に整えます。",
+              "tip": {
+                "type": "common_mistake",
+                "text": "角を強く押し出しすぎると、特に薄手の布は伸びたり傷んだりするため注意します。"
+              }
+            },
+            {
+              "number": 6,
+              "title": "返し口を閉じる",
+              "content": "返し口の縫い代を内側に折り、端の近くを直線縫いして閉じます。これで完成です。",
+              "tip": {
+                "type": "pro_tip",
+                "text": "縫う前に返し口をアイロンで平らに整えると、閉じた部分がポーチの縫い目になじみます。"
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "ステップ1：裁断・準備",
+              "time": "00:15:00"
+            },
+            {
+              "title": "ステップ2：布にファスナーを縫い付ける",
+              "time": "01:21:00"
+            },
+            {
+              "title": "ステップ3：ステッチをかける",
+              "time": "02:48:00"
+            },
+            {
+              "title": "ステップ4：ポーチを縫い合わせる",
+              "time": "04:14:00"
+            },
+            {
+              "title": "ステップ5：表に返す",
+              "time": "06:44:00"
+            },
+            {
+              "title": "ステップ6：裏地を縫い閉じる",
+              "time": "07:09:00"
             }
           ]
         }

@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "Disponible en toutes tailles",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tissu principal",
-              "description": "Coton tissé, coton patchwork, feutrine ou tissu de récupération"
+              "description": "Deux pièces de coton coordonnées servent à créer un bandana pour chien entièrement réversible. Choisissez du coton patchwork ou un autre tissu tissé léger, confortable, facile à laver et qui garde bien sa forme."
             },
             {
-              "title": "Matériel nécessaire",
-              "description": "Coton tissé, coton patchwork, feutrine ou tissu de récupération\nUne pièce de tissu rectangulaire de 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTissu blanc pour la tête de l'animal\nFil\nFeutre textile ou stylo textile effaçable\nFeutre textile permanent pour les détails du visage\nÉpingles ou pinces de couture"
+              "title": "Patron et tailles",
+              "description": "Le patron du bandana est disponible en plusieurs tailles pour s'adapter à différents chiens. Choisissez la taille selon le tour de cou de votre chien et l'ajustement souhaité, puis imprimez et préparez la pièce de patron correspondante avant de couper."
+            },
+            {
+              "title": "Modèle réversible",
+              "description": "Le bandana se compose de deux épaisseurs de tissu, et chaque côté peut être porté à l'extérieur. Choisissez des couleurs contrastées, des imprimés coordonnés ou deux motifs différents pour obtenir deux looks en un seul accessoire."
+            },
+            {
+              "title": "Outils et mercerie",
+              "description": "Fil assorti, ciseaux à tissu ou cutter rotatif et tapis de coupe, règle ou mètre ruban, pinces de couture ou épingles, feutre textile ou craie, fer et planche à repasser, et une machine à coudre."
             },
             {
               "title": "Techniques Required",
-              "description": "Traçage de gabarit, point droit, retournement, crantage des arrondis, surpiqûre, assemblage d'appliqué, marquage du tissu"
+              "description": "Coupe du tissu à partir d'un patron, couture de lignes droites et de courbes, assemblage de deux épaisseurs endroit contre endroit, ouverture pour retourner, crantage des marges de couture dans les arrondis, retournement, repassage, fermeture d'une ouverture et surpiqûre."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Couper et préparer le tissu",
-              "content": "Préparez une pièce de tissu de 8.6\" x 4.3\" (21.8 x 10.9 cm). Préparez un gabarit de votre animal préféré et tracez-le sur un morceau de tissu blanc plié. Ajoutez une marge de couture de 0.4 inch autour du gabarit et coupez le long de la ligne de coupe extérieure.",
+              "title": "Étape 1 : Couper - Préparer",
+              "content": "Il vous faut du tissu principal, des ciseaux, des épingles ou des pinces, un feutre textile et du fil.\nCoupez 2 pièces principales selon les mesures indiquées",
               "tip": {
                 "type": "pro_tip",
-                "text": "Gardez le tissu plié régulièrement pendant le traçage et la coupe pour que les deux côtés de la tête de l'animal restent parfaitement symétriques."
-              }
+                "text": "Mesurez le cou de votre chien sans serrer et laissez assez d'aisance pour que le bandana fini soit confortable sans serrer."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "Coudre la tête de l'animal",
-              "content": "Placez les pièces de la tête de l'animal endroit contre endroit et cousez sur la ligne de couture marquée. Laissez une petite ouverture pour retourner en bas de la zone du cou.",
+              "title": "Étape 2 : Piquer le bord supérieur",
+              "content": "Placez les tissus endroit contre endroit, alignez les bords et épinglez en haut.\nAlignez le centre du pied-de-biche sur la ligne de couture.\nCousez 2 à 3 points en avant, puis faites un point arrière pour bloquer.\nContinuez le long du bord, sans oublier de faire un point arrière à la fin pour bloquer la couture.\nOuvrez la couture et repassez-la à plat.",
               "tip": {
-                "type": "common_mistake",
-                "text": "Ne faites pas l'ouverture pour retourner trop petite, sinon il sera difficile de retourner proprement les oreilles et les parties arrondies."
-              }
+                "type": "pro_tip",
+                "text": "Des imprimés contrastés mettent davantage en valeur le côté réversible et donnent au bandana deux looks bien distincts."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Recouper et cranter les arrondis",
-              "content": "Réduisez les marges de couture et crantez les zones arrondies et les angles.",
+              "title": "Étape 3 : Ourler les poignets",
+              "content": "Rabattez 1/4 inch (0.6 cm) à chaque ouverture de poignet, repassez, rabattez encore 1/4 inch (0.6 cm), repassez et épinglez.\nRépétez de l'autre côté.\nSurpiquez le long du bord pour fixer",
               "tip": {
-                "type": "warning",
-                "text": "Crantez près de la couture sans couper les points, surtout autour des oreilles et des traits arrondis du visage."
-              }
+                "type": "common_mistake",
+                "text": "Rabattez chaque poignet deux fois du même 1/4 inch (0.6 cm) et repassez avant de surpiquer, pour que les deux ourlets aient la même largeur et restent à plat."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Retourner la tête de l'animal sur l'endroit",
-              "content": "Retournez la tête de l'animal sur l'endroit par l'ouverture laissée au niveau du cou.",
-              "tip": {
-                "type": "warning",
-                "text": "Utilisez un outil de retournement à bout rond plutôt que des ciseaux ou des objets pointus pour ne pas abîmer le tissu."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Assembler le marque-page",
-              "content": "Pliez la pièce de tissu rectangulaire en deux dans le sens de la longueur, endroit contre endroit. Insérez la tête de l'animal entre les deux épaisseurs de tissu le long d'un bord court, en veillant à ce que la tête soit tournée vers l'intérieur et centrée. Cousez les trois autres côtés ouverts en laissant une ouverture pour retourner.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Vérifiez que la tête de l'animal est centrée avant de coudre, sinon le marque-page terminé risque d'être de travers."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Retourner sur l'endroit",
-              "content": "Retournez le marque-page sur l'endroit par l'ouverture. Façonnez soigneusement tous les angles et redressez les bords.",
-              "tip": {
-                "type": "warning",
-                "text": "Tirez doucement pendant le retournement pour ne pas solliciter la couture où la tête de l'animal est fixée."
-              }
-            },
-            {
-              "number": 7,
-              "title": "Surpiquer le marque-page",
-              "content": "Surpiquez tout le contour extérieur du marque-page en fermant en même temps l'ouverture pour retourner.",
+              "title": "Étape 4 : Coudre les angles",
+              "content": "Placez les tissus endroit contre endroit, alignez les bords et épinglez.\nAlignez le centre du pied-de-biche sur la ligne de couture et cousez le long des bords en biais.\nRetournez le bandana sur l'endroit, poussez délicatement les coins et repassez à plat au fer.\nSurpiquez le long du bord pour fixer et terminer.\nEt voilà ! Le bandana de votre toutou est prêt à porter !",
               "tip": {
                 "type": "pro_tip",
-                "text": "Gardez une surpiqûre à distance régulière du bord pour donner au marque-page une finition soignée et professionnelle."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Ajouter les détails du visage",
-              "content": "Utilisez un feutre textile permanent pour dessiner les traits du visage de l'animal et les détails décoratifs. Laissez l'encre sécher complètement pour terminer le projet.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Esquissez d'abord légèrement les traits du visage avec un feutre lavable pour vérifier l'équilibre du placement avant de dessiner définitivement."
-              }
+                "text": "Commencez par faire correspondre les coins et les centres, puis ajoutez des pinces le long des bords pour que les épaisseurs ne glissent pas."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Étape 1 : Couper - Préparer",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Étape 2 : Coudre la tête du chat",
-              "time": "01:48:00"
+              "title": "Étape 2 : Piquer le bord supérieur",
+              "time": "00:17:00"
             },
             {
-              "title": "Étape 3 : Rogner - Cranter",
-              "time": "04:02:00"
+              "title": "Étape 3 : Ourler les poignets",
+              "time": "02:00:00"
             },
             {
-              "title": "Étape 4 : Retourner sur l'endroit",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Étape 5 : Coudre le corps et la tête",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Étape 6 : Retourner sur l'endroit",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Étape 7 : Surpiquer le marque-page",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Étape 8 : Dessiner le visage du chat",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Environ 6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Tissu principal",
-              "description": "Coton, coton à patchwork, lin, toile légère ou tissu recyclé"
-            },
-            {
-              "title": "Matériel nécessaire",
-              "description": "Coton, coton à patchwork, lin, toile légère ou tissu recyclé\nDeux pièces de tissu de 7.9\" x 6.3\" (20.1 x 16 cm)\nCordon\nFil"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Point droit, coutures anglaises, surpiqûre, réalisation de coulisses pour cordon, passage du cordon"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Couper et préparer le tissu",
-              "content": "Coupez deux pièces de tissu de 7.9\" x 6.3\" (20.1 x 16 cm). Tracez une ligne repère à 1.5 inches (3.8 cm) sous le bord supérieur. Marquez 3/8 inch (1 cm) depuis les deux côtés au niveau de l'ouverture du haut. Pliez les bords latéraux et les bords supérieurs vers l'envers et fixez-les avec des pinces de couture.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Repassez les bords pliés avant de coudre pour obtenir des coulisses nettes et régulières et des coutures latérales plus propres."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Réaliser les coulisses du cordon",
-              "content": "Cousez le long des bords pliés pour fixer les plis latéraux et les coulisses du haut.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Évitez de fermer la coulisse par la couture au niveau des ouvertures latérales, sinon le cordon ne pourra plus passer ensuite."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Coudre le sac en coutures anglaises",
-              "content": "Placez les deux pièces de tissu envers contre envers et fixez-les avec des pinces de couture. Cousez les deux côtés et le bord du bas. Réduisez les marges de couture. Retournez le sac sur l'envers et cousez de nouveau les côtés et le bas pour enfermer les bords non finis à l'intérieur de la couture.",
-              "tip": {
-                "type": "warning",
-                "text": "Réduisez soigneusement la première marge de couture avant de coudre la seconde couture, sinon les bords non finis risquent de rester visibles à l'intérieur du sac terminé."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Insérer les cordons",
-              "content": "Retournez le sac sur l'endroit. Coupez deux cordons de plusieurs inches plus longs que l'ouverture du sac. Passez un cordon dans les deux coulisses dans un sens. Passez le second cordon dans les coulisses en sens inverse. Nouez solidement les extrémités de chaque cordon pour créer la fermeture à cordon et terminer le projet.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Fixez une épingle à nourrice à l'extrémité de chaque cordon pour le passer plus vite et plus facilement dans la coulisse."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Étape 1 : Couper - Préparer",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Étape 2 : Coudre les coulisses",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Étape 3 : Assembler",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Étape 4 : Ajouter le cordon",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Tissu principal",
-              "description": "Tissu tissé ou de récupération"
-            },
-            {
-              "title": "Matériel nécessaire",
-              "description": "Tissu tissé ou de récupération\nLaize 59\" (149.9 cm) : 18\" (45.7 cm)\nLaize 45\" (114.3 cm) : 18\" (45.7 cm)\nCorps du coussin de cou : 2 pièces (selon le gabarit)\nToutes les pièces incluent une marge de couture de 0.4\" (1 cm).\nOuate de rembourrage polyester\nFil à coudre assorti\nÉpingles ou pinces de couture\nFeutre textile ou craie tailleur\nCiseaux ou cutter rotatif\nRetourne-biais ou baguette\nAiguille à coudre à la main\nFer et planche à repasser"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Coupe du patron, marquage de la marge de couture, couture de courbes, crantage des arrondis, retournement, rembourrage, point échelle, repassage"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Couper et préparer le tissu",
-              "content": "Préparez le patron du coussin de cou. Tracez le patron sur le tissu et ajoutez une marge de couture de 0.4\" (1 cm) tout autour. Coupez le tissu le long de la ligne de coupe extérieure pour obtenir deux pièces de corps de coussin.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Reportez les repères de centre ou d'alignement du patron avant de couper pour faciliter l'assemblage des bords arrondis."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "Coudre le corps du coussin",
-              "content": "Placez les deux pièces du corps du coussin endroit contre endroit. Cousez tout autour en laissant une ouverture de 2\" (5.1 cm) pour retourner le coussin sur l'endroit.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "N'oubliez pas de laisser l'ouverture pour retourner non cousue et de faire un point arrière aux deux extrémités pour que la couture tienne pendant le retournement."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Recouper et cranter les arrondis",
-              "content": "Recoupez l'excédent de marge de couture et crantez les arrondis là où c'est nécessaire.",
-              "tip": {
-                "type": "warning",
-                "text": "Crantez près des coutures arrondies sans couper la piqûre, sinon la couture peut céder au retournement du coussin."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Retourner sur l'endroit",
-              "content": "Retournez le coussin sur l'endroit par l'ouverture.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Utilisez un outil de retournement à bout rond pour pousser délicatement les parties arrondies sans abîmer le tissu."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Rembourrer le coussin",
-              "content": "Remplissez le coussin d'ouate polyester par l'ouverture. Répartissez l'ouate uniformément dans tout le coussin jusqu'à obtenir la fermeté souhaitée.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Ajoutez l'ouate progressivement plutôt qu'en une seule fois pour éviter les grumeaux et obtenir une forme régulière et confortable."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Fermer l'ouverture",
-              "content": "Fermez l'ouverture au point échelle. Arrêtez solidement le fil pour terminer le coussin de cou.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Faites des points échelle petits et réguliers pour que l'ouverture soit presque invisible une fois le fil tiré."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Étape 1 : Couper - Préparer",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Étape 2 : Coudre le coussin",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Étape 3 : Recouper - Cranter",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Étape 4 : Retourner sur l'endroit",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Étape 5 : Rembourrer",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Étape 6 : Point échelle",
-              "time": "02:28:00"
+              "title": "Étape 4 : Coudre les angles",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Étape 7 : Fermer l'ouverture",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tissu principal",
+              "description": "Tissu tissé ou de récupération"
+            },
+            {
+              "title": "Matériel nécessaire",
+              "description": "Tissu tissé ou de récupération\nLaize 59\" (149.9 cm) : 18\" (45.7 cm)\nLaize 45\" (114.3 cm) : 18\" (45.7 cm)\nCorps du coussin de cou : 2 pièces (selon le gabarit)\nToutes les pièces incluent une marge de couture de 0.4\" (1 cm).\nOuate de rembourrage polyester\nFil à coudre assorti\nÉpingles ou pinces de couture\nFeutre textile ou craie tailleur\nCiseaux ou cutter rotatif\nRetourne-biais ou baguette\nAiguille à coudre à la main\nFer et planche à repasser"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Coupe du patron, marquage de la marge de couture, couture de courbes, crantage des arrondis, retournement, rembourrage, point échelle, repassage"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Couper et préparer le tissu",
+              "content": "Préparez le patron du coussin de cou. Tracez le patron sur le tissu et ajoutez une marge de couture de 0.4\" (1 cm) tout autour. Coupez le tissu le long de la ligne de coupe extérieure pour obtenir deux pièces de corps de coussin.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Reportez les repères de centre ou d'alignement du patron avant de couper pour faciliter l'assemblage des bords arrondis."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "Coudre le corps du coussin",
+              "content": "Placez les deux pièces du corps du coussin endroit contre endroit. Cousez tout autour en laissant une ouverture de 2\" (5.1 cm) pour retourner le coussin sur l'endroit.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "N'oubliez pas de laisser l'ouverture pour retourner non cousue et de faire un point arrière aux deux extrémités pour que la couture tienne pendant le retournement."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Recouper et cranter les arrondis",
+              "content": "Recoupez l'excédent de marge de couture et crantez les arrondis là où c'est nécessaire.",
+              "tip": {
+                "type": "warning",
+                "text": "Crantez près des coutures arrondies sans couper la piqûre, sinon la couture peut céder au retournement du coussin."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Retourner sur l'endroit",
+              "content": "Retournez le coussin sur l'endroit par l'ouverture.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Utilisez un outil de retournement à bout rond pour pousser délicatement les parties arrondies sans abîmer le tissu."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Rembourrer le coussin",
+              "content": "Remplissez le coussin d'ouate polyester par l'ouverture. Répartissez l'ouate uniformément dans tout le coussin jusqu'à obtenir la fermeté souhaitée.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Ajoutez l'ouate progressivement plutôt qu'en une seule fois pour éviter les grumeaux et obtenir une forme régulière et confortable."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Fermer l'ouverture",
+              "content": "Fermez l'ouverture au point échelle. Arrêtez solidement le fil pour terminer le coussin de cou.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Faites des points échelle petits et réguliers pour que l'ouverture soit presque invisible une fois le fil tiré."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Étape 1 : Couper - Préparer",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Étape 2 : Coudre le coussin",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Étape 3 : Recouper - Cranter",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Étape 4 : Retourner sur l'endroit",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Étape 5 : Rembourrer",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Étape 6 : Point échelle",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Environ 3.5\" x 3.9\" (8.9 x 9.9 cm) (personnalisable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tissu principal",
+              "description": "Coton, coton patchwork, toile, lin ou tissu de récupération"
+            },
+            {
+              "title": "Matériel nécessaire",
+              "description": "Coton, coton patchwork, toile, lin ou tissu de récupération\nDeux pièces de tissu extérieur de 7.87 inches x 3.54 inches (20 x 9 cm)\nDeux pièces de doublure de 7.87 inches x 3.54 inches (20 x 9 cm)\nFermeture éclair\nFil\nPinces de couture ou épingles"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Pose de fermeture éclair, point droit, surpiqûre, montage de sac, retournement"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Couper et préparer le tissu",
+              "content": "Coupez quatre pièces de tissu de 7.87 inches x 3.54 inches (20 x 9 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Superposez les épaisseurs de tissu et coupez-les ensemble pour que toutes les pièces de la trousse aient exactement la même taille."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "Poser la fermeture éclair",
+              "content": "Placez un côté de la fermeture éclair entre deux épaisseurs de tissu, endroit contre endroit, aligné dans la longueur. Cousez le long du bord de la fermeture pour assembler les épaisseurs. Répétez avec l'autre côté de la fermeture et les deux pièces restantes. Une fois cousues, les deux parties de tissu doivent être symétriques de chaque côté de la fermeture.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Vérifiez que les deux côtés de la fermeture sont bien alignés avant de coudre, sinon la trousse risque d'être vrillée ou irrégulière une fois terminée."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Surpiquer le long de la fermeture",
+              "content": "Retournez le tissu sur l'endroit. Surpiquez des deux côtés de la fermeture éclair pour garder le tissu à plat et l'empêcher de se coincer dans les dents.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Repassez le tissu en l'éloignant de la fermeture avant de surpiquer pour une finition plus nette et professionnelle."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "Coudre le corps de la trousse",
+              "content": "Ouvrez les pièces de tissu et placez-les endroit contre endroit. Ouvrez partiellement la fermeture éclair avant de coudre. Cousez tout autour des bords extérieurs de la trousse en laissant une ouverture d'environ 1.97 inches (5 cm) pour retourner.",
+              "tip": {
+                "type": "warning",
+                "text": "Ouvrez toujours la fermeture avant de fermer la trousse, sinon il peut être impossible de la retourner sur l'endroit."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Retourner sur l'endroit",
+              "content": "Retournez la trousse sur l'endroit par l'ouverture. Mettez soigneusement en forme les coins et les bords en vous assurant que les coins sont bien sortis.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Pousser les coins trop fort peut étirer ou abîmer le tissu, surtout s'il est léger."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Fermer l'ouverture",
+              "content": "Rentrez les marges de couture de l'ouverture et piquez au point droit près du bord pour la fermer. Le projet est terminé.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Repassez l'ouverture à plat avant de coudre pour que la fermeture se fonde proprement dans la couture de la trousse."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Étape 1 : Couper - Préparer",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Étape 2 : Coudre la fermeture éclair aux tissus",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Étape 3 : Surpiquer",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Étape 4 : Assembler la trousse",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Étape 5 : Retourner sur l'endroit",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Étape 6 : Fermer la doublure",
+              "time": "07:09:00"
             }
           ]
         }

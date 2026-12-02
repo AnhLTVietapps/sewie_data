@@ -109,7 +109,7 @@
           "index": 2,
           "shuffle": false,
           "level": "Beginner",
-          "time": "20 min",
+          "time": "30 min",
           "finishedSize": "4\" x 4\" (10.2 x 10.2 cm)",
           "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Cozy%20Puffed%20Coaster/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
@@ -229,351 +229,109 @@
           ]
         },
         {
-          "id": "fabric-cat-bookmark",
-          "name": "Fabric Cat Bookmark",
+          "id": "reversible-pup-bandana",
+          "name": "Reversible Pup Bandana",
           "isLocked": "full",
-          "index": 53,
+          "index": 11,
           "shuffle": true,
           "level": "Beginner",
           "time": "20 min",
-          "finishedSize": "8\" x 4\" (20.3 x 10.2 cm)",
+          "finishedSize": "Disponible en todas las tallas",
+          "patternCutList": "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png",
           "techPack": [
             {
               "title": "Tela principal",
-              "description": "Algodón tejido, algodón para patchwork, fieltro o tela reciclada"
+              "description": "Se usan dos piezas coordinadas de tela de algodón para crear una bandana para perro totalmente reversible. Elige algodón para patchwork u otra tela tejida ligera que sea cómoda, fácil de lavar y que mantenga bien la forma."
             },
             {
-              "title": "Materiales necesarios",
-              "description": "Algodón tejido, algodón para patchwork, fieltro o tela reciclada\nUna pieza de tela rectangular de 8.6\" x 4.3\" (21.8 x 10.9 cm)\nTela blanca para la cabeza del animal\nHilo\nMarcador de tela o rotulador de tela lavable\nMarcador de tela permanente para los detalles de la cara\nAlfileres o pinzas de costura"
+              "title": "Patrón y tallas",
+              "description": "El patrón de la bandana está disponible en varias tallas para adaptarse a distintos perros. Elige la talla según la medida del cuello de tu perro y el ajuste que prefieras, y luego imprime y prepara la pieza del patrón correspondiente antes de cortar."
+            },
+            {
+              "title": "Diseño reversible",
+              "description": "La bandana tiene dos capas de tela, por lo que cualquiera de los dos lados puede llevarse por fuera. Elige colores en contraste, estampados coordinados o dos diseños distintos para crear dos looks en un solo accesorio."
+            },
+            {
+              "title": "Herramientas y mercería",
+              "description": "Hilo a juego, tijeras de tela o cortador circular y base de corte, regla o cinta métrica, pinzas de costura o alfileres, marcador de tela o tiza, plancha y tabla de planchar, y una máquina de coser."
             },
             {
               "title": "Techniques Required",
-              "description": "Calcado de plantillas, puntada recta, dar la vuelta, piquetes en curvas, pespunte, montaje de aplicaciones, marcado de tela"
+              "description": "Corte de tela a partir de un patrón, costura de rectas y curvas, unión de dos capas de tela derecho con derecho, abertura para dar la vuelta, piquetes en los márgenes de costura de las curvas, volteo, planchado, cierre de una abertura y pespunte."
             }
           ],
           "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Fabric%20Cat%20Bookmark.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Fabric%20Cat%20Bookmark.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Fabric%20Cat%20Bookmark%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Fabric%20Cat%20Bookmark/thumb.webp",
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Pets/Reversible%20Pup%20Bandana.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Pet/Reversible%20Pup%20Bandana.png",
+          "video": "https://may.sewie.cloud/Practice_Video_New/Reversible%20Pup%20Bandana%20Tiny/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Reversible%20Pup%20Bandana/thumb.webp",
           "steps": [
             {
               "number": 1,
-              "title": "Cortar y preparar la tela",
-              "content": "Prepara una pieza de tela de 8.6\" x 4.3\" (21.8 x 10.9 cm). Prepara una plantilla de tu animal favorito y cálcala sobre una pieza doblada de tela blanca. Añade un margen de costura de 0.4 in alrededor de la plantilla y corta por la línea exterior de corte.",
+              "title": "Paso 1: Cortar - Preparar",
+              "content": "Necesitarás tela principal, tijeras, alfileres o pinzas, un marcador de tela e hilo.\nCorta 2 piezas principales siguiendo las medidas indicadas",
               "tip": {
                 "type": "pro_tip",
-                "text": "Mantén la tela doblada de forma pareja al calcar y cortar para que ambos lados de la cabeza del animal queden perfectamente simétricos."
-              }
+                "text": "Mide el cuello de tu perro sin apretar y deja suficiente holgura para que la bandana terminada quede cómoda y no apriete."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%201_%20Cut%20-%20Prepare.png"
+              ]
             },
             {
               "number": 2,
-              "title": "Cose la cabeza del animal",
-              "content": "Coloca las piezas de la cabeza del animal derecho con derecho y cose siguiendo la línea de costura marcada. Deja una pequeña abertura en la parte inferior del cuello para dar la vuelta.",
+              "title": "Paso 2: Coser el borde superior",
+              "content": "Coloca las telas derecho con derecho, alinea los bordes y sujeta con alfileres en la parte superior.\nAlinea el centro del prensatelas con la línea de costura.\nCose 2–3 puntadas hacia adelante y luego remata con puntada atrás.\nSigue cosiendo a lo largo del borde y recuerda rematar con puntada atrás al final para asegurar la costura.\nAbre la costura y plánchala.",
               "tip": {
-                "type": "common_mistake",
-                "text": "No dejes la abertura para dar la vuelta demasiado pequeña, o será difícil voltear limpiamente las orejas y las partes curvas."
-              }
+                "type": "pro_tip",
+                "text": "Usar estampados en contraste hace que el efecto reversible destaque más y da a la bandana dos looks distintos."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%202_%20Stitching%20the%20top%20edge%20.png"
+              ]
             },
             {
               "number": 3,
-              "title": "Recortar y hacer piquetes en las curvas",
-              "content": "Recorta los márgenes de costura y haz piquetes en las zonas curvas y en las esquinas.",
+              "title": "Paso 3: Hacer el dobladillo de los puños",
+              "content": "Dobla 1/4 de pulgada (0.6 cm) en cada abertura del puño, plancha, vuelve a doblar 1/4 de pulgada (0.6 cm), plancha y sujeta con alfileres.\nRepite el mismo proceso en el otro lado.\nPespuntea a lo largo del borde para fijarlo",
               "tip": {
-                "type": "warning",
-                "text": "Haz los piquetes cerca de la costura sin cortar las puntadas, sobre todo alrededor de las orejas y de los rasgos curvos de la cara."
-              }
+                "type": "common_mistake",
+                "text": "Dobla cada puño dos veces con la misma medida de 1/4 de pulgada (0.6 cm) y plancha antes de pespuntear, para que ambos dobladillos tengan el mismo ancho y queden planos."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%203_%20Hemming%20the%20cuffs%20.png"
+              ]
             },
             {
               "number": 4,
-              "title": "Da la vuelta al derecho a la cabeza del animal",
-              "content": "Da la vuelta al derecho a la cabeza del animal por la abertura que dejaste en el cuello.",
-              "tip": {
-                "type": "warning",
-                "text": "Usa una herramienta roma para dar la vuelta en lugar de tijeras u objetos afilados para evitar dañar la tela."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Monta el marcapáginas",
-              "content": "Dobla la pieza de tela rectangular por la mitad a lo largo, derecho con derecho. Introduce la cabeza del animal entre las dos capas de tela en uno de los bordes cortos, con la cabeza hacia dentro y centrada. Cose los tres lados abiertos restantes, dejando una abertura para dar la vuelta.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Comprueba que la cabeza del animal esté centrada antes de coser; si no, el marcapáginas terminado puede verse desigual."
-              }
-            },
-            {
-              "number": 6,
-              "title": "Dar la vuelta al derecho",
-              "content": "Da la vuelta al derecho al marcapáginas por la abertura. Da forma con cuidado a todas las esquinas y endereza los bordes.",
-              "tip": {
-                "type": "warning",
-                "text": "Tira con suavidad al dar la vuelta para no forzar la costura donde está unida la cabeza del animal."
-              }
-            },
-            {
-              "number": 7,
-              "title": "Pespuntea el marcapáginas",
-              "content": "Pespuntea todo el borde exterior del marcapáginas, cerrando al mismo tiempo la abertura para dar la vuelta.",
+              "title": "Paso 4: Coser los ángulos",
+              "content": "Coloca las telas derecho con derecho, alinea los bordes y sujeta con alfileres.\nAlinea el centro del prensatelas con la línea de costura y cose a lo largo de los bordes en ángulo.\nDa la vuelta al derecho a la bandana, saca con suavidad las esquinas y plánchala.\nPespuntea a lo largo del borde para fijarlo y terminar.\n¡Y listo! ¡La bandana de nuestro perrito está lista para usar!",
               "tip": {
                 "type": "pro_tip",
-                "text": "Mantén el pespunte a la misma distancia del borde para dar al marcapáginas un acabado pulido y profesional."
-              }
-            },
-            {
-              "number": 8,
-              "title": "Añadir los detalles de la cara",
-              "content": "Usa un marcador de tela permanente para dibujar la cara del animal y los detalles decorativos. Deja que la tinta se seque por completo para terminar el proyecto.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Dibuja primero la cara a lápiz suave con un marcador lavable para asegurarte de que quede equilibrada antes de dibujarla de forma permanente."
-              }
+                "text": "Empieza haciendo coincidir las esquinas y los puntos centrales, y luego coloca pinzas a lo largo de los bordes para que las capas no se muevan."
+              },
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Image%20Pattern/Reversible%20Pup%20Bandana/Step%204_%20Sew%20angles.png"
+              ]
             }
           ],
           "timelines": [
             {
               "title": "Paso 1: Cortar - Preparar",
-              "time": "00:22:00"
+              "time": "00:13:00"
             },
             {
-              "title": "Paso 2: Coser la cabeza del gato",
-              "time": "01:48:00"
+              "title": "Paso 2: Coser el borde superior",
+              "time": "00:17:00"
             },
             {
-              "title": "Paso 3: Recortar - Hacer piquetes",
-              "time": "04:02:00"
+              "title": "Paso 3: Hacer el dobladillo de los puños",
+              "time": "02:00:00"
             },
             {
-              "title": "Paso 4: Dar la vuelta al derecho",
-              "time": "04:26:00"
-            },
-            {
-              "title": "Paso 5: Coser el cuerpo y la cabeza",
-              "time": "04:35:00"
-            },
-            {
-              "title": "Paso 6: Dar la vuelta al derecho",
-              "time": "06:30:00"
-            },
-            {
-              "title": "Paso 7: Pespuntear el marcapáginas",
-              "time": "07:08:00"
-            },
-            {
-              "title": "Paso 8: Dibujar la cara del gato",
-              "time": "10:18:00"
-            }
-          ]
-        },
-        {
-          "id": "drawstring-pouch",
-          "name": "Drawstring Pouch",
-          "isLocked": "full",
-          "index": 60,
-          "shuffle": true,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "Aproximadamente 6.5\" x 5\" (16.5 x 12.7 cm)",
-          "techPack": [
-            {
-              "title": "Tela principal",
-              "description": "Algodón, algodón para patchwork, lino, lona ligera o tela reciclada"
-            },
-            {
-              "title": "Materiales necesarios",
-              "description": "Algodón, algodón para patchwork, lino, lona ligera o tela reciclada\nDos piezas de tela de 7.9\" x 6.3\" (20.1 x 16 cm)\nCordón para cerrar\nHilo"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Puntada recta, costura francesa, pespunte, confección de jaretas para cordón, colocación del cordón"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Drawstring%20Pouch.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Drawstring%20Pouch.png",
-          "video": "https://may.sewie.cloud/Practice_Video_New/Drawstring%20Pouch%20Tiny/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Drawstring%20Pouch/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "title": "Cortar y preparar la tela",
-              "content": "Corta dos piezas de tela de 7.9\" x 6.3\" (20.1 x 16 cm). Traza una línea guía a 1.5 in (3.8 cm) por debajo del borde superior. Marca 3/8 in (1 cm) desde ambos bordes laterales en la zona de la abertura superior. Dobla los bordes laterales y superiores hacia el revés y sujétalos con pinzas.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Plancha los bordes doblados antes de coser para crear jaretas nítidas y uniformes y costuras laterales más limpias."
-              }
-            },
-            {
-              "number": 2,
-              "title": "Crea las jaretas para el cordón",
-              "content": "Cose a lo largo de los bordes doblados para fijar los dobleces laterales y las jaretas superiores.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Evita cerrar con costura la jareta en las aberturas laterales, o después el cordón no podrá pasar."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Cose la bolsa con costura francesa",
-              "content": "Coloca las dos piezas de tela revés con revés y sujétalas con pinzas. Cose ambos lados y el borde inferior. Recorta los márgenes de costura. Da la vuelta a la bolsa del revés y vuelve a coser los lados y el fondo para encerrar los bordes sin acabar dentro de la costura.",
-              "tip": {
-                "type": "warning",
-                "text": "Recorta con cuidado el primer margen de costura antes de coser la segunda costura; si no, los bordes sin acabar pueden quedar visibles dentro de la bolsa terminada."
-              }
-            },
-            {
-              "number": 4,
-              "title": "Pasar los cordones",
-              "content": "Da la vuelta al derecho a la bolsa. Corta dos cordones varias pulgadas más largos que la abertura de la bolsa. Pasa un cordón por ambas jaretas en una dirección. Pasa el segundo cordón por las jaretas en la dirección opuesta. Ata firmemente los extremos de cada cordón para crear el cierre y terminar el proyecto.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Engancha un imperdible en el extremo de cada cordón para pasarlo por la jareta de forma más rápida y sencilla."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Paso 1: Cortar - Preparar",
-              "time": "00:12:00"
-            },
-            {
-              "title": "Paso 2: Coser las jaretas",
-              "time": "01:56:00"
-            },
-            {
-              "title": "Paso 3: Unir las piezas",
-              "time": "02:46:00"
-            },
-            {
-              "title": "Paso 4: Poner el cordón",
-              "time": "06:13:00"
-            }
-          ]
-        },
-        {
-          "id": "comfort-neck-pillow",
-          "name": "Comfort Neck Pillow",
-          "isLocked": "half",
-          "index": 5,
-          "shuffle": false,
-          "level": "Beginner",
-          "time": "30 min",
-          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
-          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
-          "techPack": [
-            {
-              "title": "Tela principal",
-              "description": "Tela tejida o reciclada"
-            },
-            {
-              "title": "Materiales necesarios",
-              "description": "Tela tejida o reciclada\nAncho 59\" (149.9 cm): 18\" (45.7 cm)\nAncho 45\" (114.3 cm): 18\" (45.7 cm)\nCuerpo de la almohada de cuello: 2 piezas (según la plantilla)\nTodas las piezas incluyen un margen de costura de 0.4\" (1 cm).\nRelleno de fibra de poliéster\nHilo de coser a juego\nAlfileres o pinzas de costura\nMarcador de tela o tiza de sastre\nTijeras o cortador circular\nVolteador o palillo chino\nAguja de coser a mano\nPlancha y tabla de planchar"
-            },
-            {
-              "title": "Techniques Required",
-              "description": "Corte de patrones, marcado del margen de costura, costura de curvas, piquetes en las curvas, volteo, relleno, puntada invisible (puntada escalera), planchado"
-            }
-          ],
-          "showCustomSize": false,
-          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
-          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
-          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
-          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
-          "steps": [
-            {
-              "number": 1,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
-              ],
-              "title": "Cortar y preparar la tela",
-              "content": "Prepara el patrón de la almohada de cuello. Traza el patrón sobre la tela y añade un margen de costura de 0.4\" (1 cm) alrededor de toda la forma. Corta la tela por la línea de corte exterior para obtener dos piezas del cuerpo de la almohada.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Transfiere las marcas centrales o de alineación del patrón antes de cortar para que sea más fácil hacer coincidir los bordes curvos al coser."
-              }
-            },
-            {
-              "number": 2,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
-              ],
-              "title": "Coser el cuerpo de la almohada",
-              "content": "Coloca las dos piezas del cuerpo de la almohada derecho con derecho. Cose alrededor de todo el borde y deja una abertura de 2\" (5.1 cm) para dar la vuelta al derecho a la almohada.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Recuerda dejar sin coser la abertura para dar la vuelta y rematar con puntada atrás en ambos extremos para que la costura resista al voltear."
-              }
-            },
-            {
-              "number": 3,
-              "title": "Recortar y hacer piquetes en las curvas",
-              "content": "Recorta el margen de costura sobrante y haz piquetes en los bordes curvos donde sea necesario.",
-              "tip": {
-                "type": "warning",
-                "text": "Haz los piquetes cerca de las costuras curvas sin cortar las puntadas; de lo contrario, la costura podría abrirse al dar la vuelta a la almohada."
-              }
-            },
-            {
-              "number": 4,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
-              ],
-              "title": "Dar la vuelta al derecho",
-              "content": "Da la vuelta al derecho a la almohada a través de la abertura.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Usa un volteador sin punta para sacar con suavidad las partes curvas sin dañar la tela."
-              }
-            },
-            {
-              "number": 5,
-              "title": "Rellenar la almohada",
-              "content": "Rellena la almohada con relleno de fibra de poliéster a través de la abertura. Reparte el relleno de manera uniforme por toda la almohada hasta lograr la firmeza deseada.",
-              "tip": {
-                "type": "common_mistake",
-                "text": "Añade el relleno de fibra poco a poco en lugar de todo de una vez para evitar bultos y lograr una forma uniforme y cómoda."
-              }
-            },
-            {
-              "number": 6,
-              "patternCutListImage": [
-                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
-              ],
-              "title": "Cerrar la abertura",
-              "content": "Cierra la abertura con puntada invisible (puntada escalera). Remata bien el hilo para terminar la almohada de cuello.",
-              "tip": {
-                "type": "pro_tip",
-                "text": "Haz puntadas invisibles pequeñas y bien espaciadas para que la abertura sea casi imperceptible después de tensar el hilo."
-              }
-            }
-          ],
-          "timelines": [
-            {
-              "title": "Paso 1: Cortar - Preparar",
-              "time": "00:16:00"
-            },
-            {
-              "title": "Paso 2: Coser la almohada",
-              "time": "00:39:00"
-            },
-            {
-              "title": "Paso 3: Recortar - Hacer piquetes",
-              "time": "01:19:00"
-            },
-            {
-              "title": "Paso 4: Dar la vuelta al derecho",
-              "time": "01:49:00"
-            },
-            {
-              "title": "Paso 5: Rellenar",
-              "time": "02:12:00"
-            },
-            {
-              "title": "Paso 6: Puntada invisible",
-              "time": "02:28:00"
+              "title": "Paso 4: Coser los ángulos",
+              "time": "03:38:00"
             }
           ]
         },
@@ -723,6 +481,256 @@
             {
               "title": "Paso 7: Cerrar la abertura",
               "time": "04:39:00"
+            }
+          ]
+        },
+        {
+          "id": "comfort-neck-pillow",
+          "name": "Comfort Neck Pillow",
+          "isLocked": "half",
+          "index": 5,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "30 min",
+          "finishedSize": "11.75\" x 11.75\" (29.8 x 29.8 cm)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Tela tejida o reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Tela tejida o reciclada\nAncho 59\" (149.9 cm): 18\" (45.7 cm)\nAncho 45\" (114.3 cm): 18\" (45.7 cm)\nCuerpo de la almohada de cuello: 2 piezas (según la plantilla)\nTodas las piezas incluyen un margen de costura de 0.4\" (1 cm).\nRelleno de fibra de poliéster\nHilo de coser a juego\nAlfileres o pinzas de costura\nMarcador de tela o tiza de sastre\nTijeras o cortador circular\nVolteador o palillo chino\nAguja de coser a mano\nPlancha y tabla de planchar"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Corte de patrones, marcado del margen de costura, costura de curvas, piquetes en las curvas, volteo, relleno, puntada invisible (puntada escalera), planchado"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Comfort%20Neck%20Pillow.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Comfort%20Neck%20Pillow.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Comfort%20Neck%20Pillow/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cortar y preparar la tela",
+              "content": "Prepara el patrón de la almohada de cuello. Traza el patrón sobre la tela y añade un margen de costura de 0.4\" (1 cm) alrededor de toda la forma. Corta la tela por la línea de corte exterior para obtener dos piezas del cuerpo de la almohada.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Transfiere las marcas centrales o de alineación del patrón antes de cortar para que sea más fácil hacer coincidir los bordes curvos al coser."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%202_%20Sew%20along%20the%20edges.png"
+              ],
+              "title": "Coser el cuerpo de la almohada",
+              "content": "Coloca las dos piezas del cuerpo de la almohada derecho con derecho. Cose alrededor de todo el borde y deja una abertura de 2\" (5.1 cm) para dar la vuelta al derecho a la almohada.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Recuerda dejar sin coser la abertura para dar la vuelta y rematar con puntada atrás en ambos extremos para que la costura resista al voltear."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Recortar y hacer piquetes en las curvas",
+              "content": "Recorta el margen de costura sobrante y haz piquetes en los bordes curvos donde sea necesario.",
+              "tip": {
+                "type": "warning",
+                "text": "Haz los piquetes cerca de las costuras curvas sin cortar las puntadas; de lo contrario, la costura podría abrirse al dar la vuelta a la almohada."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%203_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Dar la vuelta al derecho",
+              "content": "Da la vuelta al derecho a la almohada a través de la abertura.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Usa un volteador sin punta para sacar con suavidad las partes curvas sin dañar la tela."
+              }
+            },
+            {
+              "number": 5,
+              "title": "Rellenar la almohada",
+              "content": "Rellena la almohada con relleno de fibra de poliéster a través de la abertura. Reparte el relleno de manera uniforme por toda la almohada hasta lograr la firmeza deseada.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Añade el relleno de fibra poco a poco en lugar de todo de una vez para evitar bultos y lograr una forma uniforme y cómoda."
+              }
+            },
+            {
+              "number": 6,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Comfort%20Neck%20Pillow/Step%204_%20Close%20the%20opening.png"
+              ],
+              "title": "Cerrar la abertura",
+              "content": "Cierra la abertura con puntada invisible (puntada escalera). Remata bien el hilo para terminar la almohada de cuello.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Haz puntadas invisibles pequeñas y bien espaciadas para que la abertura sea casi imperceptible después de tensar el hilo."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:16:00"
+            },
+            {
+              "title": "Paso 2: Coser la almohada",
+              "time": "00:39:00"
+            },
+            {
+              "title": "Paso 3: Recortar - Hacer piquetes",
+              "time": "01:19:00"
+            },
+            {
+              "title": "Paso 4: Dar la vuelta al derecho",
+              "time": "01:49:00"
+            },
+            {
+              "title": "Paso 5: Rellenar",
+              "time": "02:12:00"
+            },
+            {
+              "title": "Paso 6: Puntada invisible",
+              "time": "02:28:00"
+            }
+          ]
+        },
+        {
+          "id": "zip-coin-purse",
+          "name": "Zip Coin Purse",
+          "isLocked": "half",
+          "index": 3,
+          "shuffle": false,
+          "level": "Beginner",
+          "time": "40 min",
+          "finishedSize": "Aproximadamente 3.5\" x 3.9\" (8.9 x 9.9 cm) (personalizable)",
+          "patternCutList": "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png",
+          "techPack": [
+            {
+              "title": "Tela principal",
+              "description": "Algodón, algodón para patchwork, lona, lino o tela reciclada"
+            },
+            {
+              "title": "Materiales necesarios",
+              "description": "Algodón, algodón para patchwork, lona, lino o tela reciclada\nDos piezas de tela exterior de 7.87 pulgadas x 3.54 pulgadas (20 x 9 cm)\nDos piezas de tela de forro de 7.87 pulgadas x 3.54 pulgadas (20 x 9 cm)\nCremallera\nHilo\nPinzas de costura o alfileres"
+            },
+            {
+              "title": "Techniques Required",
+              "description": "Colocación de cremallera, puntada recta, pespunte, confección de bolsos, volteo"
+            }
+          ],
+          "showCustomSize": false,
+          "pdf": "https://may.sewie.cloud/PDF/Phase%204/Beginner/Zip%20Coin%20Purse.pdf",
+          "preview": "https://may.sewie.cloud/Avatar/V3/Begin/Zip%20Coin%20Purse.png",
+          "video": "https://may.sewie.cloud/Practice_Video_V3/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreview": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/master.m3u8",
+          "videoPreviewImage": "https://may.sewie.cloud/Video%20Preview/Beginner/Zip%20Coin%20Purse/thumb.webp",
+          "steps": [
+            {
+              "number": 1,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%201_%20Cut%20-%20Prepare.png"
+              ],
+              "title": "Cortar y preparar la tela",
+              "content": "Corta cuatro piezas de tela de 7.87 pulgadas x 3.54 pulgadas (20 x 9 cm).",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Apila las capas de tela y córtalas juntas para que todas las piezas del estuche tengan exactamente el mismo tamaño."
+              }
+            },
+            {
+              "number": 2,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%202_%20Sew%20the%20zipper.png"
+              ],
+              "title": "Coser la cremallera",
+              "content": "Coloca un lado de la cremallera entre los derechos de dos capas de tela, alineándola a lo largo. Cose a lo largo del borde de la cremallera para unir las capas. Repite con el otro lado de la cremallera y las dos piezas de tela restantes. Una vez cosidas, las dos secciones de tela deben quedar simétricas a cada lado de la cremallera.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Asegúrate de que ambos lados de la cremallera estén bien alineados antes de coser; de lo contrario, el estuche puede quedar torcido o irregular al terminarlo."
+              }
+            },
+            {
+              "number": 3,
+              "title": "Pespuntear a lo largo de la cremallera",
+              "content": "Da la vuelta al derecho a la tela. Haz un pespunte a ambos lados de la cremallera para que la tela quede plana y no se enganche en los dientes de la cremallera.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Plancha la tela alejándola de la cremallera antes de pespuntear para lograr un acabado más limpio y profesional."
+              }
+            },
+            {
+              "number": 4,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%203_%20Sew%20around%20the%20edges.png"
+              ],
+              "title": "Coser el cuerpo del estuche",
+              "content": "Abre las piezas de tela y colócalas derecho con derecho. Asegúrate de que la cremallera esté parcialmente abierta antes de coser. Cose alrededor de los bordes exteriores del estuche y deja una abertura de aproximadamente 1.97 pulgadas (5 cm) de ancho para dar la vuelta.",
+              "tip": {
+                "type": "warning",
+                "text": "Abre siempre la cremallera antes de cerrar el estuche con la costura; de lo contrario, puede que sea imposible darle la vuelta al derecho."
+              }
+            },
+            {
+              "number": 5,
+              "patternCutListImage": [
+                "https://may.sewie.cloud/Learning_New/Begin%20Projects/Zip%20Coin%20Purse/Step%204_%20Turn%20right%20side%20out.png"
+              ],
+              "title": "Dar la vuelta al derecho",
+              "content": "Da la vuelta al derecho al estuche a través de la abertura. Da forma con cuidado a todas las esquinas y bordes, asegurándote de que las esquinas queden completamente hacia fuera.",
+              "tip": {
+                "type": "common_mistake",
+                "text": "Empujar las esquinas con demasiada fuerza puede estirar o dañar la tela, sobre todo en materiales ligeros."
+              }
+            },
+            {
+              "number": 6,
+              "title": "Cerrar la abertura",
+              "content": "Dobla hacia dentro los márgenes de costura de la abertura y cose con puntada recta cerca del borde para cerrarla. Termina el proyecto.",
+              "tip": {
+                "type": "pro_tip",
+                "text": "Plancha la abertura antes de coser para que el cierre se integre de forma limpia en la costura del estuche."
+              }
+            }
+          ],
+          "timelines": [
+            {
+              "title": "Paso 1: Cortar - Preparar",
+              "time": "00:15:00"
+            },
+            {
+              "title": "Paso 2: Coser la cremallera a las telas",
+              "time": "01:21:00"
+            },
+            {
+              "title": "Paso 3: Pespuntear",
+              "time": "02:48:00"
+            },
+            {
+              "title": "Paso 4: Coser el estuche",
+              "time": "04:14:00"
+            },
+            {
+              "title": "Paso 5: Dar la vuelta al derecho",
+              "time": "06:44:00"
+            },
+            {
+              "title": "Paso 6: Cerrar el forro con una costura",
+              "time": "07:09:00"
             }
           ]
         }
